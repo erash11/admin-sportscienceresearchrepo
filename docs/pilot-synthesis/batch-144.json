@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchId": "pilot-synthesis-batch-144",
+  "sourceScreeningBatch": "batch-144-brain-health-psychology",
+  "preparedOn": "2026-12-11",
+  "records": [
+    {
+      "sourceFile": "Determinants of anxiety in elite athletes- a systematic review and meta-analysis.pdf",
+      "paper": {
+        "id": "2041",
+        "year": 2019,
+        "citation": "Rice SM, Gwyther K, Santesteban-Echarri O, Baron D, Gorczynski P, Gouttebarge V, et al. Determinants of anxiety in elite athletes: a systematic review and meta-analysis. British Journal of Sports Medicine. 2019;53:722-730.",
+        "doi": "10.1136/bjsports-2019-100620",
+        "abstract": "PRISMA systematic review and meta-analysis of 61 studies of elite athletes, with 27 studies suitable for meta-analysis, to identify and quantify determinants of anxiety symptoms and disorders. Pooled effects were estimated for athlete status, sex, age, injury, career dissatisfaction, adverse life events and concussion.",
+        "tldr": "In elite athletes, female sex, younger age and injury were associated with higher anxiety, and career dissatisfaction and recent adverse life events with higher combined anxiety/depression scores, all with small to moderate effects. Athletes did not differ from non-athletes, so screening should cover the general factors as well as these athlete-specific ones.",
+        "methods": "Systematic review following PRISMA, searching PubMed, SPORTDiscus, PsycINFO, Scopus and Cochrane from inception to November 2018. Studies were appraised with JBI checklists, and random-effects meta-analyses used standardized mean differences (d), with Q and I2 heterogeneity tests, trim-and-fill publication bias tests and sensitivity analyses. Overall analyses required at least three studies and subgroups at least two.",
+        "findings": "Athletes and non-athletes did not differ (d = -0.11, p = 0.28; five studies). Higher anxiety was found in female athletes (d = 0.38, p < 0.001; 10 studies), in athletes with musculoskeletal injury (d = 0.31, p < 0.001; nine studies) and in athletes under 25 versus over 25 (d = -0.34, p = 0.003; three studies), and higher global anxiety/depression scores with career dissatisfaction (d = 0.45, p < 0.01; six studies) and recent adverse life events (d = 0.26, p < 0.001; five studies). The concussion effect was not significant (d = 0.33, p = 0.053) until an outlier study was removed (d = 0.17, p = 0.023).",
+        "limitations": "Most studies relied on self-reported symptoms rather than confirmed diagnoses, 59% were cross-sectional, and the career dissatisfaction and adverse life event effects were measured on combined anxiety/depression scales, so they are not anxiety-specific. Publication bias was detected for career dissatisfaction and for injury (small adjustments), and the concussion result depends on removing an outlier, after which publication bias appeared. The review found only one intervention study (a small RCT), few longitudinal studies, and under-representation of female athletes and para-athletes (one study).",
+        "practicalImplications": "Anxiety symptoms were higher in injured athletes, and combined anxiety/depression scores were higher in athletes dissatisfied with their career or recently exposed to adverse life events, so these are reasonable triggers for a mental health check. Because female athletes and athletes under 25 scored higher, screening should not assume a male adult default. The evidence is for symptoms, not diagnoses, so a positive screen should lead to clinical assessment rather than a diagnosis.",
+        "athleteDev": "Performance Application: The review links career dissatisfaction and adverse life events to higher combined anxiety/depression scores but does not show that treating anxiety improves performance. Two studies linked higher trait anxiety with poorer performance, but performance outcomes were not pooled.",
+        "rtp": "Return to Sport Application: Injured athletes had higher anxiety symptoms, so checking anxiety during rehabilitation is reasonable. The review does not study return-to-play decisions, and its concussion result was not significant before an outlier was removed."
+      }
+    }
+  ]
+}

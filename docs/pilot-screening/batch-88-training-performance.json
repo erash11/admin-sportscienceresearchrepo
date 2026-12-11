@@ -490,22 +490,6 @@
       }
     },
     {
-      "originalQueueOrder": 42,
-      "sourceFile": "Potential health risks of foodborne performance-enhancing drugs in competitive sports.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) source identity mismatch: the text is Geng et al., 'Potential Moderators of the Effects of Blood Flow Restriction Training on Muscle Strength and Hypertrophy: A Meta-analysis Based on a Comparison with High-Load Resistance Training' (Sports Medicine - Open 2024;10:58, DOI 10.1186/s40798-024-00719-3), not a paper on foodborne performance-enhancing drugs. No foodborne contamination content appears anywhere in the text.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "Source PDF for the foodborne performance-enhancing drugs paper is missing; the catalogued file contains Geng et al. 2024 (BFR-RT vs HL-RT meta-analysis), which may be worth cataloguing separately.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 44,
       "sourceFile": "Potential use of new cooling technologies during Tokyo 2020 Olympics and associated ethical dilemmas.pdf",
       "decision": "EXCLUDE",
@@ -518,22 +502,6 @@
           "changes": [],
           "residualConcerns": "",
           "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
-      "originalQueueOrder": 52,
-      "sourceFile": "Predicting noncontact injuries of professional football players using machine learning.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) source identity mismatch: the text is a different article. Its title is 'Predicted motion pressure: metricizing pressure created by pass rushers in the NFL and predicting their motions using weighted K-nearest neighbors machine learning models' (Patzanovsky C, Appeltans S, Valkenborg D; Data Mining and Knowledge Discovery, 2026), which studies NFL pass-rush pressure from 2021 tracking data. It is not a noncontact injury study, and the word injury appears only in passing (player injuries as a play consequence, not as an outcome modelled).",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "Identity mismatch confirmed: the whole 32-page text is Patzanovsky et al., 'Predicted motion pressure' (Data Mining and Knowledge Discovery 2026;40:16, doi 10.1007/s10618-026-01188-w); 'noncontact' never appears and 'injur' appears only 4 times in passing. The operator should locate the correct noncontact-injury PDF for this filename.",
-          "spotCheckPriority": "high"
         }
       }
     },
@@ -721,22 +689,6 @@
       "sourceFile": "Psychological readiness to return to sport - Fear of reinjury is the leading reason for failure to return to competitive sport and is modifiable.pdf",
       "decision": "EXCLUDE",
       "exclusionReason": "(b) Editorial piece with no original methods or structured review of evidence. It is labelled Editorial in the journal header and argues for measuring psychological readiness, citing prior literature in general terms.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
-      "originalQueueOrder": 95,
-      "sourceFile": "Quadriceps Morphology 6- to 60-Months After Anterior Cruciate Ligament Tear.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch. The extracted text is a different article: van Melick, van der Weegen and van der Horst, 'Quadriceps and hamstrings strength reference values for athletes with and without ACL reconstruction who play popular pivoting sports, including soccer, basketball and handball: a scoping review' (J Orthop Sports Phys Ther, PRISMA-ScR, 42 included studies). It contains no quadriceps morphology or imaging study, and the words 'morphology' and 'MRI' do not occur in the text.",
       "workflow": {
         "draftedBy": "claude-haiku-5-5",
         "verifiedBy": "claude-opus-5-5 claim audit",

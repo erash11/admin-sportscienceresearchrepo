@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-144-brain-health-psychology",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Brain Health & Psychology queue positions 5-9. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 5,
+      "sourceFile": "Determinants of anxiety in elite athletes- a systematic review and meta-analysis.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 10,
+        "extractedCharacters": 61252,
+        "doi": "10.1136/bjsports-2019-100620",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "primaryDomain": "Brain Health & Psychology",
+      "domains": [
+        "Brain Health & Psychology",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport",
+        "Soccer",
+        "Rugby"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Collegiate",
+        "Youth / Adolescent",
+        "Mixed / Unspecified",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes",
+        "Healthy Athletes"
+      ],
+      "evidenceSummary": "PRISMA systematic review of 61 studies of elite athletes (professional, Olympic, collegiate, professional youth and national level) searched to November 2018, with 27 included in random-effects meta-analyses. Athletes and non-athletes did not differ in anxiety (d = -0.11, p = 0.28; five studies), while higher anxiety was associated with female sex (d = 0.38, p < 0.001; 10 studies), injury (d = 0.31, p < 0.001; nine studies) and age under 25 years (d = -0.34, p = 0.003; three studies), and higher global anxiety/depression scores with career dissatisfaction (d = 0.45, p < 0.01; six studies) and recent adverse life events (d = 0.26, p < 0.001; five studies). Overall risk of bias was low, with a mean appraisal score of 0.8.",
+      "limitations": "Most included studies used self-reported symptom scales rather than clinician-confirmed diagnoses, and the cross-sectional designs cannot show direction. Several determinants rest on three to ten studies, women and para-athletes were under-represented, and the review found only one small intervention trial.",
+      "synthesisCaution": "Readers may treat these pooled group differences (small to moderate, d = 0.26 to 0.45) as individual predictors or as proven causes, when most included studies were cross-sectional.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.limitations: publication bias listed only for career dissatisfaction -> also injury ('There was evidence of publication bias, marginally adjusting the estimated effect size (d=0.29)') and concussion after outlier removal",
+            "paper.findings + paper.limitations: career dissatisfaction and adverse life events were pooled on global anxiety/depression scores, not anxiety alone ('reported higher global anxiety/depression scores'; 'effect of recent adverse life events on global anxiety/depression')",
+            "sourceFile: normalized to inputs.json exactly (non-breaking space)",
+            "evidenceSummary, paper.tldr, paper.practicalImplications, paper.athleteDev: aligned with the global anxiety/depression outcome for career dissatisfaction and adverse life events"
+          ],
+          "residualConcerns": "Outcome construct corrected in several fields (anxiety vs combined anxiety/depression); worth a quick human read.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2041",
+        "synthesisBatch": "pilot-synthesis-batch-144",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 9,
+      "sourceFile": "Higher cardiovascular risk factor burden associated with cumulative concussion history and age-related differences.pdf",
+      "decision": "DEGRADED",
+      "degradedReason": "The article's own DOI is not printed in the text; the full text was searched again, and the only DOIs are in the reference list, including two 10.1097/HTR DOIs (references 9 and 12). All other fields are complete, so the operator may verify the DOI externally and upgrade the decision.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "degradedReason: said 'the only 10.1097/HTR DOI' -> two 10.1097/HTR DOIs are printed, both in the references (ref 9 'doi:10.1097/HTR.0000000000000663', ref 12 'doi:10.1097/HTR.0000000000000273'); a fresh search of the whole text found no own DOI, so DEGRADED with doiMissing true stands",
+            "evidenceSummary, paper.abstract: 'hypertension and hyperlipidemia were linked to worse mood and cognitive scores' -> hypertension on all four outcomes, hyperlipidemia on depression, cognitive function and dyscontrol only (Table 3 hyperlipidemia x age on Anxiety 'p .099'; text: 'Similar age group by hyperlipidemia interactions were observed for PROMIS Depression, Cognitive Function, and Emotional and Behavioral Dyscontrol')",
+            "paper.limitations: added the abstract vs Table 3 conflict for hyperlipidemia (abstract 'P's < .001'; Table 3 .023, <.001, .002, .099)",
+            "populations: removed 'Injured Athletes'; the sample is all former NFL players with a range of concussion histories (12.1% with none), not a sample defined by current injury"
+          ],
+          "residualConcerns": "Own DOI not printed in the text; operator should verify externally. Year 2026 follows the issue header (Vol. 41, No. 5, September-October 2026) although the copyright line says 2025. Concussion and cardiovascular topic is clinically sensitive.",
+          "spotCheckPriority": "high"
+        }
+      }
+    }
+  ]
+}

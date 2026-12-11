@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-143-nutrition-hydration",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Nutrition & Hydration queue positions 11-11. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 11,
+      "sourceFile": "Potential health risks of foodborne performance-enhancing drugs in competitive sports.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 9,
+        "extractedCharacters": 47241,
+        "doi": "10.1016/j.heliyon.2023.e21104",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "primaryDomain": "Nutrition & Hydration",
+      "domains": [
+        "Nutrition & Hydration",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Sports Medicine",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "evidenceSummary": "This review of foodborne performance-enhancing drugs describes a search of two Chinese databases (CNKI and China Biology Medicine) to May 31, 2023, which retrieved 4,647 studies, and groups the drugs by source. It describes residues such as clenbuterol, anabolic steroids and glucocorticoids in meat and animal organs, higenamine and zeranol in plant foods, and DMAA, methylhexanamine and ephedrine-type stimulants in supplements. The authors report no pooled data, screening counts or quality appraisal.",
+      "limitations": "Only two Chinese databases were searched, although the eligibility section says English and Chinese sources were used, and the review gives no screening counts, inclusion numbers or appraisal method. It is coded as a systematic review because a search is described, but the content is a narrative overview, and some key claims carry no citation.",
+      "synthesisCaution": "Staff could read this review as evidence of how often contaminated food causes positive tests; it is a narrative overview whose ranking of food sources in the introduction is uncited, so it does not measure prevalence.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.findings: '634 dietary supplement samples' -> 634 dietary samples, as printed ('out of the 634 dietary samples, 14.8 % (94) contained anabolic steroids')",
+            "studyDesign: checked and kept 'Systematic Review / Meta-analysis' under the INSTRUCTIONS rule ('Use Narrative Review only when no search method is described'); section 2.1 describes a database search ('Data was obtained from two Chinese database: China National Knowledge Infrastructure (CNKI) and China Biology Medicine (CBM). Two databases were searched from inception to May 31st, 2023')"
+          ],
+          "residualConcerns": "Study design is a judgment call: the paper describes a database search, so the house rule gives Systematic Review / Meta-analysis, but it reports no search terms, screening, inclusion counts or appraisal, and its body is a narrative overview with a bibliometric count (4,647 studies, author table). A reviewer may prefer Narrative Review. Section 3.4.3.4 mislabels sibutramine as 'somatotropin (STH)'.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2040",
+        "synthesisBatch": "pilot-synthesis-batch-143",
+        "publishedOn": "2026-12-11"
+      }
+    }
+  ]
+}

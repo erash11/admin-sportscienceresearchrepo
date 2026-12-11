@@ -65,22 +65,6 @@
       }
     },
     {
-      "originalQueueOrder": 74,
-      "sourceFile": "Athlete mental health and wellbeing during the transition into elite sport - Strategies to prepare the system.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) source identity mismatch: the filename names a paper on athlete mental health and wellbeing during the transition into elite sport, but the text is Kittel et al., 'Athlete perceptions of in-person training, extended reality and video technologies for perceptual-cognitive development: A qualitative exploration of developmental American football quarterbacks' perspectives' (International Journal of Sports Science & Coaching, 2026). No part of the text addresses mental health or the transition into elite sport.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "The filename's intended article (mental health during the transition into elite sport) needs its correct PDF sourced; the stored file is Kittel et al. 2026 (DOI 10.1177/17479541251407997) on quarterback perceptual-cognitive training.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 75,
       "sourceFile": "Reciprocal relationships between sleep quality, mental health and the quality of life in elite athletes - A pilot study.pdf",
       "decision": "INCLUDE",

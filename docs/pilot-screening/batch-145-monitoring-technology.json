@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-145-monitoring-technology",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Monitoring & Technology queue positions 1-12. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 1,
+      "sourceFile": "Metabolic power in team and racquet sports - A systematic review with best-evidence synthesis.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 21,
+        "extractedCharacters": 83130,
+        "doi": "10.1186/s40798-022-00525-9",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "primaryDomain": "Monitoring & Technology",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport",
+        "Soccer",
+        "Rugby",
+        "Tennis",
+        "Other Sport"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Collegiate",
+        "Youth / Adolescent",
+        "Adult / Recreational",
+        "Male Athletes",
+        "Female Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "evidenceSummary": "PRISMA systematic review of the metabolic power approach (GPS or LPS acceleration and speed data) in intermittent team and racquet sports, searching four databases on 1 March 2021. Of 947 records, 31 studies were included: 7 physiological validation, 13 methodological validation and 11 conceptual studies, mostly soccer. Study quality (modified Downs and Black checklist, mean 78.6%) was graded with a best-evidence synthesis, because the studies were too heterogeneous for meta-analysis.",
+      "limitations": "The evidence base is small for physiological validation (7 studies, 6 in adults, mostly circuit or shuttle protocols, with player sex unstated in 3) and is mostly soccer, with few youth, female or non-soccer studies. The review does not report pooled effect sizes.",
+      "synthesisCaution": "Readers may take 'valid' as a blanket endorsement, but the physiological validity evidence ranged from conflicting to strong and the authors say it should be treated with caution.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "screeningLimitations + paper.limitations: physiological validation sample called 'mostly adult male soccer players' -> sex was unstated in 3 of 7 and only 2 were all-male ('The sex of the players was not specified in 3 studies... Males [31, 32] and both sexes [29, 33] were studied in 2 studies each')",
+            "paper.athleteDev: 'sampling rate, filtering... change the output' overstated -> review says they 'should be considered' and 'no established procedures exist as yet'",
+            "populations: added Adult / Recreational ('Three studies investigated amateurs [28, 29, 34]')"
+          ],
+          "residualConcerns": "",
+          "spotCheckPriority": "normal"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2042",
+        "synthesisBatch": "pilot-synthesis-batch-145",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 7,
+      "sourceFile": "Concurrent Validity and Reliability of Sprinting Force–Velocity Profile Assessed With GPS Devices in Elite Athletes.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 13,
+        "extractedCharacters": 19934,
+        "doi": "10.1123/ijspp.2021-0339",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Methodological / Validation Study",
+      "primaryDomain": "Monitoring & Technology",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Rugby"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Youth / Adolescent",
+        "Male Athletes"
+      ],
+      "evidenceSummary": "Validation and reliability study of 16 male elite U18 rugby union players from a French national squad training camp, each completing two 50 m sprints measured by a radar and by two Catapult Optimeye S7 GPS units (10 Hz, dual constellation). Against radar, GPS agreed nearly perfectly for maximal sprint speed (r = 0.96) and theoretical maximal velocity V0 (r = 0.94), very largely for Pmax (r = 0.74), largely for tau (r = 0.56) and moderately for F0 (r = 0.48). Inter-unit reliability was high (typical error CV 0.5% to 2.0%; ICC 0.93 to 0.99), but F0 and tau had poor sensitivity because their typical error exceeded the smallest worthwhile change.",
+      "limitations": "The sample is 16 players from one squad, one GPS model and one radar, all on one open grass pitch in a single session, so the agreement may not carry to other devices, settings or squads. Week-to-week variability and sensitivity to change were not measured. The extracted text lacks the two figure images, though their legends and the table are present.",
+      "synthesisCaution": "Staff could read 'valid and reliable alternative to a radar' as applying to every F-v variable, but Table 1 shows large standardised errors for F0 (1.85) and tau (1.48) against radar and poor inter-unit sensitivity for both, so the claim fits MSS and V0 best and Pmax only with moderate error.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "synthesisCaution + paper.practicalImplications: leaned on the 10% to 11% 'mean bias' row, which conflicts with the table's own means (F0 6.98 vs 6.96 N/kg) -> uses standardised TEE (F0 1.85, tau 1.48, Pmax 0.92) and sensitivity rows; Pmax downgraded from 'usable' to moderate error",
+            "paper.athleteDev: 'Pmax and V0 from GPS can track sprint profile changes' contradicted its own next sentence and the authors ('further research is necessary to understand... the sensitivity to changes') -> framed as inter-unit TE below SWC only",
+            "paper.tldr: Pmax no longer grouped with MSS and V0 as matching radar well (r = 0.74 vs 0.96 and 0.94)",
+            "paper.methods: added radar rate and the statistics used",
+            "paper.limitations: added Table 1 inconsistencies and the HAL author-manuscript source",
+            "paper.findings: mean bias % row reported as fact -> standardised TEE values used, with the bias row flagged as inconsistent with the means",
+            "paper.athleteDev: 'F0 and tau need a radar' unsupported -> authors' suggestion of more repetitions for F0 ('this could be improved using more testing repetitions')"
+          ],
+          "residualConcerns": "Text is the HAL accepted manuscript (own DOI printed in the HAL citation line, 2022;17(10):1527-1531), not the publisher PDF; check Table 1 bias and TEE CV rows against the published version. The manuscript header lists 2 tables and 3 figures, but only Table 1 and 2 figure legends are present and no figure images.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2043",
+        "synthesisBatch": "pilot-synthesis-batch-145",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 12,
+      "sourceFile": "Predicting noncontact injuries of professional football players using machine learning.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 21,
+        "extractedCharacters": 76891,
+        "doi": "10.1371/journal.pone.0315481",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Methodological / Validation Study",
+      "primaryDomain": "Monitoring & Technology",
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes"
+      ],
+      "evidenceSummary": "This longitudinal modelling study followed 34 male professional players from one Portuguese first-division team over the 2020-2021 season (217 training sessions and 38 official games) using Catapult GPS data and player descriptors such as position and session type. The team's medical staff recorded 18 traumatic and overload injuries, and SVM, feedforward neural network and AdaBoost models were tested with two-fold, player-split cross-validation. The cost-sensitive SVM (20 features) reached 71.43% sensitivity, 74.19% specificity and AUC 0.85 on test splits, and cost-sensitive AdaBoost (90 features) reached 78.57% sensitivity with 65.02% specificity (AUC 0.72).",
+      "limitations": "The models were built on one team and one season with 18 injury events, and the two test folds contained only 7 and 11 injury records, so sensitivity rests on very few events. Feature ranking and outlier bounds were computed on the full dataset before splitting, and the final models were chosen on the test folds, so the test results are likely optimistic.",
+      "synthesisCaution": "Staff could read the 71-79% sensitivity as a reliable daily injury alarm, but at the reported specificity about one in four non-injury days (SVM) or one in three (AdaBoost) would also be flagged, and the authors say the models were validated only for this team.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.limitations: 'the stated 0.20% injury prevalence implies about 9,000 records' -> stated the arithmetic from the text: fold 1 '1501 ... and 3090' and fold 2 '1410 ... 3082' each contain all 18 injury records (11+7, 7+11), about 0.39-0.40%, versus 'only 0.20% of the observations correspond to injury events'; 0.20% equals 18/9,083, the two folds summed",
+            "paper.limitations: added that one of the 18 injuries was a contusion ('contusions (1 injury, 5.56%)') and 10 occurred in matches",
+            "populations: removed 'Injured Athletes'; the sample is a whole squad of 34 players, not a sample defined by injury status"
+          ],
+          "residualConcerns": "The fold composition cannot be reconciled from the text (training sets hold only injured players; total dataset size is never stated). Test metrics rest on 7 and 11 injury records per fold and on test-fold model selection ('The final best models were then selected considering the highest GMEAN in the testing splits').",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2044",
+        "synthesisBatch": "pilot-synthesis-batch-145",
+        "publishedOn": "2026-12-11"
+      }
+    }
+  ]
+}
