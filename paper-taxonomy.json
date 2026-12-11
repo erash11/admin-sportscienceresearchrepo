@@ -47826,6 +47826,29 @@
       "sourceVerification": "Verified local PDF",
       "reviewStatus": "Full-text screened and published",
       "taxonomySource": "full-text-screening"
+    },
+    {
+      "id": "2025",
+      "domains": [
+        "Training & Performance",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational",
+        "Collegiate",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
     }
   ]
 }
