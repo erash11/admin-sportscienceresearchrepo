@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "batchId": "pilot-synthesis-batch-145",
+  "sourceScreeningBatch": "batch-145-monitoring-technology",
+  "preparedOn": "2026-12-11",
+  "records": [
+    {
+      "sourceFile": "Metabolic power in team and racquet sports - A systematic review with best-evidence synthesis.pdf",
+      "paper": {
+        "id": "2042",
+        "year": 2022,
+        "citation": "Brochhagen J, Hoppe MW. Metabolic Power in Team and Racquet Sports: A Systematic Review with Best-Evidence Synthesis. Sports Medicine - Open. 2022;8:133.",
+        "doi": "10.1186/s40798-022-00525-9",
+        "abstract": "This PRISMA systematic review examined the validity of the metabolic power approach for estimating metabolic load in intermittent team and racquet sports. Thirty-one studies were included (7 physiological validation, 13 methodological validation, 11 conceptual), and a best-evidence synthesis graded the direction and strength of the evidence.",
+        "tldr": "Metabolic power from GPS or LPS data is methodologically sound as a load measure in team sports, but its agreement with oxygen uptake is inconsistent. Read its estimates with the walking, terrain and energy-supply limits the review describes.",
+        "methods": "Systematic review following PRISMA, searching PubMed, Cochrane Library, Web of Science and BISp-surf on 1 March 2021. Studies were scored with a modified 12-item Downs and Black checklist and graded with a best-evidence synthesis based on Asker et al.; no meta-analysis was done.",
+        "findings": "Physiological validation: GPS or LPS metabolic power gave lower energy expenditure than oxygen uptake during team-sport circuits (strong evidence), while correlations with oxygen uptake ranged from small to large (conflicting evidence). Methodological validation: distance at high metabolic power exceeded high-speed running distance in 6 studies (strong evidence), with very large to near-perfect correlations with high-speed running in 2 studies (strong evidence).",
+        "limitations": "Only 7 physiological validation studies exist, mostly in adults and with player sex unstated in 3, and few studies include youth, female or non-soccer players. The authors state that many validation studies applied the approach incorrectly, for example by including collisions or resting periods. Selection bias cannot be excluded, and no pooled analysis was possible.",
+        "practicalImplications": "Use metabolic power alongside high-speed running distance, since it also counts low-speed accelerations that speed thresholds miss. Do not treat GPS metabolic power as equal to oxygen-uptake energy expenditure: it was lower than oxygen uptake during collision and multidirectional circuits. Check which equivalent threshold is used, because the review notes 15.5 km/h equals 20 W/kg for constant-speed running while most studies used 14.4 km/h.",
+        "athleteDev": "Performance Application: Metabolic power can compare relative external load within a sport, position or surface, especially for accelerations and decelerations. The review notes that sampling rate and filtering affect the acceleration data the method relies on, with no established processing procedure yet, and that surface changes the estimate, so compare only data collected and processed the same way.",
+        "rtp": "Return to Sport Application: This review covers players without diseases or injuries and cannot inform return-to-sport decisions or injury-rehabilitation load prescription."
+      }
+    },
+    {
+      "sourceFile": "Concurrent Validity and Reliability of Sprinting Force–Velocity Profile Assessed With GPS Devices in Elite Athletes.pdf",
+      "paper": {
+        "id": "2043",
+        "year": 2022,
+        "citation": "Clavel P, Leduc C, Morin J-B, Owen C, Samozino P, Peeters A, et al. Concurrent Validity and Reliability of Sprinting Force-Velocity Profile Assessed With GPS Devices in Elite Athletes. International Journal of Sports Physiology and Performance. 2022;17(10):1527-1531.",
+        "doi": "10.1123/ijspp.2021-0339",
+        "abstract": "The study compared sprint force-velocity profiles from two GPS units with a radar in 16 elite U18 rugby union players and tested the reliability of the GPS units against each other. Moderate to nearly perfect correlations were found for the output variables, with small-to-large typical errors, and trivial-to-small coefficients of variation for inter-unit reliability.",
+        "tldr": "In elite U18 rugby players, 10 Hz Catapult GPS units matched radar closely for maximal sprint speed and V0, less closely for Pmax, and agreed well with each other. The F0 and tau estimates were less accurate and less sensitive, so they should not be used to detect small changes.",
+        "methods": "Sixteen U18 rugby players completed two 50 m sprints on an open grass pitch at the start of a training session, measured by a radar (46.875 Hz) and two side-by-side 10 Hz dual-constellation GPS units, with the same script fitting the F-v profile from each source. Validity used Bland-Altman bias, typical error of the estimate and Pearson correlations; inter-unit reliability used typical error as a CV, ICC and comparison with the smallest worthwhile change.",
+        "findings": "Radar-GPS correlations were nearly perfect for MSS (0.96) and V0 (0.94), very large for Pmax (0.74), large for tau (0.56) and moderate for F0 (0.48). Standardised typical errors of the estimate were small for MSS (0.29) and V0 (0.36), moderate for Pmax (0.92) and large for tau (1.48) and F0 (1.85); the printed mean bias row (1.7% to 11.3%) does not match the group means and is not relied on here. Inter-unit typical error was 0.5% to 2.0% with ICCs of 0.93 to 0.99, and sensitivity was good for MSS, V0 and Pmax but poor for F0 and tau.",
+        "limitations": "The sample is small and from one squad, and only one GPS model (Catapult Optimeye S7) was tested against one radar, which the authors treat as the reference rather than a force-plate gold standard; week-to-week and change-detection reliability were not tested. The text calls F0 errors small to moderate and the devices valid and reliable overall, but Table 1 shows large standardised errors and poor sensitivity for F0 and tau; the table values are used here. Table 1 is internally inconsistent in places (the mean bias percentages of 8% to 11% for Pmax, F0 and tau do not match the near-identical radar and GPS means, and the TEE CV row repeats the standardised TEE values), and the text is the HAL author manuscript without its figures.",
+        "practicalImplications": "MSS and V0 from these Catapult GPS units can stand in for radar sprint profiling, and the units can be used interchangeably. Pmax carries moderate error against radar, so do not mix GPS and radar Pmax values, and do not use F0 or tau for individual monitoring or small pre-post changes.",
+        "athleteDev": "Performance Application: GPS-derived MSS, V0 and Pmax had inter-unit typical errors below the smallest worthwhile change, which makes them candidates for routine sprint profiling, while the authors suggest F0 sensitivity could improve with more sprints per test (4 to 6 in a warm-up). The paper did not test whether GPS can detect training-related change.",
+        "rtp": "Return to Sport Application: This validation study tested players in a training session and did not assess injured athletes or return-to-play decisions, so it cannot inform return to sport."
+      }
+    },
+    {
+      "sourceFile": "Predicting noncontact injuries of professional football players using machine learning.pdf",
+      "paper": {
+        "id": "2044",
+        "year": 2025,
+        "citation": "Freitas DN, Mostafa SS, Caldeira R, Santos F, Fermé E, Gouveia ÉR, et al. Predicting noncontact injuries of professional football players using machine learning. PLoS ONE. 2025;20(1):e0315481.",
+        "doi": "10.1371/journal.pone.0315481",
+        "abstract": "Using GPS metrics and player descriptors from one professional squad over a season, the authors trained SVM, feedforward neural network and AdaBoost models to flag injury days. With cost-sensitive learning, the SVM (20 features) detected 71.43% of test-fold injuries with 74.19% specificity, and AdaBoost (90 features) detected 78.57% with 65.02% specificity.",
+        "tldr": "Machine learning models built on GPS data and player descriptors flagged injury days in one professional squad, with 71% to 79% sensitivity on test data. The false-alarm rate was high and the models rest on 18 injuries from one team, so they need external validation before use in decisions about individual players.",
+        "methods": "Longitudinal study of 34 male professional players from one Portuguese first-division team, using Catapult GPS data that gave 424 metrics per player-day, plus descriptors such as position, session type, day of week and match result. Zero-value 'dummy days' were added to capture rest, outliers were capped, and features were ranked with mRMR and a wrapper search over 10 to 260 features. SVM, feedforward neural network and AdaBoost were evaluated with two-fold, player-split cross-validation, with cost-sensitive and standard learning, and each combination was run 500 times.",
+        "findings": "Cost-sensitive SVM (20 features) reached 71.43% sensitivity, 74.19% specificity, 74.22% accuracy and AUC 0.85 on test splits, and cost-sensitive AdaBoost (90 features) reached 78.57% sensitivity, 65.02% specificity and AUC 0.72. AdaBoost's training results were near-perfect (specificity 100%, AUC 1.00), a large gap from its test results. Across the 500 runs, test sensitivity averaged 71.43% (SD 0.00) for the SVM and 68.09% (SD 5.82) for AdaBoost, and position and session type were among the key features.",
+        "limitations": "The text says 0.20% of observations were injury events, but each fold holds all 18 injury records within 4,591 and 4,492 records (about 0.39% to 0.40%), the two folds differ by 99 records, and 0.20% matches only the two folds added together (18 of 9,083), so the dataset makeup cannot be reconstructed. The injury label covers 18 traumatic and overload injuries from the club's list (10 in matches, one a contusion), and the paper does not report how many were noncontact. Feature choice and final model selection used the test folds, so the test metrics are likely optimistic.",
+        "practicalImplications": "Staff could use this approach as a research prototype for flagging high-risk days, not as a rule for sidelining players, because about one in four non-injury days would be flagged by the SVM (1 minus 74.19% specificity). The alert threshold can be moved to trade sensitivity for false alarms, as the authors describe, but the paper does not test that trade-off on new data.",
+        "athleteDev": "The paper names position, session type, velocity and acceleration bands, and player load as the most important features, which gives performance staff a shortlist of GPS metrics to review for load planning. The models use data the club already collects without questionnaires, but the paper does not link these features to performance outcomes.",
+        "rtp": "The study does not address return to sport, rehabilitation or clearance decisions, so it cannot inform when an injured player returns."
+      }
+    }
+  ]
+}

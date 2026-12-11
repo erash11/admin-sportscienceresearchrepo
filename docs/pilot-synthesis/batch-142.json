@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchId": "pilot-synthesis-batch-142",
+  "sourceScreeningBatch": "batch-142-rehabilitation-return-to-sport",
+  "preparedOn": "2026-12-11",
+  "records": [
+    {
+      "sourceFile": "Return to match running performance after a hamstring injury in elite football - A single-centre retrospective cohort study.pdf",
+      "paper": {
+        "id": "2039",
+        "year": 2022,
+        "citation": "Hoppen MI, Reurink G, de Boode VA, van der Kaaden L, Jagtman L, Glazenburg T, et al. Return to match running performance after a hamstring injury in elite football: a single-centre retrospective cohort study. BMJ Open Sport & Exercise Medicine. 2022;8:e001240.",
+        "doi": "10.1136/bmjsem-2021-001240",
+        "abstract": "Retrospective cohort study of 18 acute hamstring injuries in 15 players from a professional club's youth and first teams, measuring how many matches and days it took to return to pre-injury match running performance (maximal velocity, total distance, high-intensity distance and sprint distance). Performance was compared with each player's own pre-injury average from the last five matches.",
+        "tldr": "In this single-club sample, most players returned to their pre-injury match top speed within two matches of return to play, and total distance returned to baseline in the first match. Use each player's own pre-injury baseline when judging return to match performance.",
+        "methods": "Single-centre retrospective cohort from medical records and match tracking data (Inmotio 45 Hz optical or local positioning tracking for most matches, Catapult 10 Hz GPS when that was not possible), 2017 to 2020. Distances were expressed per minute played (m/min), and pre-injury performance was the individual 95% CI from the last five matches with at least 45 minutes played. Return to performance was the first post-return match of at least 45 minutes that reached the lower CI bound, and results were summarized descriptively.",
+        "findings": "Fifteen of 18 injuries (83%) reached pre-injury maximal velocity within two matches (median 2, IQR 1 to 2); 9 (50%) did so in the first match. Days to pre-injury maximal velocity had a median of 11 (IQR 4 to 23), while total, high-intensity and sprint distance had medians of 5 days each. In the first match after return, 100% of injuries reached pre-injury total distance, 94% sprint distance and 89% high-intensity distance.",
+        "limitations": "No control group was included, the sample was a convenience sample with no a priori sample size calculation, and two players contributed five injuries, so the injuries are not independent. The lower-bound CI threshold may be too lenient to detect smaller deficits, the tracking systems were used interchangeably, and rehabilitation protocols were not standardized. Early re-injuries were excluded, so re-injury risk cannot be judged from this study.",
+        "practicalImplications": "After a hamstring injury, plan for most players to be near pre-injury match top speed within two matches of return, and track maximal velocity and per-minute distances in those matches. Judge each player against his own pre-injury level from his last five matches of at least 45 minutes, as this study did; the authors suggest that relating it to the team average might detect deficits more accurately. High-intensity distance reached baseline in 89% of first matches, so it may need more than one match for some players.",
+        "athleteDev": "Performance Application: Individual baselines from the last five matches of at least 45 minutes can show when maximal velocity and per-minute distances are back to pre-injury level. In this cohort most injuries were back within two matches, so return-to-performance tracking should focus on those matches.",
+        "rtp": "Return to Sport Application: Supports a match-performance check in the first two matches after return, when most injuries were back near pre-injury maximal velocity. It does not show full recovery, because the return criterion was lenient, there was no control group, and early re-injuries were excluded."
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "batchId": "pilot-synthesis-batch-143",
+  "sourceScreeningBatch": "batch-143-nutrition-hydration",
+  "preparedOn": "2026-12-11",
+  "records": [
+    {
+      "sourceFile": "Potential health risks of foodborne performance-enhancing drugs in competitive sports.pdf",
+      "paper": {
+        "id": "2040",
+        "year": 2023,
+        "citation": "Wei M, Wang J. Potential health risks of foodborne performance-enhancing drugs in competitive sports. Heliyon. 2023;9:e21104.",
+        "doi": "10.1016/j.heliyon.2023.e21104",
+        "abstract": "This review groups foodborne performance-enhancing drugs by source: animal-derived foods, plant-derived foods and synthetic supplements. It names beta-agonists, anabolic steroids and glucocorticoids in animal products, higenamine and zeranol in plant foods, and DMAA, methylhexanamine and ephedrine-type stimulants in supplements. The authors recommend targeted anti-doping education, regularly updated prohibited lists and stronger market surveillance.",
+        "tldr": "Food and supplements can contain banned performance-enhancing drugs, including clenbuterol, anabolic steroids, higenamine, zeranol, DMAA and methylhexanamine, and these can cause positive doping tests. The review recommends anti-doping education for athletes, regularly updated prohibited lists and stronger checks on supplements.",
+        "methods": "Review with a stated database search: CNKI and China Biology Medicine (CBM) were searched from inception to May 31, 2023, with manual searches added. The search retrieved 4,647 related studies; duplicates were excluded and the most recent version of each study was kept. English and Chinese references were used, but no screening process, number of included studies or appraisal tool is reported.",
+        "findings": "The review cites an IOC investigation in which 94 of 634 dietary samples (14.8%) contained anabolic steroids not shown on the label. It describes clenbuterol as the most common beta-agonist in anti-doping tests and methylhexanamine as causing over 10% of positive tests in competitive sport. Methylhexanamine positive cases were 123 (21.4% of stimulants) in 2010 and 283 (39.4%) in 2011, according to WADA laboratory reports.",
+        "limitations": "Only two Chinese databases were searched, although the eligibility section says English and Chinese sources were used, and no screening counts, quality appraisal or inclusion numbers are reported. Section 3.4.3.4 calls sibutramine 'somatotropin (STH)' while describing its structure, and the cited reference is about sibutramine. Some claims, including the ranking of food sources in the introduction and the statement that adding DMBA-type compounds violates standing regulations, carry no citation.",
+        "practicalImplications": "Teams could follow the review's advice to learn what sports foods contain, keep the prohibited list current and give athletes targeted anti-doping education. The review also notes that buying animal products from designated suppliers and knowing what is in each supplement reduce contamination risk, but it does not test those steps.",
+        "athleteDev": "The review has little direct performance content; it treats foods and supplements as performance aids and warns that they carry health and doping risks. For performance staff, the practical point is that supplements and herbal products may contain undeclared prohibited ingredients, so they need checking before any benefit is considered.",
+        "rtp": "The review does not address return to sport, rehabilitation or clearance decisions, so it cannot inform those decisions."
+      }
+    }
+  ]
+}

@@ -456,22 +456,6 @@
       }
     },
     {
-      "originalQueueOrder": 70,
-      "sourceFile": "Determinants of anxiety in elite athletes- a systematic review and meta-analysis.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch. The filename names a systematic review and meta-analysis on determinants of anxiety in elite athletes, but the extracted text is a different article: Anderson et al., Determining the True Incidence of Glenohumeral Instability Among Players in the National Football League (Orthopaedic Journal of Sports Medicine, 2023), a descriptive epidemiology study of shoulder instability in NFL players. The word anxiety does not appear anywhere in the text.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "The source PDF holds the wrong article (Anderson et al. 2023, NFL glenohumeral instability, OJSM, DOI 10.1177/23259671231198025). The correct anxiety meta-analysis PDF should be located; the shoulder-instability paper could be screened separately if wanted.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 71,
       "sourceFile": "Neurocognitive Deficits Associated                        With ADHD in Athletes- A Systematic Review.pdf",
       "decision": "INCLUDE",

@@ -19,12 +19,24 @@ def short(text, n=260):
     text = re.sub(r"\s+", " ", text or "").strip()
     return text if len(text) <= n else text[: n - 3].rstrip() + "..."
 
-IDENTITY = re.compile(r"identity mismatch|different article|^the pdf is a|^the local pdf contains", re.I)
-mismatch = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.search(r.get("exclusionReason", ""))]
+IDENTITY = re.compile(r"(?<!not an )identity mismatch|different article|^the pdf is a|^the local pdf contains", re.I)
+identity = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.search(r.get("exclusionReason", ""))]
+# Wrong PDFs fixed outside a re-screen (paper published from Zotero, or already in the library under another file).
+RESOLVED = json.load(open(f"{R}/docs/wrong-pdf-resolved.json", encoding="utf8"))
+assert all(v.get("batch") for v in RESOLVED.values()), "each wrong-pdf-resolved.json entry needs its batch"
+# A resolution covers only the screening batch it names; a later mismatch for the same file stays open.
+# It also counts only while its paper is still published with the same DOI.
+PUBLISHED_DOI = {str(p["id"]): (p.get("doi") or "").strip().lower()
+                 for p in json.load(open(f"{R}/papers.json", encoding="utf8"))}
+def is_resolved(b, r):
+    v = RESOLVED.get(r["sourceFile"], {})
+    return v.get("batch") == b and PUBLISHED_DOI.get(str(v.get("paperId"))) == (v.get("doi") or "").strip().lower() != ""
+mismatch = [(b, r) for b, r in identity if not is_resolved(b, r)]
+resolved = [(b, r) for b, r in identity if is_resolved(b, r)]
 degraded = [(b, r) for b, r in rows if r["decision"] == "DEGRADED"]
 DUP = re.compile(r"^(duplicate publication|already represented)", re.I)
 dups = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and DUP.search(r.get("exclusionReason", ""))]
-scope = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and (b, r) not in mismatch and (b, r) not in dups]
+scope = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and (b, r) not in identity and (b, r) not in dups]
 
 def is_unreadable(r):
     return re.search(r"unreadable|could not open|no readable|truncated|scanned|image-only", r.get("degradedReason", ""), re.I)
@@ -54,6 +66,10 @@ out = [
 ]
 for b, r in mismatch:
     out += [f"- **{r['sourceFile']}** ({b})", f"  - In the file instead: {short(r.get('exclusionReason'))}"]
+if resolved:
+    out += ["", f"Resolved, no action ({len(resolved)}; listed in `docs/wrong-pdf-resolved.json`):", ""]
+    for b, r in resolved:
+        out += [f"- {r['sourceFile']} ({b}): ID {RESOLVED[r['sourceFile']]['paperId']}"]
 out += [
     "",
     "## 2. DEGRADED: DOI not printed in the PDF",

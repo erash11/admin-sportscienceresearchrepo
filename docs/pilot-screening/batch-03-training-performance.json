@@ -89,20 +89,6 @@
       }
     },
     {
-      "originalQueueOrder": 3,
-      "sourceFile": "Metabolic power in team and racquet sports - A systematic review with best-evidence synthesis.pdf",
-      "decision": "EXCLUDE",
-      "sourceVerification": {
-        "status": "FAIL",
-        "pages": 13,
-        "extractedCharacters": 73250,
-        "expectedTitle": "Metabolic power in team and racquet sports: A systematic review with best-evidence synthesis",
-        "actualTitle": "Metabolic Consequences of Anabolic Steroids, Insulin, and Growth Hormone Abuse in Recreational Bodybuilders: Implications for the World Anti-Doping Agency Passport",
-        "actualDoi": "10.1186/s40798-024-00697-6"
-      },
-      "exclusionReason": "Source identity mismatch: the local PDF contains an unrelated cross-sectional hormone-doping study rather than the metabolic-power systematic review named by the file."
-    },
-    {
       "originalQueueOrder": 4,
       "sourceFile": "The use of biologics in NFL athletes - An expert consensus of NFL team physicians.pdf",
       "decision": "INCLUDE",

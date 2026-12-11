@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-141-sports-medicine-injury",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Sports Medicine & Injury queue positions 2-13. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 2,
+      "sourceFile": "Clinical outcome following concussion among college athletes with a history of prior concussion - A systematic review.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 16,
+        "extractedCharacters": 80535,
+        "doi": "10.1186/s40798-022-00528-6",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "primaryDomain": "Sports Medicine & Injury",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport",
+        "Brain Health & Psychology"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Rehabilitation"
+      ],
+      "sports": [
+        "Mixed / General Sport",
+        "American Football",
+        "Rugby"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes"
+      ],
+      "evidenceSummary": "PRISMA systematic review of 16 studies (15 cohort, 1 case-control) of college-age athletes with sport-related concussion, with a mean Newcastle-Ottawa score of 5.4 out of 9. Seven of 16 studies (43.8%) reported a statistically significant association between prior concussion and worse outcome, including 4 of 13 on symptom duration (30.8%) and 2 of 7 on time to return to play (28.6%). The authors judged the overall evidence modest and unresolved.",
+      "limitations": "Only 3 of the 16 studies were designed to test prior concussion as a predictor; the rest treated it as a demographic variable or covariate, and about half had 50 or fewer athletes with a prior concussion. Effect sizes were rarely reported, so the review relies on a likelihood-ratio heuristic that depends on assumed power and alpha.",
+      "synthesisCaution": "Staff may read the 43.8% significant-study figure as proof that a prior concussion slows recovery, when the authors call the evidence modest and mixed and the likelihood ratios for symptom duration and return to play favored no association.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.practicalImplications: 'The few positive findings, mostly for three or more prior concussions' unsupported (positive studies include large NCAA surveillance samples coded as any recurrent concussion) -> the 3+ threshold comes mainly from studies outside the review and small subgroups ('the subsample of adolescents with 3 or more prior concussions was small (n = 15)')",
+            "paper.findings: added the timing pattern ('each of these 5 studies (100%) reported at least one worse outcome... only 2 studies (25%)')"
+          ],
+          "residualConcerns": "Concussion topic, clinically sensitive. Funding in part from the National Football League (funder not involved in design or analysis).",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2035",
+        "synthesisBatch": "pilot-synthesis-batch-141",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 3,
+      "sourceFile": "Short-term change on physical capacities of football players within few days before ACL-injury - A retrospective case-control study.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 10,
+        "extractedCharacters": 44255,
+        "doi": "10.1186/s13102-025-01518-3",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Case-control Study",
+      "primaryDomain": "Sports Medicine & Injury",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes"
+      ],
+      "evidenceSummary": "Retrospective case-control study of 42 male professional players with an ACL rupture (Bundesliga and 2. Bundesliga, 2016 to 2024) and 42 same-club, same-position controls, comparing official match statistics over the 10 matches before injury. Maximum speed was higher in injured players at matchday 2 (31.5 vs 30.3 km/h; p = 0.005) and across the last four, three and two matches (p = 0.015 to 0.031), and minutes played were lower at matchday 2 (p = 0.046). Distance, sprint count, pass accuracy and duel counts showed no significant group differences, and duel success rate differed only at matchday 6, where injured players had the higher rate (56.6% vs 44.7%; p = 0.038).",
+      "limitations": "Data came from a public match-statistics site, with no training load or GPS data, and the design did not control for prior knee injury, limb alignment or neuromuscular status. With 42 cases and many comparisons (11 matchdays, 3 aggregated windows, 7 parameters) and no correction reported, the findings are hypothesis-generating.",
+      "synthesisCaution": "The authors' framing as 'predictive' and as 'relative risk' overreads a retrospective case-control comparison, whose odds ratios cannot predict ACL rupture for an individual; the maximum-speed signal is significant at one matchday among many tests.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "evidenceSummary + paper.findings: matchday 6 duel success given without direction -> injured players were higher ('At matchday 6, injured players exhibited a significantly higher duel success rate'; Table 1: 56.6 vs 44.7)",
+            "paper.limitations: added that the authors' integrated 'risk constellation' interpretation rests on non-significant parameters ('Although distance covered, sprint count, and pass accuracy did not individually differentiate'); trimmed to 3 sentences",
+            "sourceFile: 'ACL-Injury' -> 'ACL-injury' to match inputs.json exactly"
+          ],
+          "residualConcerns": "Table 1 matchday 1 maximum speed SD of 91.5 km/h is likely a typo in the source. Many uncorrected comparisons; treat as hypothesis-generating.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2036",
+        "synthesisBatch": "pilot-synthesis-batch-141",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 8,
+      "sourceFile": "Dynamic loading assessment at the fifth metatarsal in elite athletes with a history of Jones fracture.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 1,
+        "extractedCharacters": 3563,
+        "doi": "10.1177/2325967116S00123",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Case-control Study",
+      "primaryDomain": "Sports Medicine & Injury",
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Injured Athletes",
+        "Healthy Athletes"
+      ],
+      "evidenceSummary": "This conference abstract compares 8 elite athletes with a prior Jones fracture against 8 age-, gender- and position-matched athletes without foot injury. Wireless pressure-mapping insoles recorded loads during walking, running and cutting, with and without each athlete's standard corrective insole. The Jones fracture group had higher peak pressure (183 vs 138 kPa), mean pressure (124 vs 95 kPa) and maximum force (15 vs 12 %BW) at the fifth metatarsal base during walking and running (all P<0.05), and the corrective insole did not significantly reduce these loads during running or cutting.",
+      "limitations": "This is a one-page abstract with 16 athletes (8 per group), no reported sex, sport or injury timing, and no effect sizes; the dispersion statistic behind the plus-minus values is not stated. The matched comparison shows group differences at one time point, so it cannot show that high loads cause Jones fractures or predict who will fracture.",
+      "synthesisCaution": "Staff could over-read this abstract as proof that high fifth-metatarsal loads cause Jones fractures or that corrective insoles never offload that area; significant group differences were reported for walking and running only, and the injury-prediction claim in the conclusion was not tested.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "synthesisCaution, paper.limitations: said differences were significant 'only' for walking and running, implying cutting was tested and null -> the abstract reports between-group results for walking and running and gives none for cutting ('at the fifth metatarsal base during walking and running compared to uninjured matched controls (all P<0.05)')",
+            "decision: checked and kept INCLUDE; the text is the complete AOSSM 2016 meeting abstract titled 'Dynamic Loading Assessment at the Fifth Metatarsal in Elite Athletes with a history of Jones Fracture', with its own DOI printed ('DOI: 10.1177/2325967116S00123'), so neither identity mismatch nor DEGRADED applies"
+          ],
+          "residualConcerns": "Evidence is a one-page conference abstract (Orthop J Sports Med 4(7) suppl 4); the DOI belongs to the abstract supplement entry. The text cannot show whether a full-length paper with the same title exists; a reviewer may prefer the full paper if one is found.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2037",
+        "synthesisBatch": "pilot-synthesis-batch-141",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 13,
+      "sourceFile": "Quadriceps Morphology 6- to 60-Months After Anterior Cruciate Ligament Tear.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 12,
+        "extractedCharacters": 53982,
+        "doi": "10.1111/sms.70109",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Cross-sectional Study",
+      "primaryDomain": "Sports Medicine & Injury",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational"
+      ],
+      "evidenceSummary": "This exploratory cross-sectional study compared vastus lateralis biopsies from 21 adults aged 19 to 35 with a first-time ACL tear 6 to 60 months earlier (median 23 months) and 20 uninjured controls (41 of 47 enrolled completed). After adjustment for fat-free mass and Tegner score, knee extensor concentric and eccentric strength and rate of torque development were lower in the ACL group (adjusted concentric difference -39.3 Nm, 95% CI -54.2 to -20.5), but fibre-type cross-sectional area, fibre-type proportions and extracellular matrix area did not differ between groups or between legs.",
+      "limitations": "There was no a priori sample size calculation, so the null morphology results cannot rule out small differences, and the study is hypothesis-generating. It is a single cross-sectional snapshot with no change over time, and 78% of the ACL group had reconstruction, so the findings may not transfer to non-operative management or to early post-injury.",
+      "synthesisCaution": "Staff could read the null biopsy results as proof that muscle size and fibre type recover on their own or with exercise, but the study cannot show change over time, and the authors' suggestion that atrophy 'may resolve' with continued training is not tested.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.limitations: 'Tables 2 and 4 report 23 and 22 ACL participants ... so the analysed sample is unclear' -> the attrition text explains the counts ('three participants provided no data after enrollment, one completed only the questionnaires, and another completed everything but the muscle biopsies'); added unusable biopsies ('21.4% (9/42) of the ACL group's and 20% (8/40) of the uninjured control group's muscle biopsies were unusable')",
+            "paper.limitations: 'controls were recreationally active rather than competitive' -> uninjured group had fewer competitive athletes ('selection bias due to fewer competitive athletes in the uninjured group, the Tegner Activity Score was accounted for')",
+            "evidenceSummary, paper.findings: between-group strength deficits now labelled as adjusted (Table 4 footnote 'Adjusted for current Tegner Activity Score and fat-free mass'), with raw means (182.5 vs 191.8 Nm) and the within-ACL between-leg deficit (-27.7 and -38.0 Nm) added",
+            "paper.practicalImplications, paper.athleteDev, paper.rtp: 'stayed lower for up to five years' and 'persistent ... up to 60 months' -> deficits present a median 23 months after tear ('Time since injury (mon) 23.0 (15.5, 32.3)'); a cross-sectional sample cannot show persistence over time"
+          ],
+          "residualConcerns": "RTD deficit is significant between groups (adjusted -0.16 Nm/ms) but not between legs within the ACL group for RTD100; staff should not read RTD as a clear limb deficit. Sample mixes 78% reconstructed and 22% non-operative.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2038",
+        "synthesisBatch": "pilot-synthesis-batch-141",
+        "publishedOn": "2026-12-11"
+      }
+    }
+  ]
+}

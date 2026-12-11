@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "batchId": "pilot-synthesis-batch-141",
+  "sourceScreeningBatch": "batch-141-sports-medicine-injury",
+  "preparedOn": "2026-12-11",
+  "records": [
+    {
+      "sourceFile": "Clinical outcome following concussion among college athletes with a history of prior concussion - A systematic review.pdf",
+      "paper": {
+        "id": "2035",
+        "year": 2022,
+        "citation": "Gaudet CE, Iverson GL, Kissinger-Knox A, Van Patten R, Cook NE. Clinical Outcome Following Concussion Among College Athletes with a History of Prior Concussion: A Systematic Review. Sports Medicine - Open. 2022;8:134.",
+        "doi": "10.1186/s40798-022-00528-6",
+        "abstract": "This PRISMA systematic review asked whether a history of prior concussion is associated with worse clinical outcomes after a subsequent sport-related concussion in college-age athletes. Sixteen studies met the criteria, and the synthesis combined a likelihood-ratio heuristic with a narrative review because effect sizes were rarely reported.",
+        "tldr": "Whether a prior concussion makes a college athlete recover more slowly from the next one remains unresolved. The published studies are mixed, and most found no association for symptom duration or return to play.",
+        "methods": "PRISMA systematic review searching nine databases in three overlapping windows through May 2021, plus reference lists. Risk of bias was rated with the Newcastle-Ottawa Scale, and a likelihood-ratio heuristic summarized how many studies reported significant results; a meta-analysis was not feasible because effect sizes were rarely reported.",
+        "findings": "Seven of 16 studies (43.8%) reported at least one significant association between prior concussion and worse outcome in primary analyses; 4 of 13 symptom-duration studies (30.8%) and 2 of 7 return-to-play studies (28.6%) did. The likelihood ratios favored an association across all studies (218.07 at 80% power and 5% alpha; 3.76 at 45% power and 25% alpha), but favored no association for symptom duration (18.78; 1.55) and return to play (9.45; 1.46). All 5 studies that counted concussions sustained during the study period reported at least one worse outcome, against 2 of 8 studies that counted only concussions sustained before the study.",
+        "limitations": "Most studies were not designed to test prior concussion as a predictor, several were likely underpowered, and prior-concussion details such as loss of consciousness, age at first injury and time since the last injury were largely missing. Prior-concussion history was often self-reported or its method not stated. Studies spanned 2004 to 2021, so management practices changed; the review was limited to English-language, published work.",
+        "practicalImplications": "Do not treat prior concussion history alone as a reliable predictor of slower recovery, because most studies found no association for symptom duration or return to play. Record prior concussions as a count with dates and severity features, not only yes or no, so future risk estimates can use them. The three-or-more threshold the authors highlight rests mainly on studies outside this review and on small subgroups, so treat it as a hypothesis, not a rule.",
+        "athleteDev": "Performance Application: No direct performance application. The paper supports recording a detailed concussion history, as the consensus statement the authors cite requires, so later risk review has usable data.",
+        "rtp": "Return to Sport Application: Limited. Staff should not use a prior concussion alone to predict a longer return to play, because most studies found no association; the review cannot support individual return-to-play timelines."
+      }
+    },
+    {
+      "sourceFile": "Short-term change on physical capacities of football players within few days before ACL-injury - A retrospective case-control study.pdf",
+      "paper": {
+        "id": "2036",
+        "year": 2026,
+        "citation": "Kopf A, Getzreiter M, Wittke A, Nokay E, Gesslein M, Alt V, et al. Short-term change on physical capacities of football players within few days before ACL-injury: a retrospective case-control study. BMC Sports Science, Medicine and Rehabilitation. 2026;18:63.",
+        "doi": "10.1186/s13102-025-01518-3",
+        "abstract": "Retrospective case-control study of 42 professional male football players with an ACL rupture and 42 matched controls, comparing official match performance over the 10 matches before injury. Maximum speed and playing minutes were the parameters that differed between groups, while distance, sprints, pass accuracy and duel counts did not show consistent differences.",
+        "tldr": "In this small retrospective comparison, players who tore their ACL had higher maximum speed and fewer minutes in the matches just before injury than matched teammates. The pattern is hypothesis-generating and is not a validated injury-prediction tool.",
+        "methods": "Retrospective case-control design using match statistics from Kicker.de for the 10 matches before each ACL rupture, with cases drawn from the German ACL register. Each injured player was paired with one non-injured control from the same club and position. Independent t-tests compared groups at each matchday and over the last four, three and two matches, with odds ratios from upper and lower quartile thresholds.",
+        "findings": "Maximum speed was higher in injured players at matchday 2 (31.5 vs 30.3 km/h; p = 0.005; OR 3.42) and across the last four, three and two matches (p = 0.015 to 0.031). Minutes played were lower at matchday 2 (76.0 vs 82.2 min; p = 0.046) and over the last four and three matches (p = 0.027 and 0.044). Duel success rate was higher in injured players at matchday 6 only (56.6% vs 44.7%; p = 0.038), and distance, sprint count, pass accuracy and duel counts showed no significant group differences.",
+        "limitations": "Match statistics came from a public site, with no training load or GPS data, and prior knee injury, limb alignment and neuromuscular status were not controlled. No correction for the many comparisons is reported, the maximum-speed result is significant at a single matchday plus overlapping aggregated windows, and the Discussion's 'risk constellation' (less cumulative distance, falling pass accuracy, more duels) rests on non-significant trends. The abstract and Discussion say matchdays 5 to 10 showed no significant differences, which conflicts with the matchday 6 duel-success result; the matchday 0 comparison had one control, and the injured matchday 1 maximum speed SD (91.5 km/h) appears to be a data error.",
+        "practicalImplications": "Consider adding maximum speed and playing minutes from the last two to four matches to routine match monitoring, as a prompt for review rather than a risk classification. Do not use distance or sprint counts alone to flag ACL risk, since they did not separate injured players from controls. Lower minutes before injury should not be read as protective, because injured players played fewer minutes in these matches.",
+        "athleteDev": "Performance Application: Maximum speed and minutes played in the last few matches differed in this sample, so they may be worth tracking in match monitoring. Distance and sprint counts did not separate injured players from controls.",
+        "rtp": "Return to Sport Application: The study uses only pre-injury match data, so it cannot inform return-to-play decisions, rehabilitation progression or post-injury performance."
+      }
+    },
+    {
+      "sourceFile": "Dynamic loading assessment at the fifth metatarsal in elite athletes with a history of Jones fracture.pdf",
+      "paper": {
+        "id": "2037",
+        "year": 2016,
+        "citation": "Hunt K, Goeb Y. Dynamic Loading Assessment at the Fifth Metatarsal in Elite Athletes with a history of Jones Fracture. The Orthopaedic Journal of Sports Medicine. 2016;4(7)(suppl 4).",
+        "doi": "10.1177/2325967116S00123",
+        "abstract": "Sixteen elite athletes, eight with a Jones fracture history and eight matched uninjured controls, walked, ran and cut while wearing pressure-mapping insoles. The Jones fracture group had higher fifth-metatarsal base loads during walking and running, and a standard corrective insole did not significantly reduce loads during running or cutting.",
+        "tldr": "Elite athletes with a past Jones fracture put more pressure and force through the base of the fifth metatarsal when walking and running than matched athletes without foot injury. Their standard corrective insoles did not significantly reduce those loads during running or cutting.",
+        "methods": "Sixteen elite athletes (eight with a Jones fracture history and eight age-, gender- and position-matched controls without foot injury) performed walking, running and cutting in calibrated wireless pressure-mapping insoles, with and without their standard corrective insole. Peak pressure, mean pressure, maximum force and impulse were compared between groups with a paired Wilcoxon signed-rank test.",
+        "findings": "At the fifth metatarsal base, peak pressure (183 vs 138 kPa), mean pressure (124 vs 95 kPa) and maximum force (15 vs 12 %BW) were significantly higher in the Jones fracture group during walking and running (all P<0.05). The corrective insole did not significantly reduce peak or mean pressure, maximum force or impulse during running or cutting.",
+        "limitations": "Abstract only, with 16 athletes (8 per group), no reported sex, sport or injury timing, and no effect sizes; the dispersion statistic behind the plus-minus values is not stated. The conclusion refers to 'common athletic activities', but significant between-group differences were reported for walking and running, and no between-group result is given for cutting.",
+        "practicalImplications": "Athletes with a Jones fracture history may load the fifth metatarsal base more during walking and running, which staff can weigh when reviewing their running load. Staff should not assume a standard corrective insole offloads this area during running or cutting.",
+        "athleteDev": "No performance outcome was measured, so this is not a performance application. Staff planning running volume for athletes with a prior Jones fracture may note the higher fifth-metatarsal loads during walking and running.",
+        "rtp": "The study does not assess return-to-sport decisions, time to clearance or re-fracture risk. It can only support a note that loads at the fifth metatarsal were higher in athletes with a prior Jones fracture and were not reliably reduced by a standard insole."
+      }
+    },
+    {
+      "sourceFile": "Quadriceps Morphology 6- to 60-Months After Anterior Cruciate Ligament Tear.pdf",
+      "paper": {
+        "id": "2038",
+        "year": 2025,
+        "citation": "Losciale JM, Lin B, Theret M, Schweitzer AM, Fliss MD, Scarr T, et al. Quadriceps Morphology 6- to 60-Months After Anterior Cruciate Ligament Tear. Scand J Med Sci Sports. 2025;35:e70109.",
+        "doi": "10.1111/sms.70109",
+        "abstract": "In 41 adults aged 19 to 35 (21 after a first-time ACL tear and 20 uninjured controls), knee extensor strength and rate of torque development were lower after ACL tear. Vastus lateralis fibre-type cross-sectional area, fibre-type proportions and extracellular matrix area did not differ between groups or legs, and the design was exploratory and cross-sectional with no a priori sample size.",
+        "tldr": "People 6 to 60 months after an ACL tear had weaker knee extensors than uninjured controls, but their quadriceps fibre size, fibre-type mix and connective tissue did not differ in this small sample. The study cannot show whether muscle size recovers over time.",
+        "methods": "Exploratory cross-sectional study reported to STROBE standards, with 21 participants in the ACL group (78% reconstructed) and 20 uninjured controls, all aged 19 to 35. Isokinetic knee extensor and flexor strength and rate of torque development were tested, and bilateral vastus lateralis biopsies were stained by immunohistochemistry to measure fibre-type cross-sectional area, fibre-type proportions and extracellular matrix area. Mixed-effects and beta regression models adjusted for covariates such as fat-free mass, Tegner Activity Score, sex and age, with bootstrapped confidence intervals and seven sensitivity analyses.",
+        "findings": "After adjustment for fat-free mass and Tegner score, injured-leg knee extensor concentric and eccentric strength and RTD were lower in the ACL group than in controls (concentric -39.3 Nm, 95% CI -54.2 to -20.5; eccentric -30.2 Nm, -53.4 to -11.6), although raw means were close (concentric 182.5 vs 191.8 Nm), and within the ACL group the injured leg was weaker than the uninjured leg (concentric -27.7 Nm, eccentric -38.0 Nm). Fibre-type cross-sectional area, fibre-type proportions and extracellular matrix area showed no between-group or between-leg differences, for example the adjusted between-group difference in Type I cross-sectional area was 194 µm² (95% CI -618 to 943). The sensitivity analyses agreed with the main results, except one that removed controls with large between-leg differences, which showed a smaller, non-significant deficit in injured-leg Type IIa and IIa/x fibres.",
+        "limitations": "Of 26 ACL participants enrolled, 23 gave any data (Tables 2 and 3), 22 completed strength testing (Table 4) and 21 had biopsy data (Table 5), and about 20% of biopsies (9 of 42 ACL, 8 of 40 control) were unusable. There was no a priori sample size calculation, the uninjured group included fewer competitive athletes (Tegner score was adjusted for), and biopsies came from one muscle at one time point. The WGA stain for extracellular matrix is not specific to collagen, so the null findings are hypothesis-generating.",
+        "practicalImplications": "Because knee extensor strength deficits were still present in people a median of 23 months after ACL tear (interquartile range 15.5 to 32.3), staff could keep testing these measures beyond the usual rehabilitation window rather than assuming recovery. The biopsy results should not guide training choices, since the study found no muscle morphology differences to act on.",
+        "athleteDev": "The study has little direct performance content, as it measures strength and muscle features in recreationally active adults rather than athletic performance. For performance staff, the relevant point is that knee extensor strength deficits were present a median of 23 months after ACL tear, which may matter when planning strength work for athletes returning from injury, although training changes were not tested.",
+        "rtp": "The study does not test return-to-sport criteria, but it shows knee extensor strength deficits in people a median of 23 months after an ACL tear, which is relevant to the strength side of return-to-sport testing. As a single cross-sectional snapshot it cannot show how long deficits last, whether they cause re-injury, or whether any intervention reduces them."
+      }
+    }
+  ]
+}
