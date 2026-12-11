@@ -28,7 +28,7 @@ resolved = [(b, r) for b, r in identity if r["sourceFile"] in RESOLVED]
 degraded = [(b, r) for b, r in rows if r["decision"] == "DEGRADED"]
 DUP = re.compile(r"^(duplicate publication|already represented)", re.I)
 dups = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and DUP.search(r.get("exclusionReason", ""))]
-scope = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and (b, r) not in mismatch and (b, r) not in dups]
+scope = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and (b, r) not in identity and (b, r) not in dups]
 
 def is_unreadable(r):
     return re.search(r"unreadable|could not open|no readable|truncated|scanned|image-only", r.get("degradedReason", ""), re.I)
