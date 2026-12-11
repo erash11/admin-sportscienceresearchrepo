@@ -19,8 +19,12 @@ def short(text, n=260):
     text = re.sub(r"\s+", " ", text or "").strip()
     return text if len(text) <= n else text[: n - 3].rstrip() + "..."
 
-IDENTITY = re.compile(r"identity mismatch|different article|^the pdf is a|^the local pdf contains", re.I)
-mismatch = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.search(r.get("exclusionReason", ""))]
+IDENTITY = re.compile(r"(?<!not an )identity mismatch|different article|^the pdf is a|^the local pdf contains", re.I)
+identity = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.search(r.get("exclusionReason", ""))]
+# Wrong PDFs fixed outside a re-screen (paper published from Zotero, or already in the library under another file).
+RESOLVED = json.load(open(f"{R}/docs/wrong-pdf-resolved.json", encoding="utf8"))
+mismatch = [(b, r) for b, r in identity if r["sourceFile"] not in RESOLVED]
+resolved = [(b, r) for b, r in identity if r["sourceFile"] in RESOLVED]
 degraded = [(b, r) for b, r in rows if r["decision"] == "DEGRADED"]
 DUP = re.compile(r"^(duplicate publication|already represented)", re.I)
 dups = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and DUP.search(r.get("exclusionReason", ""))]
@@ -54,6 +58,10 @@ out = [
 ]
 for b, r in mismatch:
     out += [f"- **{r['sourceFile']}** ({b})", f"  - In the file instead: {short(r.get('exclusionReason'))}"]
+if resolved:
+    out += ["", f"Resolved, no action ({len(resolved)}; listed in `docs/wrong-pdf-resolved.json`):", ""]
+    for b, r in resolved:
+        out += [f"- {r['sourceFile']} ({b}): ID {RESOLVED[r['sourceFile']]['paperId']}"]
 out += [
     "",
     "## 2. DEGRADED: DOI not printed in the PDF",
