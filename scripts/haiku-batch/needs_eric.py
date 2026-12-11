@@ -23,8 +23,12 @@ IDENTITY = re.compile(r"(?<!not an )identity mismatch|different article|^the pdf
 identity = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.search(r.get("exclusionReason", ""))]
 # Wrong PDFs fixed outside a re-screen (paper published from Zotero, or already in the library under another file).
 RESOLVED = json.load(open(f"{R}/docs/wrong-pdf-resolved.json", encoding="utf8"))
-mismatch = [(b, r) for b, r in identity if r["sourceFile"] not in RESOLVED]
-resolved = [(b, r) for b, r in identity if r["sourceFile"] in RESOLVED]
+assert all(v.get("batch") for v in RESOLVED.values()), "each wrong-pdf-resolved.json entry needs its batch"
+# A resolution covers only the screening batch it names; a later mismatch for the same file stays open.
+def is_resolved(b, r):
+    return RESOLVED.get(r["sourceFile"], {}).get("batch") == b
+mismatch = [(b, r) for b, r in identity if not is_resolved(b, r)]
+resolved = [(b, r) for b, r in identity if is_resolved(b, r)]
 degraded = [(b, r) for b, r in rows if r["decision"] == "DEGRADED"]
 DUP = re.compile(r"^(duplicate publication|already represented)", re.I)
 dups = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and DUP.search(r.get("exclusionReason", ""))]
