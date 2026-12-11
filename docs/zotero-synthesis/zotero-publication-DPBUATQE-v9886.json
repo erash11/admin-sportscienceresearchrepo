@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-DPBUATQE-v9886",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2031",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-DPBUATQE-v9886",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:09:11.269982Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1249/MSS.0000000000003427",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "DPBUATQE",
+      "itemVersion": 9886,
+      "attachmentKey": "M678V2UD",
+      "pageCount": 13,
+      "title": "A Randomized Trial of Healthy Weight Gain in Athletic Individuals",
+      "doi": "10.1249/MSS.0000000000003427",
+      "year": 2024
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/sanchez-2024-a-randomized-trial-of-healthy-weight-gain-in-athletic-individuals.md",
+      "paperBriefSha256": "a7b06f07bdc759a03bcecf0ca8e6e871c2b9e597d16370d1ce5fa6e4863a7808",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    "paper": {
+      "year": 2024,
+      "citation": "Sanchez AD, Reynolds JC, Marinik EL, Kolb RD, Lozano AJ, Davy BM, Hunter GR, Larson-Meyer DE. A Randomized Trial of Healthy Weight Gain in Athletic Individuals. Medicine & Science in Sports & Exercise. 2024;56(8):1454-1466.",
+      "doi": "10.1249/MSS.0000000000003427",
+      "abstract": "Thirty-two athletic men and women who wanted to gain weight ate an extra 500 kcal a day for 10 weeks, from either peanut-based snacks or high-carbohydrate snacks, and did supervised resistance training three times a week. Body composition was measured by DXA.",
+      "tldr": "With an extra 500 kcal a day and supervised lifting, athletes gained about 2.2 kg in 10 weeks (about 0.22 kg a week), roughly two thirds as lean mass. The peanut group gained less total mass than the carbohydrate group (1.6 vs 2.7 kg); lean mass gain did not differ clearly.",
+      "methods": "Participants were block randomized by sex and training experience to peanut or carbohydrate snacks of 500 kcal a day and trained 3 days a week for 10 weeks. Body composition, strength, diet records, blood markers and blood pressure were measured. Groups were compared with mixed models, with no adjustment for multiple tests.",
+      "findings": "Total body mass rose 2.2 ± 1.3 kg and lean mass 1.5 ± 1.1 kg. The peanut group gained 1.6 ± 1.1 kg total mass and the carbohydrate group 2.7 ± 1.2 kg (P = 0.007). Lean mass gains were 1.2 ± 1.1 kg and 1.9 ± 1.0 kg (P = 0.136). Men and women gained similar amounts. Squat and bench 1-rep max rose in both groups. Blood lipids, glucose and blood pressure did not change.",
+      "limitations": "There was no control group, so the effects of the snacks and of the training cannot be separated. Randomization left more experienced lifters in the carbohydrate group. Intake was self-reported and the carbohydrate group reported eating more. The sample was small and mixed in sport, and the study was funded by the Peanut Institute Foundation. Group differences were not adjusted for multiple tests. Some printed values look inconsistent.",
+      "practicalImplications": "Adding about 500 kcal a day to hard supervised lifting produced about 0.22 kg a week on average, but response varied widely. Check actual intake, since those who gained less reported eating less than at baseline. Peanut snacks may suit athletes who want lean mass without much fat, but this comparison is small and exploratory.",
+      "athleteDev": "For athletes who need to gain size, plan on about 2 kg over 10 weeks with the standard surplus and training, and adjust the plan for those who fall behind by week 3 or week 7.",
+      "rtp": "Not studied in injured athletes, so it gives no guidance for return to sport. It may inform rebuilding weight after a period of lost mass, but that use was not tested."
+    },
+    "taxonomy": {
+      "domains": [
+        "Nutrition & Hydration",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational",
+        "Male Athletes",
+        "Female Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Randomized Controlled Trial"
+    }
+  }
+}

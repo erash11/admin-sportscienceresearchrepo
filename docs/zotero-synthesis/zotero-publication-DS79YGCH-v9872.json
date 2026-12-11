@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-DS79YGCH-v9872",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2027",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-DS79YGCH-v9872",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:07:10.611590Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1055/a-1019-7774",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "DS79YGCH",
+      "itemVersion": 9872,
+      "attachmentKey": "N2F377C2",
+      "pageCount": 10,
+      "title": "Early Warning of Suspected Doping from Biological Passport Based on Multivariate Trends",
+      "doi": "10.1055/a-1019-7774",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/nunes-2020-early-warning-of-suspected-doping-from-biological-passport-based-on-multivariate-trends.md",
+      "paperBriefSha256": "0733404b30d80e06bf365670025c96b95b4fa90ad1371f40b8e4319dfa831942",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Nunes AJ, Paixão P, Proença J, Bettencourt da Silva RJN. Early Warning of Suspected Doping from Biological Passport Based on Multivariate Trends. International Journal of Sports Medicine. 2020;41(1):44-53.",
+      "doi": "10.1055/a-1019-7774",
+      "abstract": "This paper builds a screening score for the blood part of the athlete biological passport. The score combines eight blood measures across 3, 4 or 5 samples and adjusts for the days between samples. It is meant to flag passports that experts should review.",
+      "tldr": "A single score from several blood measures scored above its cut-off for the 7 prosecuted athletes in nearly all simulations in a small data set, with low false positive rates in the normalised versions. The cut-off was tuned on those same 7 cases, so the error rates are in-sample and need testing on new athletes.",
+      "methods": "Data came from 127 athletes. Seven were prosecuted for doping from their passports, and 41 were judged by an expert to have negligible blood changes. Eight blood measures were standardised, distances between samples were summed, and a normalised version divided each distance by the days between samples. Error rates came from 300 Monte Carlo simulations per athlete, with the cut-off set so the true positive rate was above 98%.",
+      "findings": "With the days-normalised score, true positive rates were mostly 98.5% to 99.95% and false positive rates were 0.01% to 0.90% for 3 samples, 0.01% to 0.10% for 4 samples and 0.02% for 5 samples. One 5-sample case had a true positive rate of 97.76%. Without the days adjustment, 4-sample false positive rates were 2.33% to 7.79%.",
+      "limitations": "Only 7 positive cases were used, and the same cases set the cut-off, so the results are not a test on new athletes. The 4 and 5 sample groups were small (24 and 16 negative athletes). The reference was expert review of the same passports, and the type of doping was not known. Some numbers in the paper do not match the abstract.",
+      "practicalImplications": "Treat a score like this as a way to decide which profiles a specialist should look at, not as proof of doping. Keep a human review step, report how the cut-off was set, and test on new athletes before trusting the false positive rate.",
+      "athleteDev": "Not studied. The paper is about anti-doping screening, not training or development.",
+      "rtp": "Not studied. The authors note only that the method may also help spot health problems that affect blood measures."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Sports Medicine"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

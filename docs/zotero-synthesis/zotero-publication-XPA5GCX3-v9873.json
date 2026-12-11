@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-XPA5GCX3-v9873",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2026",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-XPA5GCX3-v9873",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:05:35.919426Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijspp.2018-0874",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "XPA5GCX3",
+      "itemVersion": 9873,
+      "attachmentKey": "6L8B9QG3",
+      "pageCount": 9,
+      "title": "Does Mathematical Coupling Matter to the Acute to Chronic Workload Ratio? A Case Study From Elite Sport",
+      "doi": "10.1123/ijspp.2018-0874",
+      "year": 2019
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/coyne-2019-does-mathematical-coupling-matter-to-the-acute-to-chronic-workload-ratio-a-case-study-from.md",
+      "paperBriefSha256": "d46d0dc91b01abf6f52c401a741fd7b19a423170c1c8042f6cd09ae77db9cca4",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2019,
+      "citation": "Coyne JOC, Nimphius S, Newton RU, Haff GG. Does Mathematical Coupling Matter to the Acute to Chronic Workload Ratio? A Case Study From Elite Sport. International Journal of Sports Physiology and Performance. 2019;14(10):1447-1454.",
+      "doi": "10.1123/ijspp.2018-0874",
+      "abstract": "This invited commentary asks whether mathematical coupling distorts the acute to chronic workload ratio (ACWR). It compares a coupled ACWR with an uncoupled ACWR, using training and competition load from international-level basketball players and weightlifters before the 2016 Olympic qualifying events.",
+      "tldr": "In two elite groups, the coupled and uncoupled ACWR gave almost the same values (effect sizes 0 to 0.08). The authors suggest coupling may have little effect on the ACWR, but the data are a small case study and did not test injury.",
+      "methods": "Load data came from 17 female international basketball players and 28 elite weightlifters, 2861 sessions in all. Internal load was session RPE times duration. External load was PlayerLoad per minute times duration, for basketball only. Coupled and uncoupled chronic load and ACWR were calculated as rolling averages and as exponentially weighted moving averages. They were compared with Mann-Whitney tests, Hedge g and correlations.",
+      "findings": "Some coupled and uncoupled chronic load values differed by statistical test, but effect sizes were trivial (g 0 to 0.14 for rolling averages, 0 to 0.24 for EWMA). ACWR values did not differ in any of six comparisons (g 0 to 0.08). Coupled and uncoupled ACWR correlated strongly (r about .85 to .99). Acute and uncoupled chronic load still correlated (r .17 to .53 in the abstract), so some link between them exists without coupling.",
+      "limitations": "This is a short case study of two elite groups, one of them an international basketball squad. It did not study injury. The uncoupled ACWR also ignores the most recent week of work. Several numbers in the paper do not match each other, so values should be checked in the PDF before quoting.",
+      "practicalImplications": "The choice between coupled and uncoupled ACWR may change the numbers very little. Do not use the ACWR alone. Use it inside a wider, individual monitoring plan.",
+      "athleteDev": "Not studied. The paper looks only at how load ratios are calculated in senior elite athletes.",
+      "rtp": "Not studied. No injured athletes were analysed and no injury outcome was tested."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Basketball",
+        "Other Sport"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Female Athletes",
+        "Male Athletes"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-IA2XZBDI-v9871",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2028",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-IA2XZBDI-v9871",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:08:44.125660Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1177/03635465241280975",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "IA2XZBDI",
+      "itemVersion": 9871,
+      "attachmentKey": "D5NUN9MF",
+      "pageCount": 12,
+      "title": "High Rate of Return to Sport for Athletes Undergoing Articular Cartilage Restoration Procedures for the Knee: A Systematic Review of Contemporary Studies",
+      "doi": "10.1177/03635465241280975",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/kunze-2025-high-rate-of-return-to-sport-for-athletes-undergoing-articular-cartilage-restoration-proce.md",
+      "paperBriefSha256": "772ab8b96174c850d03bd2ba4077fb02d8b01de5a85fd48119516be49ab30769",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Kunze KN, Mazzucco M, Thomas Z, Uzzo R, Rodeo SA, Warren RF, Wickiewicz TL, Williams RJ III. High Rate of Return to Sport for Athletes Undergoing Articular Cartilage Restoration Procedures for the Knee: A Systematic Review of Contemporary Studies. The American Journal of Sports Medicine. 2025;53(10):2471-2482.",
+      "doi": "10.1177/03635465241280975",
+      "abstract": "This systematic review and meta-analysis looked at how many athletes return to sport after knee cartilage restoration surgery, and at what level. It also compared surgery type, competition level and sport. It covered 52 studies and 2387 patients.",
+      "tldr": "About 80% of athletes returned to sport after knee cartilage restoration (80.3%, 95% CI 73.3% to 86.5%). Cell-based and osteochondral graft procedures had higher odds of returning at the same or higher level than microfracture, but the studies were retrospective and varied a lot.",
+      "methods": "Three databases were searched in October 2023 for English studies from 2000 to 2023 on athletes after a first knee cartilage restoration. Two reviewers screened them. Study quality was rated with MINORS. Random-effects meta-analyses pooled return-to-sport rates and odds of returning at the same or higher level compared with a lower level, by procedure, competition level and sport.",
+      "findings": "Pooled return to sport was 80.3% (39 studies, 1565 patients), with considerable heterogeneity (I2 89.6%). Odds of returning at the same or higher level were 2.15 (95% CI 1.39 to 3.33) after MACI, 1.83 (1.14 to 2.94) after osteochondral autograft, and 0.78 (0.63 to 0.96) after microfracture. Mean time to return was 6.6 months after osteochondral autograft and 13.1 months after ACI. All professional athlete data came from microfracture.",
+      "limitations": "The studies were retrospective and defined return to sport in different ways. Lesion site, depth and other procedures could not be analysed. Only basketball, American football and soccer had enough data. Procedure comparisons are across studies, so they show association and not cause. Some numbers, such as the basketball overall rate, do not add up and should be checked in the PDF.",
+      "practicalImplications": "Tell athletes that most return to sport after knee cartilage restoration, but that the level they return to depends on the procedure, lesion and sport. Treat the study average times as a guide, not as return criteria. Do not read the procedure comparison as proof that one surgery is better.",
+      "athleteDev": "Not studied in a development setting. Age groups were not analysed.",
+      "rtp": "This is a return-to-sport review. It reports return rates, level of return and mean time to return by procedure, competition level and sport. It does not give criteria for clearing an athlete."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Rehabilitation",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Basketball",
+        "American Football",
+        "Soccer",
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Injured Athletes",
+        "Professional / Elite",
+        "Adult / Recreational"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

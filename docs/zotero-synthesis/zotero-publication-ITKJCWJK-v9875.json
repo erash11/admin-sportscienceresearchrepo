@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-ITKJCWJK-v9875",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2030",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-ITKJCWJK-v9875",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:09:10.994333Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijspp.2015-0743",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "ITKJCWJK",
+      "itemVersion": 9875,
+      "attachmentKey": "CW232SRQ",
+      "pageCount": 10,
+      "title": "Single-Leg Power Output and Between-Limbs Imbalances in Team-Sport Players: Unilateral Versus Bilateral Combined Resistance Training.",
+      "doi": "10.1123/ijspp.2015-0743",
+      "year": 2017
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/gonzalo-skok-2017-single-leg-power-output-and-between-limbs-imbalances-in-team-sport-players-unilateral-vers.md",
+      "paperBriefSha256": "64245cafeba6ea2ff61e12330ba65e6b6a179a54d82991b55bb9dbff85e25454",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2017,
+      "citation": "Gonzalo-Skok O, Tous-Fajardo J, Suarez-Arrones L, Arjol-Serrano JL, Casajús JA, Mendez-Villanueva A. Single-Leg Power Output and Between-Limbs Imbalances in Team-Sport Players: Unilateral Versus Bilateral Combined Resistance Training. International Journal of Sports Physiology and Performance. 2017;12(1):106-114.",
+      "doi": "10.1123/ijspp.2015-0743",
+      "abstract": "Twenty-two young male elite basketball players were assigned to 6 weeks of either single-leg or two-leg squat and jump training. The study compared single-leg power, left-right imbalance, change of direction, sprinting and jumping before and after training.",
+      "tldr": "In 18 young elite basketball players, single-leg training raised single-leg squat power and cut left-right imbalance more than two-leg training. Sprint gains were similar in both groups, and jump gains were similar or slightly larger with single-leg training. The sample was small and most between-group estimates were wide.",
+      "methods": "Players trained twice a week for 6 weeks on top of normal strength work: 3 squat sets stopped when power fell by 10%, plus drop jumps and countermovement jumps, all on one leg (n = 9 analysed) or two legs (n = 9 analysed). Tests were done 1 week before and after. Effects were reported as standardized differences with 90% confidence limits and chances of benefit.",
+      "findings": "Single-leg squat power rose 35.8% (right leg) and 36.7% (left leg) in the single-leg group, and 21.0% and 21.1% in the two-leg group. Left-right imbalance fell from 9.6% to 4.8% only in the single-leg group, while its bilateral deficit rose from 24.8% to 36.8%. The between-group intervals for single-leg power included zero. Both groups improved sprint and jump tests. Left-turn change of direction improved only in the single-leg group.",
+      "limitations": "Only 9 players per group were analysed, and 4 of 22 were removed for unstated reasons. There was no group that did no added training, and no injury outcome was measured. All players were male, adolescent and right-leg dominant, and were tested in season. The authors say it is unclear whether the power target, the live feedback or the jump work drove the gains. Some printed details look inconsistent and should be checked.",
+      "practicalImplications": "If single-leg power or left-right imbalance is a target, adding single-leg squats and jumps is supported by this small study. If the goal is only sprint or jump gains, the two versions gave similar sprint gains here.",
+      "athleteDev": "For young team-sport players, a block of single-leg loaded squats and jumps for about 6 weeks can sit beside normal strength work. Monitor single-leg power and left-right difference, since two-leg tests did not show the single-leg gains as well.",
+      "rtp": "Not studied in injured athletes, and no injuries were measured. The paper links left-right imbalance to injury and return to sport only in its introduction. Do not read these results as proof that reducing imbalance lowers injury risk."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Youth / Adolescent",
+        "Male Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Randomized Controlled Trial"
+    }
+  }
+}

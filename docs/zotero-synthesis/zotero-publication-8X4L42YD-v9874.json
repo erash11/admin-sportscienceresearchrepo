@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-8X4L42YD-v9874",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2029",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-8X4L42YD-v9874",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:09:10.198552Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1136/bjsports-2017-097646",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "8X4L42YD",
+      "itemVersion": 9874,
+      "attachmentKey": "V9STNXSL",
+      "pageCount": 3,
+      "title": "Integrated performance support: facilitating effective and collaborative performance teams",
+      "doi": "10.1136/bjsports-2017-097646",
+      "year": 2018
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/sporer-2018-integrated-performance-support-facilitating-effective-and-collaborative-performance-teams.md",
+      "paperBriefSha256": "c9b227f65c6ebfbceb3ffb4c18f268949ae6adcdc8b3d37a8a75630b4c58d5fc",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2
+      ]
+    },
+    "paper": {
+      "year": 2018,
+      "citation": "Sporer BC, Windt J. Integrated performance support: facilitating effective and collaborative performance teams. British Journal of Sports Medicine. 2018;52(16):1014-1015.",
+      "doi": "10.1136/bjsports-2017-097646",
+      "abstract": "This two-page editorial argues that sports medicine staff, sport scientists and coaches should work as one integrated team around the athlete. It describes what integration looks like and how to build it. It reports no data.",
+      "tldr": "The authors say a performance team works best when it has a leader who speaks every discipline's language, shares decisions, and moves responsibility to whoever fits the athlete's stage. This is expert opinion, not tested evidence.",
+      "methods": "This is an editorial. It is an opinion piece, so it has no participants, methods or measured outcomes. The authors use a house-building analogy and one concept figure, and cite eight references.",
+      "findings": "There are no study results. The authors list four features of integrated support: clear leadership, collective decisions from distinct skillsets, shared and shifting responsibility, and a set-up that fits the sport and resources. They name team members and team culture as common barriers. They suggest regular debrief meetings with coaches, dynamic planning, and decisions anchored on health and performance goals.",
+      "limitations": "The paper reports no data, so its claims that these steps work are not tested. The strategies it calls successful are not tied to cited evidence in the text. It should be read as expert opinion.",
+      "practicalImplications": "Use it as a checklist for how a performance team runs: name a lead who can talk to every discipline and to coaches, make decisions together, and set a fixed debrief time that includes coaches. Whether these steps improve athlete outcomes is not shown here.",
+      "athleteDev": "For long-term development, the editorial suggests tying team decisions to named health and performance goals, and letting the lead role shift as the athlete's needs change.",
+      "rtp": "The editorial gives one injury example. After an acute injury, lead responsibility may start with the sports medicine physician, then move to the physiotherapist and later to the physiologist or strength coach, with coaches kept in the loop on workload. It is an example, not a tested pathway."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Sports Medicine",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}
