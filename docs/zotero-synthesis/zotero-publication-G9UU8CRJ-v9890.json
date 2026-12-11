@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-G9UU8CRJ-v9890",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2032",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-11"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-11"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-G9UU8CRJ-v9890",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-11T19:58:55.671822Z",
+    "preparedBy": "Claude Code, drafted for Eric Rash (reviewer approval pending)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijsnem.2024-0167",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "G9UU8CRJ",
+      "itemVersion": 9890,
+      "attachmentKey": "M95J4K48",
+      "pageCount": 8,
+      "title": "Summary of the 2024 Professionals in Nutrition for Exercise and Sport “10 Questions/10 Experts” Session—Hot Topics for the Paris Olympic Games",
+      "doi": "10.1123/ijsnem.2024-0167",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/wardenaar-2025-summary-of-the-2024-professionals-in-nutrition-for-exercise-and-sport-10-questions-10-expe.md",
+      "paperBriefSha256": "661dae49d18e2f6557ed7b3100a07a1c779bbc867229b1ec98b52569570fb315",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Wardenaar FC, Clark N, Stellingwerff T, Siegler J, Saunders B, Dolan E, Wilson PB, Hawley JA, Fuchs CJ, Aussieker T, Phillips SM, Manore M, Burke LM. Summary of the 2024 Professionals in Nutrition for Exercise and Sport “10 Questions/10 Experts” Session—Hot Topics for the Paris Olympic Games. International Journal of Sport Nutrition and Exercise Metabolism. 2025;35(1):76-83.",
+      "doi": "10.1123/ijsnem.2024-0167",
+      "abstract": "This article recaps the 10 Questions/10 Experts session at the 2024 American College of Sports Medicine Annual Meeting, in which ten speakers judged common sports nutrition myths as confirmed, busted or equivocal, giving evidence-based opinions on carbohydrate intake, bicarbonate, caffeine genotyping, fluid intake, urinary hydration markers, placebo, GLP-1 agonists, cooling for umpires, collagen and the menstrual cycle.",
+      "tldr": "Ten experts gave short opinion verdicts on sports nutrition myths for the Paris 2024 Games. Caffeine genotyping, cooling slushies for umpires, collagen for tendons and cycle syncing were called busted, placebo was confirmed, and several others were equivocal. These are opinions, not new data.",
+      "methods": "Conference session recap. Ten presenters each had about 3 minutes to address one proposition and declare it confirmed, busted or equivocal, supported by selected literature. The article reports no systematic search, appraisal or formal consensus process, and the authors state the answers are opinion-based.",
+      "findings": "Carbohydrate above 100 g/hr in the road race depends on rivals' fueling and gut tolerance. Hydrogel bicarbonate has too little data to judge. Caffeine genotyping, crushed ice for tennis umpires, collagen for volleyball tendon injury and menstrual cycle syncing were called busted (cycle syncing partly equivocal). Placebo was confirmed, with one meta-analysis cited as attributing roughly 25% to 60% of caffeine and buffering supplement efficacy to placebo. Low fluid intake for 1,500-m running, urine markers in basketball and GLP-1 agonists for weight making were equivocal; 52% to 80% of basketball players were reported to start games with urine specific gravity of 1.020 or higher.",
+      "limitations": "Expert opinion from a short-format session, with no systematic search or grading. Presenters selected their own literature and some cited their own work. Several verdicts reflect a lack of data rather than evidence of no effect, and the verdict labels do not convey evidence strength.",
+      "practicalImplications": "Use the verdicts as prompts for discussion and as cautions, not as evidence strength. Do not rely on a single urine specific gravity cutoff in large or muscular athletes, practice carbohydrate and fluid plans before competition, and do not pay for caffeine genotyping. Check the primary studies before making supplement or weight-making decisions.",
+      "athleteDev": "Not directly about long-term development. For young or developing athletes, the practical points are practiced fueling and hydration habits and honest communication about what supplements can and cannot do.",
+      "rtp": "Not a return-to-play paper. The only injury-related item is collagen for tendon and ligament injury, which the presenter judged not better than other protein."
+    },
+    "taxonomy": {
+      "domains": [
+        "Nutrition & Hydration"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Professional / Elite"
+      ],
+      "studyDesign": "Consensus / Position Statement"
+    }
+  }
+}

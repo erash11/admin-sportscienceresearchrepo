@@ -47991,6 +47991,26 @@
       "sourceVerification": "Verified Zotero full text",
       "reviewStatus": "Full-text reviewed and published",
       "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2032",
+      "domains": [
+        "Nutrition & Hydration"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Professional / Elite"
+      ],
+      "studyDesign": "Consensus / Position Statement",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
     }
   ]
 }
