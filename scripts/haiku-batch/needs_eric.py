@@ -25,8 +25,12 @@ identity = [(b, r) for b, r in rows if r["decision"] == "EXCLUDE" and IDENTITY.s
 RESOLVED = json.load(open(f"{R}/docs/wrong-pdf-resolved.json", encoding="utf8"))
 assert all(v.get("batch") for v in RESOLVED.values()), "each wrong-pdf-resolved.json entry needs its batch"
 # A resolution covers only the screening batch it names; a later mismatch for the same file stays open.
+# It also counts only while its paper is still published with the same DOI.
+PUBLISHED_DOI = {str(p["id"]): (p.get("doi") or "").strip().lower()
+                 for p in json.load(open(f"{R}/papers.json", encoding="utf8"))}
 def is_resolved(b, r):
-    return RESOLVED.get(r["sourceFile"], {}).get("batch") == b
+    v = RESOLVED.get(r["sourceFile"], {})
+    return v.get("batch") == b and PUBLISHED_DOI.get(str(v.get("paperId"))) == (v.get("doi") or "").strip().lower() != ""
 mismatch = [(b, r) for b, r in identity if not is_resolved(b, r)]
 resolved = [(b, r) for b, r in identity if is_resolved(b, r)]
 degraded = [(b, r) for b, r in rows if r["decision"] == "DEGRADED"]
