@@ -4,7 +4,7 @@ Full-text screening and synthesis at scale. Claude Haiku 5.5 drafts each record 
 
 0. `python3 scripts/haiku-batch/backlog.py list.txt --count 96` writes the next 96 unscreened backlog PDFs (one canonical file per content group).
 1. `python3 scripts/haiku-batch/prepare.py <workdir>`. Use `--files list.txt` to pass explicit source filenames, for example backlog files from `docs/library-coverage-manifest.json`. This step extracts text, page counts and DOI candidates, and copies the instructions into the workdir.
-2. Drafting: run Haiku subagents of 8 papers each. Each one follows `<workdir>/INSTRUCTIONS.md` and writes `drafts/<ID>.json`.
+2. Drafting: run Haiku subagents of 8 papers each. Launch each one with the Agent tool's `model: "haiku"` (Claude Haiku 5.5). Without it the subagent runs Sonnet, because `CLAUDE_CODE_SUBAGENT_MODEL=sonnet` is set in `~/.claude/settings.json`, but `assemble.py` still labels the record `claude-haiku-5-5`. Each one follows `<workdir>/INSTRUCTIONS.md` and writes `drafts/<ID>.json`.
 3. Verification: run Opus subagents of 8 papers each. Each one follows `<workdir>/VERIFY.md` and writes `verified/<ID>.json`, with corrections made in place and a `verification` block. Give each agent its own helper folder, because shared scratch folders collided in the first run.
 4. `python3 scripts/haiku-batch/validate.py <workdir>`. This checks IDs, filenames, DOIs printed in the text, taxonomy values and required fields.
 5. `python3 scripts/haiku-batch/assemble.py <workdir> <date> <next-id> <first-batch-no>`. This produces one screening batch and one synthesis batch per domain (`assembled.json`) plus `review.json`.
