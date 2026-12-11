@@ -118,7 +118,7 @@
             "paper.findings: mean bias % row reported as fact -> standardised TEE values used, with the bias row flagged as inconsistent with the means",
             "paper.athleteDev: 'F0 and tau need a radar' unsupported -> authors' suggestion of more repetitions for F0 ('this could be improved using more testing repetitions')"
           ],
-          "residualConcerns": "Text is the HAL accepted manuscript (own DOI printed in the HAL citation line, 2022;17(10):1527-1531), not the publisher PDF; check Table 1 bias and TEE CV rows against the published version. The manuscript header lists 2 tables and 3 figures, but only Table 1 and 2 figure legends are present and no figure images.",
+          "residualConcerns": "Text is the HAL accepted manuscript (own DOI printed in the HAL citation line, 2022;17(10):1527-1531), not the publisher PDF; check Table 1 bias and TEE CV rows against the published version. The manuscript header lists 2 tables and 3 figures, but the body cites only Table 1, Figures 1-2 and supplemental material; the PDF holds Table 1 and Figures 1-2 (as images on pp. 12-13, not in the extracted text). No cited table or figure is missing.",
           "spotCheckPriority": "high"
         }
       },
