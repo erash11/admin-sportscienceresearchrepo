@@ -8,7 +8,7 @@
 
 import { CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
 
-export const DRAFTER_VERSION = "1.2.0";
+export const DRAFTER_VERSION = "1.3.0";
 
 const STOPWORDS = new Set(
   ("a about above after again against all am an and any are as at be because been before being below between both but by "
@@ -353,7 +353,14 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const keptClaims = [];
   const usedSources = new Map();
 
+  const idCounts = new Map();
+  for (const claim of statementList(draftClean.claims)) idCounts.set(String(claim.id), (idCounts.get(String(claim.id)) ?? 0) + 1);
   for (const claim of statementList(draftClean.claims)) {
+    if (idCounts.get(String(claim.id)) > 1) {
+      // A duplicated ID makes every statement citing it ambiguous, so all copies are removed.
+      notes.push(`Removed claim ${claim.id}: the draft used this claim ID more than once.`);
+      continue;
+    }
     const evidence = [];
     for (const item of statementList(claim.evidence)) {
       const paper = papersById.get(String(item.libraryId));
@@ -397,9 +404,20 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const keptIds = new Set(keptClaims.map((claim) => claim.id));
   let tier = CONFIDENCE_TIERS.includes(draftClean.evidenceConfidence?.tier) ? draftClean.evidenceConfidence.tier : "Limited";
   const removedClaims = statementList(draftClean.claims).length - keptClaims.length;
+  // A Coverage Gap caused by verification (the draft proposed claims, none survived; any draft tier): every
+  // decision-bearing statement is dropped, since the draft wrote it from evidence that is gone.
+  const gapByVerification = !keptClaims.length && statementList(draftClean.claims).length > 0;
   if (!keptClaims.length) {
     if (tier !== "Coverage Gap") notes.push(`No verified claims remained; tier changed from ${tier} to Coverage Gap.`);
     tier = "Coverage Gap";
+  }
+  // When verification removed claims, the draft's tier, tension and rationale may rest on what is
+  // gone, and directness cannot be rechecked without a model. Fail closed: Higher or Moderate drops
+  // to Limited (options only, ADR 0006).
+  const downgraded = removedClaims > 0 && (tier === "Higher" || tier === "Moderate");
+  if (downgraded) {
+    notes.push(`${removedClaims} claim(s) failed verification; tier lowered from ${tier} to Limited.`);
+    tier = "Limited";
   }
   const isGap = tier === "Coverage Gap";
 
@@ -420,7 +438,12 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
       notes.push(`Removed ${label}: none of its supporting claims survived verification.`);
       return null;
     }
-    if (kept.length < ids.length) notes.push(`Dropped unverified claim references from ${label}.`);
+    if (kept.length < ids.length) {
+      // Fail closed: the wording may rest on the claim that failed, so the whole statement goes
+      // (eval iteration-4: kept wording after a removed claim was a critical integrity failure).
+      notes.push(`Removed ${label}: it rested on a claim that failed verification.`);
+      return null;
+    }
     return { ...(keepTitle ? pick(statement) : {}), text, claimIds: kept };
   };
   const pick = (statement) => Object.fromEntries(["title", "label"].filter((key) => statement[key]).map((key) => [key, String(statement[key])]));
@@ -445,7 +468,7 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
     notes.push("Recommended Direction removed because the tier does not permit one.");
   }
 
-  let bottomLine = fixStatement(draftClean.bottomLine, "bottomLine");
+  let bottomLine = downgraded || gapByVerification ? null : fixStatement(draftClean.bottomLine, "bottomLine");
   if (!bottomLine) {
     bottomLine = keptClaims.length
       ? { text: "The library holds only partial evidence for this question; see the claims and limitations before acting.", claimIds: keptClaims.map((claim) => claim.id) }
@@ -455,9 +478,15 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
 
   const limitations = fixList(draftClean.limitations, "limitations");
   const whatCouldChange = fixList(draftClean.whatCouldChange, "whatCouldChange");
-  const actions = fixList(draftClean.actions, "actions");
-  const monitoring = fixList(draftClean.monitoring, "monitoring");
-  const guardrails = fixList(draftClean.guardrails, "guardrails");
+  // After a downgrade or a verification-made Coverage Gap, the draft's actions, monitoring and
+  // guardrails were written as a course for evidence that is gone: they are dropped, not reworded.
+  const dropCourse = downgraded || gapByVerification;
+  if (dropCourse && statementList(draftClean.actions).length + statementList(draftClean.monitoring).length + statementList(draftClean.guardrails).length) {
+    notes.push("Removed the draft's actions, monitoring and guardrails: they were written for evidence that failed verification.");
+  }
+  const actions = dropCourse ? [] : fixList(draftClean.actions, "actions");
+  const monitoring = dropCourse ? [] : fixList(draftClean.monitoring, "monitoring");
+  const guardrails = dropCourse ? [] : fixList(draftClean.guardrails, "guardrails");
   const coverageGaps = [...new Set([
     ...(Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps : []).map(String).filter(Boolean),
     ...unsupportedGapNotes,
@@ -481,7 +510,14 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
       libraryRecordReview: libraryReview(paper),
     }));
 
-  const rationale = String(draftClean.evidenceConfidence?.rationale ?? "").trim();
+  const draftRationale = String(draftClean.evidenceConfidence?.rationale ?? "").trim();
+  const rationale = gapByVerification
+    ? "Coverage Gap: no claim in the draft survived source verification, so the library cannot answer this question yet."
+    : downgraded
+    ? `Lowered to Limited: ${removedClaims} claim(s) failed source verification, so the draft's confidence reasoning no longer holds. The remaining claims support options, not a preferred course.`
+    : removedClaims > 0 && draftRationale
+      ? `${draftRationale} (Written before ${removedClaims} claim(s) failed source verification.)`
+      : draftRationale;
   const brief = {
     schemaVersion: 1,
     briefId,
@@ -495,7 +531,7 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
     evidenceConfidence: {
       tier,
       rationale: rationale.length >= 20 ? rationale : "Confidence reflects the amount, directness and consistency of source-verified evidence found in the library.",
-      dimensions: draftClean.evidenceConfidence?.dimensions ?? {},
+      dimensions: removedClaims > 0 ? {} : draftClean.evidenceConfidence?.dimensions ?? {},
     },
     bottomLine,
     recommendedDirection,

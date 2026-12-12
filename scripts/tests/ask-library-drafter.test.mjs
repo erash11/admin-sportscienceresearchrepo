@@ -57,11 +57,14 @@ test("locateExcerpt matches exact text and realigns hyphenated line breaks", () 
 });
 
 test("finalizeDraft removes unverifiable claims, corrects pages, and validates", async () => {
-  const { brief, validation } = await finalizeDraft({ draft: draft(), request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST1", createdAt: "2026-10-09T00:00:00.000Z" });
+  const limited = draft({ evidenceConfidence: { tier: "Limited", rationale: "One review with limited transfer.", dimensions: {} }, recommendedDirection: null });
+  const { brief, validation } = await finalizeDraft({ draft: limited, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST1", createdAt: "2026-10-09T00:00:00.000Z" });
   assert.equal(validation.valid, true, validation.errors.join("; "));
   assert.deepEqual(brief.claims.map((claim) => claim.id), ["C1"]);
   assert.equal(brief.claims[0].evidence[0].page, 1);
-  assert.deepEqual(brief.actions[0].claimIds, ["C1"]);
+  // The action cited C1 and the failed C2: its wording may rest on C2, so it is removed (fail closed).
+  assert.equal(brief.actions.length, 0);
+  assert.ok(brief.drafter.notes.includes("Removed actions[0]: it rested on a claim that failed verification."));
   assert.deepEqual(brief.sources.map((source) => source.libraryId), ["10"]);
   assert.equal(brief.status, "On-Demand");
   assert.equal(brief.reviewStatus, "Not Expert-Reviewed");
@@ -84,13 +87,57 @@ test("finalizeDraft rejects evidence from records without an accessible original
 });
 
 test("finalizeDraft enforces confidence gating", async () => {
-  const higher = draft({ evidenceConfidence: { tier: "Higher", rationale: "Several consistent direct sources were found.", dimensions: {} }, evidenceTension: { text: "Sources disagree on sprint distance.", claimIds: ["C1"] } });
+  const higher = draft({ claims: [draft().claims[0]], evidenceConfidence: { tier: "Higher", rationale: "Several consistent direct sources were found.", dimensions: {} }, evidenceTension: { text: "Sources disagree on sprint distance.", claimIds: ["C1"] } });
   const tension = await finalizeDraft({ draft: higher, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST4", createdAt: "2026-10-09T00:00:00.000Z" });
   assert.equal(tension.brief.evidenceConfidence.tier, "Moderate");
   const limited = draft({ evidenceConfidence: { tier: "Limited", rationale: "Only indirect evidence was located for this question.", dimensions: {} } });
   const gated = await finalizeDraft({ draft: limited, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST5", createdAt: "2026-10-09T00:00:00.000Z" });
   assert.equal(gated.brief.recommendedDirection, null);
   assert.equal(gated.validation.valid, true, gated.validation.errors.join("; "));
+});
+
+test("finalizeDraft drops Higher or Moderate to Limited when claims fail verification", async () => {
+  const keepAction = { title: "Recover", text: "Prioritize recovery between matches.", claimIds: ["C1"] };
+  for (const tier of ["Higher", "Moderate"]) {
+    const above = draft({ actions: [keepAction], evidenceConfidence: { tier, rationale: "Two independent direct sources agree.", dimensions: { directness: "direct" } }, evidenceTension: { text: "Sources disagree on distance.", claimIds: ["C1", "C2"] } });
+    const { brief, validation } = await finalizeDraft({ draft: above, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST6", createdAt: "2026-10-09T00:00:00.000Z" });
+    assert.equal(validation.valid, true, validation.errors.join("; "));
+    assert.equal(brief.evidenceConfidence.tier, "Limited");
+    assert.equal(brief.recommendedDirection, null);
+    assert.equal(brief.evidenceTension, null);
+    assert.match(brief.evidenceConfidence.rationale, /^Lowered to Limited: 1 claim\(s\) failed/);
+    assert.deepEqual(brief.evidenceConfidence.dimensions, {});
+    assert.equal(brief.actions.length, 0);
+    assert.match(brief.bottomLine.text, /only partial evidence/);
+    assert.equal(brief.drafter.claimsRemoved, 1);
+  }
+});
+
+test("a Coverage Gap made by verification drops uncited draft actions and the old rationale", async () => {
+  const allFail = draft({
+    claims: [draft().claims[1]],
+    evidenceConfidence: { tier: "Moderate", rationale: "Several consistent direct sources support this approach.", dimensions: {} },
+    bottomLine: { text: "Increase training load this week.", claimIds: [] },
+    actions: [{ title: "Load", text: "Increase training load.", claimIds: [] }],
+  });
+  const { brief, validation } = await finalizeDraft({ draft: allFail, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST8", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(validation.valid, true, validation.errors.join("; "));
+  assert.equal(brief.evidenceConfidence.tier, "Coverage Gap");
+  assert.equal(brief.actions.length, 0);
+  assert.doesNotMatch(brief.bottomLine.text, /Increase training load/);
+  assert.doesNotMatch(brief.evidenceConfidence.rationale, /Several consistent direct sources/);
+  const gapDraft = { ...allFail, evidenceConfidence: { tier: "Coverage Gap", rationale: "Several consistent direct sources support this approach.", dimensions: {} } };
+  const fromGap = await finalizeDraft({ draft: gapDraft, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST9", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(fromGap.brief.actions.length, 0);
+  assert.doesNotMatch(fromGap.brief.bottomLine.text, /Increase training load/);
+});
+
+test("finalizeDraft removes every copy of a duplicated claim ID and the statements citing it", async () => {
+  const dup = draft({ claims: [draft().claims[0], { ...draft().claims[1], id: "C1" }], actions: [{ title: "Recover", text: "Prioritize recovery between matches.", claimIds: ["C1"] }] });
+  const { brief } = await finalizeDraft({ draft: dup, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST7", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(brief.claims.length, 0);
+  assert.equal(brief.actions.length, 0);
+  assert.equal(brief.evidenceConfidence.tier, "Coverage Gap");
 });
 
 test("rankRecords keeps inaccessible records as leads only", () => {
