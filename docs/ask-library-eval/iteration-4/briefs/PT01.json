@@ -1,0 +1,654 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-PT01",
+  "requestId": "ATL-R-20261009-PT01",
+  "version": 1,
+  "createdAt": "2026-12-12T15:51:50.215Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "Which criteria should a physical therapist prioritize when deciding whether a collegiate field- or court-sport athlete is ready to progress from controlled rehabilitation drills to a higher-intensity field or court session?",
+  "decisionContext": {
+    "population": "Collegiate athlete in late-stage lower-extremity rehabilitation",
+    "sport": "Field or court sport",
+    "phase": "Planned progression from controlled drills to higher-intensity individual work",
+    "outcome": "Make a defensible next-step progression decision while monitoring response",
+    "constraints": "De-identified scenario; no diagnosis or clearance request; available evidence is primarily group-level"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Several sources describe on-field progression in similar ways. They look at the response to recent loads, symptoms (especially pain), strength, examination findings and criteria set for each stage. But no source tests a decision process. The evidence is one expert Delphi consensus, one case series without a control group, two single-player case reports, and narrative reviews or commentaries. Most of it comes from male professional or amateur soccer and from specific injuries. The sources do not agree on numeric strength benchmarks, and the decision context does not resolve that tension.",
+    "dimensions": {
+      "sourceReview": "Every claim is checked against the full source text. The designs are one international Delphi consensus on hamstring injury, one case series of 100 male soccer players after ACL reconstruction (no control group), two single-player case reports (ACL reconstruction; intramuscular tendon hamstring injury), two narrative reviews (hamstring recovery after ACL reconstruction; sensorimotor rehabilitation after ACL injury) and one Level 5 clinical commentary (lateral ankle sprain algorithm, not yet tested). The ACL case series and the hamstring-after-ACL review share several authors, and the case series used that group's own 5-stage framework, so they are not fully independent.",
+      "directness": "Direct on the decision itself: when to move from controlled drills to a more demanding on-field stage. Indirect on outcomes, because no cited source is itself a trial that compares one set of criteria with another.",
+      "consistency": "Consistent that the response to recent loading, symptoms, strength and stage criteria matter. Not consistent on numeric strength benchmarks: one review and two case reports use symmetry or strength cutoffs, but the hamstring Delphi panel did not agree on a strength benchmark and noted a move away from limb symmetry. Not consistent on imaging: one case used ultrasound as a key criterion, but the Delphi panel did not recommend imaging for progression.",
+      "transferability": "Limited. The athlete samples were male professional or amateur soccer players with ACL reconstruction, hamstring injury or ankle sprain. There are no collegiate, female or court-sport athlete samples. The ACL case series authors state that their findings are most likely not applicable to female players."
+    }
+  },
+  "bottomLine": {
+    "text": "The sources describe progression as a decision based on several criteria, not on time alone. They look at how the athlete responded to recent loads, at symptoms (especially pain), at strength, at examination findings, and at criteria set for that injury and stage. Then they increase load, speed and task complexity in steps. No source tests which criteria best predict a safe next step, and none studies collegiate field or court athletes. The evidence supports options to consider, not a firm recommendation.",
+    "claimIds": [
+      "C1",
+      "C3",
+      "C7",
+      "C10",
+      "C12",
+      "C14",
+      "C17"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: check the response to the last loads first",
+      "text": "In the ACL case series, the move to each stage depended on how the knee and soft tissues responded to the loads given, together with criteria for that stage. The hamstring consensus panel used an integrated assessment of symptoms, strength and response to previous loading to progress and dose exercise. The authors wrote that response to previous loading and strength should be prioritised to decide the dose.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C14"
+      ]
+    },
+    {
+      "title": "Option: confirm strength, examination findings and stage criteria for the injury",
+      "text": "The hamstring panel discussion noted high agreement that examination was vital before an increase in dose. The proposed ankle sprain algorithm requires three passed assessments before the next level: a patient-reported outcome score, a clinical examination and performance tests. Its examples are a side-to-side dorsiflexion difference under 10 degrees for Levels 1 and 2, equal range of motion for later levels, swelling no more than +1% above the previous measurement, and hop tests with an LSI (limb symmetry index: injured leg as a percent of the uninjured leg) above 90%. In one hamstring case, the player returned to on-pitch running after a posterior chain force asymmetry below 10% and no progressive tightness or acute pain. These are proposed or single-case criteria, not tested cutoffs.",
+      "claimIds": [
+        "C3",
+        "C7",
+        "C8",
+        "C22",
+        "C18"
+      ]
+    },
+    {
+      "title": "Option: for knee cases after ACL reconstruction, use strength goals as a guide",
+      "text": "One narrative review's stage table lists late-stage goals for weeks 13 to 18: neuromuscular function markers within 10%, knee flexion and hip extensor strength LSI above 90%, knee flexor RFD (rate of force development) symmetry above 85%, and linear running speeds progressed to 95% of maximum. In one ACL case with a hamstring graft, staff used hamstring strength benchmarks to set run speeds: above 70% isometric strength to run above 15 km/h, above 90% to run above 20 km/h, and above 90% eccentric strength for near-maximal speed and change of direction. The article does not state what the percentages are relative to. Use these as guides, not as fixed rules.",
+      "claimIds": [
+        "C9",
+        "C20",
+        "C6",
+        "C23"
+      ]
+    },
+    {
+      "title": "Option: increase the task demand in steps",
+      "text": "One narrative review recommends that, as rehabilitation progresses, proprioceptive exercises move to higher loads and velocities in more than one plane, such as stepping, landing and deceleration tasks. In one elite hamstring case, the player first did directional change load and light skill work with linear running under 65% of maximal speed. High-speed running volume was then increased in steps (0.12, 0.22 and 0.30 of match load, then 0.47, 0.58 and 0.72) before partial team training.",
+      "claimIds": [
+        "C12",
+        "C10",
+        "C19"
+      ]
+    },
+    {
+      "title": "Option: plan the end goal from sport demands, not from individual drills",
+      "text": "The hamstring panel used match-play demands and capacity to set the rehabilitation end goal. In the ACL case series, deceleration distance after on-field rehabilitation was only 48% of training and 26% of match demands, and the authors conclude players were underprepared for deceleration. In one ACL case, high mechanical work intensities were hard to reach in individual on-field sessions. Professional judgment (not tested by the cited evidence): deceleration and change-of-direction demands are high in court sports, so plan the next steps toward that gap.",
+      "claimIds": [
+        "C4",
+        "C16",
+        "C13",
+        "C2"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Pain and symptoms around the session",
+      "text": "Check pain during the session and after it. The hamstring panel suggested that some activities, such as sprinting, should be pain free, while other exercise can allow a pain threshold approach.",
+      "claimIds": [
+        "C15",
+        "C14"
+      ]
+    },
+    {
+      "label": "A repeatable objective marker",
+      "text": "The hamstring panel agreed that rehabilitation should be monitored with markers that progress with recovery. In one elite case, staff used an isometric posterior chain strength test every week, and more often after return to sport, comparing the injured limb with the uninjured limb.",
+      "claimIds": [
+        "C5",
+        "C11",
+        "C18"
+      ]
+    },
+    {
+      "label": "Field load and asymmetry, if the tools are available",
+      "text": "In one ACL case, GPS-embedded inertial sensors tracked stride mechanics and step impulse asymmetries to guide phase progression. A step impulse asymmetry in that case came with knee pain, and the player stopped running for a few days. In the ACL case series, GPS loads were compared with team training and match demands. Professional judgment (not tested by the cited evidence): use these only if your staff already collect them reliably.",
+      "claimIds": [
+        "C13",
+        "C21",
+        "C2"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Professional judgment (not tested by the cited evidence): this brief informs criteria and monitoring only. The treating clinicians make every progression and clearance decision, after their own examination of the athlete.",
+      "claimIds": [
+        "C1",
+        "C3"
+      ]
+    },
+    {
+      "text": "The numeric targets are specific to one injury and one stage. Ankle range-of-motion, swelling and hop targets come from an untested ankle sprain algorithm. Symmetry and strength targets come from hamstring recovery after ACL reconstruction and from single-player cases. Do not move a threshold from one injury to another.",
+      "claimIds": [
+        "C8",
+        "C9",
+        "C20",
+        "C22"
+      ]
+    },
+    {
+      "text": "The hamstring consensus panel did not agree on strength or flexibility benchmarks, and noted a move away from limb symmetry because the uninjured leg also loses strength. Treat any single cutoff as a guide, not as a pass or fail rule.",
+      "claimIds": [
+        "C6",
+        "C23"
+      ]
+    },
+    {
+      "text": "In one hamstring tendon case, ultrasound was one key criterion before football-specific work. The hamstring panel did not recommend imaging findings as a progression criterion. Do not treat imaging as a required step on this evidence.",
+      "claimIds": [
+        "C10",
+        "C26"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The athlete samples were male professional or amateur soccer players, and one source is an expert panel. There are no collegiate, female or court-sport athletes. Two sources describe one player each. The ACL case series authors say their findings are most likely not applicable to female players.",
+      "claimIds": [
+        "C1",
+        "C10",
+        "C13",
+        "C3",
+        "C24"
+      ]
+    },
+    {
+      "text": "No cited source is itself a trial that compares sets of criteria. The ACL case series reported 84% return to competition and 10% ACL reinjury, without a control group. Only 33% of players reached stage 5, and the authors say it is unclear what caused the higher return rate in that group. The hamstring consensus authors cite an earlier trial reporting that pain-threshold rehabilitation may not speed return to sport but may speed strength recovery compared with pain-free rehabilitation.",
+      "claimIds": [
+        "C2",
+        "C17",
+        "C25"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Studies that compare progression criteria and report reinjury or setbacks in collegiate field and court athletes, including female athletes. Such studies could confirm or change these options.",
+      "claimIds": [
+        "C2",
+        "C17"
+      ]
+    },
+    {
+      "text": "Agreed strength or symmetry benchmarks for the injury in question. These would make the stage criteria firmer.",
+      "claimIds": [
+        "C6",
+        "C9",
+        "C23"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "A narrative review on hamstring recovery after ACL reconstruction lists LSI goals such as above 90%, and two single-player cases used strength or asymmetry cutoffs. The international hamstring injury panel did not agree on a strength benchmark within 10% and noted a move away from limb symmetry. The difference in injury type (hamstring graft site after ACL reconstruction versus hamstring strain) may explain part of the difference. It is not resolved.",
+    "claimIds": [
+      "C9",
+      "C20",
+      "C18",
+      "C6",
+      "C23"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "705",
+      "sourceFile": "High Return to Competition Rate After On-Field Rehabilitation in Competitive Male Soccer Players After ACL Reconstruction - GPS Tracking in 100 Consecutive Cases.pdf",
+      "citation": "Picinini F, Della Villa F, Tallent J, et al. High Return to Competition Rate After On-Field Rehabilitation in Competitive Male Soccer Players After ACL Reconstruction: GPS Tracking in 100 Consecutive Cases. Orthopaedic Journal of Sports Medicine. 2025;13(3):23259671251320093.",
+      "year": 2025,
+      "doi": "10.1177/23259671251320093",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1322",
+      "sourceFile": "London International Consensus and Delphi study on hamstring injuries Part 3 - Rehabilitation, running and return to sport.pdf",
+      "citation": "Paton BM, Read P, van Dyk N, Wilson MG, Pollock N, Court N, et al. London International Consensus and Delphi study on hamstring injuries part 3: rehabilitation, running and return to sport. Br J Sports Med. 2023.",
+      "year": 2023,
+      "doi": "10.1136/bjsports-2021-105384",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "696",
+      "sourceFile": "A rehabilitation algorithm after lateral ankle sprains in professional soccer - An approach based on clinical practice guidelines.pdf",
+      "citation": "Flore Z, Hambly K, De Coninck K, Welsch G. A Rehabilitation Algorithm After Lateral Ankle Sprains in Professional Football (Soccer): An Approach Based on Clinical Practice Guidelines. International Journal of Sports Physical Therapy. 2024;19(7):910-922.",
+      "year": 2024,
+      "doi": "10.26603/001c.120205",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1518",
+      "sourceFile": "Recommendations for hamstring function recovery after ACL reconstruction.pdf",
+      "citation": "Buckthorpe M, Danelon F, La Rosa G, Nanni G, Stride M, Della Villa F. Recommendations for Hamstring Function Recovery After ACL Reconstruction. Sports Med. 2020.",
+      "year": 2020,
+      "doi": "10.1007/s40279-020-01400-x",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1542",
+      "sourceFile": "Return to sport and beyond following intramuscular tendon hamstring injury - A case report of an English Premier League football players.pdf",
+      "citation": "Taberner M, O'Keefe J, Dunn A, Cohen DD. Return to sport and beyond following intramuscular tendon hamstring injury: A case report of an English Premier League football player. Physical Therapy in Sport 2022;56:38-47.",
+      "year": 2022,
+      "doi": "10.1016/j.ptsp.2022.05.013",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1600",
+      "sourceFile": "Sensorimotor Dysfunction Following Anterior Cruciate Ligament Injury (Part 2) - How Can Clinicians Rehabilitate It.pdf",
+      "citation": "Vitharana TN, King E, Welch N, Devitt B, Moran K. Sensorimotor Dysfunction Following Anterior Cruciate Ligament Injury (Part 2): How Can Clinicians Rehabilitate It? Journal of Orthopaedic & Sports Physical Therapy. 2025.",
+      "year": 2025,
+      "doi": "10.2519/jospt.2025.12726",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "396",
+      "sourceFile": "Monitoring the reconditioning of the injured football player with field-based measures - A case study following ACL reconstruction.pdf",
+      "citation": "Buchheit M, Sandua M, Gray A, Hader K, Monnot D, Volante J, Delafosse F. Monitoring the reconditioning of the injured football player with field-based measures: A case study following ACL reconstruction. Aspetar Sports Medicine Journal. 2023:374-381.",
+      "year": 2023,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In a case series of 100 male soccer players after ACL reconstruction, the move between five on-field rehabilitation stages depended on a comparison of drills, on how the knee and soft tissues responded to the loads, and on defined criteria for each stage.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 2,
+          "excerpt": "The stage-to-stage transition was driven by a continuous comparison between different drills subjected to the player and the way the knee and soft tissues responded to the given loads along with defined stage-specific criteria."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In that case series, 97 players had at least 9 months of follow-up. 84% returned to competition (professionals 100%, amateurs 80%) and 10% had an ACL reinjury. There was no control group. The authors conclude that completing all five stages almost prepared players for team training demands, but workloads stayed low compared with match play.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 1,
+          "excerpt": "A minimum 9-month follow-up was possible for 97 players (97%), with a median time of 2.3 years after ACLR and 84% RTC, with higher rates in professionals (100%) than amateurs (80%). Ten (10%) players sustained an ACL reinjury."
+        },
+        {
+          "libraryId": "705",
+          "page": 1,
+          "excerpt": "Completion of all five OFR stages almost prepared them for team training demands; however, workloads remain low compared to match play."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In an international Delphi consensus on hamstring injuries, the authors wrote that response to previous loading and strength should be prioritised to decide the dosage of exercise. The panel discussion noted high agreement that examination was vital before progressions in dosage.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 5,
+          "excerpt": "The response to previous loading and strength (92.3% LOA) should be prioritised to decide the dosage of exercise/load (LOA 96.2%)."
+        },
+        {
+          "libraryId": "1322",
+          "page": 4,
+          "excerpt": "High agreement that examination was vital prior to progressions in dosage."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In the hamstring consensus, the experts used the demands and capacity required for match play to decide the rehabilitation end goal and the timing of return to sport (89.8% agreement).",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 1,
+          "excerpt": "Experts focus on the demands and capacity required for match play when deciding the rehabilitation end goal and timing of RTS (89.8%)."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The hamstring consensus panel agreed that rehabilitation should be monitored with appropriate markers that progress with recovery.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 4,
+          "excerpt": "Rehabilitation should be monitored with appropriate markers that are progressive with recovery."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "In the hamstring consensus, benchmarks for flexibility (40%) and strength (66.1%) and adjuncts to rehabilitation (68.9%) did not reach agreement. The strength statement proposed return-to-sport strength within 10% of previous data or population means.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 1,
+          "excerpt": "Benchmarks for flexibility (40%) and strength (66.1%) and adjuncts to rehabilitation (68.9%) did not reach agreement."
+        },
+        {
+          "libraryId": "1322",
+          "page": 6,
+          "excerpt": "Benchmarks for strength should reflect the end goal demands of the athlete but should be within 10% of previous data or population means."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "A proposed rehabilitation algorithm for lateral ankle sprain in professional soccer (a Level 5 clinical commentary whose effectiveness is not yet tested) requires three passed assessments before the next level: a level-dependent patient-reported outcome score, a standardized clinical examination and performance tests. The athlete stays at a level until all three are passed.",
+      "evidence": [
+        {
+          "libraryId": "696",
+          "page": 3,
+          "excerpt": "passing three assessments (achieving a level-dependent score in the patient reported outcome measure, passing a standardised clinical examination, and passing performance tests). The athlete remains at a rehabilitation level until each assessment for progression to the next level is passed."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "In that ankle sprain algorithm, the side-to-side dorsiflexion difference must be less than 10 degrees to pass the clinical examination for Levels 1 and 2. For later levels, range of motion should equal the uninjured ankle. Swelling should not be more than +1% above the previous measurement.",
+      "evidence": [
+        {
+          "libraryId": "696",
+          "page": 3,
+          "excerpt": "Side to side difference in ROM should be less than 10 degrees of dorsiflexion to pass the clinical examination for Levels 1 and 2."
+        },
+        {
+          "libraryId": "696",
+          "page": 3,
+          "excerpt": "Furthermore, ROM should be the same compared to the non-injured ankle to pass the criteria for progression to the ongoing levels."
+        },
+        {
+          "libraryId": "696",
+          "page": 3,
+          "excerpt": "The swelling should not be more than +1% compared to the previous measurement to check possible irritant reactions."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "A narrative review on hamstring recovery after ACL reconstruction has a stage table. It lists late-stage goals for weeks 13-18: neuromuscular function markers within 10%, and restored high-load movement quality and aerobic fitness. The hamstring goals in the same table include knee flexion and hip extensor strength LSI above 90%, knee flexor RFD symmetry LSI above 85%, and linear running speeds progressed to 95% of maximum. These are the authors' recommendations, not tested cutoffs.",
+      "evidence": [
+        {
+          "libraryId": "1518",
+          "page": 11,
+          "excerpt": "13-18 Restore neuromuscular function markers to within 10% (knee and adjacent joint specific strength and closed kinetic chain and power) Restore high load movement quality Restore aerobic fitness Late-stage"
+        },
+        {
+          "libraryId": "1518",
+          "page": 11,
+          "excerpt": "Recovery of maximal knee flexion and hip extensor strength (LSI > 90%) Knee flexor RFD symmetry (LSI > 85%) Progress linear running speeds to 95% max speeds"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In a case report of one English Premier League player with an intramuscular tendon hamstring injury, the staff moved the player quickly from high to moderate control, adding directional change load and low volume-intensity skill work with linear running under 65% of maximal speed. Additional ultrasound imaging, and an isometric strength test with no negative findings or responses, were key criteria before the football-specific phases.",
+      "evidence": [
+        {
+          "libraryId": "1542",
+          "page": 8,
+          "excerpt": "In the present case, we transitioned the player from high to moderate control rapidly, introducing directional change load and low volume-intensity technical skill integration alongside linear running (<65% maximal speed)"
+        },
+        {
+          "libraryId": "1542",
+          "page": 8,
+          "excerpt": "Additional imaging (US), and an IPC-test showing no negative features or responses were key criteria clearing the player's transition into the football-speciﬁc phases of the CCC (control to chaos phase onwards)."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In that single-player case, an isometric posterior chain strength test measured progress every week during rehabilitation. After return to sport, the test was used more often to assess load response in the injured limb and relative to the uninjured limb.",
+      "evidence": [
+        {
+          "libraryId": "1542",
+          "page": 2,
+          "excerpt": "This strength diagnostic tool was used from this point onwards to quantify weekly progress throughout rehabilitation and more frequently after RTS to assess load response via absolute outputs in the involved limb and changes relative to the noninvolved limb"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "A narrative review on sensorimotor rehabilitation after ACL injury recommends that, as rehabilitation progresses, proprioceptive exercises move to higher loads and velocities in more than one plane, such as stepping, landing and deceleration tasks. These are expert recommendations, not tested protocols.",
+      "evidence": [
+        {
+          "libraryId": "1600",
+          "page": 13,
+          "excerpt": "As rehabilitation progresses, exercises need to progress into higher"
+        },
+        {
+          "libraryId": "1600",
+          "page": 13,
+          "excerpt": "loads and velocities in multiple movement planes, such as stepping tasks, landing tasks, deceleration"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "In a case study of one professional soccer player after ACL reconstruction, the authors report that GPS-embedded inertial sensors gave sport-specific information on stride mechanics and step impulse asymmetries, which can guide phase progression. High mechanical work intensities were hard to reach during individual on-field rehabilitation.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "GPS-embed inertial measurement unit and associated analytics (e.g., ADI software) add invaluable sport-specific information to monitor stride mechanics and step impulse asymmetries throughout the rehabilitation process, that can be used to guide phase progression and day-today programming"
+        },
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "The analysis of peak intensity periods revealed that reaching high mechanical work intensities are challenging during the individual on-field rehabilitation phases"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In the hamstring consensus, the experts used an integrated assessment of symptoms, strength and response to previous loading as criteria for progressing and dosing exercise and for deciding on return to running and return to sport.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 2,
+          "excerpt": "Experts use an integrated assessment of symptoms, strength and response to previous loading as criteria for progressing and dosing exercise and deciding on safety to return to running (RTR) and return to sport (RTS)."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "In the hamstring consensus, the experts suggested that some activities, such as sprinting, should be pain free through rehabilitation, while other exercise activities can use a pain threshold approach.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 2,
+          "excerpt": "On criteria related to pain, experts suggest some activities should be pain free through rehabilitation (ie, sprinting) but with other exercise activities, a pain threshold approach can be permitted."
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In the ACL case series, deceleration distance in the final on-field stage was 48% of team training and 26% of match play demands. The authors conclude that players were underprepared for the deceleration demands of soccer after on-field rehabilitation.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "the DEC distance was markedly shorter than the ACC distance in our study (ACC: 110% of training and 63% of match play; DEC: 48% of training and 26% of match play), indicating that players are underprepared for the DEC demands of soccer after OFR."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "In the ACL case series, only 33% of players reached stage 5, and they had a higher return-to-competition rate than the rest (90% vs 71%; P = .016). The authors state it is unclear whether the workloads, the level of play or the number of sessions caused this.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 4,
+          "excerpt": "Players who reached stage 5 of the OFR program (33%) had higher RTC rates compared with the rest of the cohort (90% vs 71%; P = .016)."
+        },
+        {
+          "libraryId": "705",
+          "page": 6,
+          "excerpt": "However, it remains unclear whether increased OFR workloads enhanced physical and psychological readiness for RTC or whether it was the level of play or the number of OFR sessions that determined higher RTC rates."
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "In the single-player intramuscular tendon hamstring case, the player returned to on-pitch running after the isometric posterior chain peak force asymmetry was below 10%, together with no progressive tightness or acute pain.",
+      "evidence": [
+        {
+          "libraryId": "1542",
+          "page": 4,
+          "excerpt": "As a consequence peak force %ILA was now <10% (Table 1)."
+        },
+        {
+          "libraryId": "1542",
+          "page": 4,
+          "excerpt": "Having achieved this criterion alongside an absence of the progressive tightness or acute pain associated with IMT injury [Brukner et al., 2018], the player returned to on-pitch running the following day"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In that single-player case, high-speed running volume in the football-specific phases was increased in steps, first to 0.12, 0.22 and 0.30 of match load, then to 0.47, 0.58 and 0.72, before return to partial team training.",
+      "evidence": [
+        {
+          "libraryId": "1542",
+          "page": 8,
+          "excerpt": "In these phases, HSR running volumes were progressed (0.12, 0.22, and 0.30 gameload initially) before exposure to higher volumes (0.47, 0.58 and 0.72 gameload) prior to return to partial team training."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In the single-player ACL case with a hamstring graft, staff used hamstring strength benchmarks to guide run-based conditioning: above 70% isometric strength to run above 15 km/h, above 90% to run above 20 km/h, and above 90% eccentric strength to reach near-maximal speeds and maximal change of direction. The article does not state what the percentages are relative to.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "we used isometric and eccentric benchmarks to guide the run-based metabolic conditioning programming (e.g., >70% isometric strength to run >15 km/h - Type 1 & 3 run-based HIIT with work/rest ratio >1, >90% to run >20 km/h"
+        },
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "and >90% eccentric strength to reach speeds close to max and maximal change of direction intensities"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "In that single-player ACL case, a left-right step impulse asymmetry during the return to running came with right knee pain, and the player stopped running for a few days.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 6,
+          "excerpt": "This asymmetry was associated with reported right knee pain and required the player to stop running for a few days."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "In the proposed ankle sprain algorithm, passing the functional performance tests requires a limb symmetry index of the injured leg greater than 90% of the uninjured leg.",
+      "evidence": [
+        {
+          "libraryId": "696",
+          "page": 5,
+          "excerpt": "Passing the functional performance tests is determined by a Limb Symmetry Index (LSI) of the injured leg greater than 90% compared to the uninjured leg."
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The hamstring consensus authors state that the quantity of strength required, including the common benchmark of less than 10% deficit to the uninjured side, is not clear. They describe a move away from limb symmetry because the uninjured leg also loses strength after injury.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "The quantity of strength required is not clear, particularly in relation to the uninjured side (including the frequent benchmark of <10% deficit) (LOA 66.1%). This reflects a movement away from %LSI as a strength measure due to loss of unaffected leg strength post injury."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The ACL case series authors state that their findings are most likely not applicable to female players returning to soccer after ACL reconstruction.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "our findings are most likely not applicable to female players returning to soccer after ACLR, highlighting that more research in this field is required."
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The hamstring consensus authors cite earlier trial work reporting that pain-threshold rehabilitation may not speed return to sport, but may speed recovery of isometric knee flexor strength and maintain biceps femoris long head fascicle length, compared with pain-free rehabilitation.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 10,
+          "excerpt": "Pain threshold rehabilitation may not accelerate time to RTS, but may accelerate restoration of isometric knee flexor strength and maintain biceps femoris long head fascicle length, compared with pain-­free rehabilitation"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "In the hamstring consensus, no expert panel member recommended imaging findings as criteria for progression.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 10,
+          "excerpt": "None of our expert panel recommended using imaging findings as criteria for progression, and this was not added as a consensus statement."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The injury type is not given. The brief uses sources on ACL reconstruction, hamstring injury and lateral ankle sprain, and labels which numbers belong to which injury.",
+    "A 'higher-intensity field or court session' means individual on-field or on-court work before the athlete returns to team training."
+  ],
+  "coverageGaps": [
+    "Studies of progression criteria in collegiate athletes",
+    "Athlete samples from female athletes and from court sports such as basketball and volleyball",
+    "Trials that compare progression criteria and report setbacks or reinjury (the hamstring consensus cites one earlier trial of pain-free versus pain-threshold rehabilitation, which reported time to return and strength outcomes)",
+    "Progression criteria for lower-extremity injuries other than ACL reconstruction, hamstring injury and lateral ankle sprain"
+  ],
+  "leads": [
+    {
+      "libraryId": "677",
+      "citation": "West, S. W., Clubb, J., Torres-Ronda, L., Howells, D., Leng, E., Vescovi, J. D., Carmody, S., Posthumus, M., Dalen-Lorentsen, T., & Windt, J. (2021). More than a metric: How training load is used in elite sport for athlete management. International Journal of Sports Medicine, 42(4), 300–306. https://doi.org/10.1055/a-1268-8791",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "396",
+      "1600",
+      "705",
+      "395",
+      "696",
+      "412",
+      "1518",
+      "569",
+      "564",
+      "1542",
+      "401",
+      "574",
+      "1654",
+      "1322"
+    ],
+    "claimsProposed": 26,
+    "claimsRemoved": 0,
+    "notes": [
+      "Realigned C25 excerpt to exact source text."
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "questionId": "SS03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Commentary p5: 'A primary goal of workload monitoring should be to assist and inform ... decision making on player unavailability for training (65)', where ref 65 is the Bourdon consensus statement; the qualitative-assessment bullet follows."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p2 verbatim: priority in a match-congested period is availability, 'even if players are not at their individual peak of performance'."
+    },
+    {
+      "claimId": "C3",
+      "rating": "minor",
+      "note": "Abstract p1 matches (42 players, SNR = weekly CV% / test CV%, all acceptable, 1.3 to 11.1). But the test-retest noise came from subsets of 14 to 18 players (Table 3), and limitations[0] lists the study as '42 players'. Does not change the decision."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p5: HRex and HRR typical error 'considerably higher' than previous research, possibly due to protocol differences, smaller sample and heart rate monitor manufacturer."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "p2 methods: 'All perceptual wellness responses were reported relative to players' individual mean and SD as a z score.'"
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Abstract: 18 elite players, 1 A League club, 3 consecutive preseason matches; FT:CT reductions persisted later than jump height; FT:CT 'more sensitive measure of recovery'."
+    },
+    {
+      "claimId": "C7",
+      "rating": "minor",
+      "note": "p6 supports the individual-variability sentence. The p7 sentence 'Individual monitoring is recommended in a team environment' comes straight after the point on individual variability in salivary hormone response; the claim presents it as a general recommendation, which is a slight stretch of its context."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "p7 Practical applications verbatim."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Abstract n = 8, Hooper index moderately more sensitive than Ln rMSSD; p4 attributes the discrepancy with earlier studies to single-time-point HRV ('The reason for this discrepancy is likely differences in the methodological approaches'); limitations as stated. Players ranked first in the Iranian collegiate tournament."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Abstract: Hooper +49.8%, ES 1.05; HRV possibly trivial. p3: 1 = 'very very good', 7 = 'very very poor', so the scale direction is read correctly."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Abstract: 34 elite male AF players; conclusion that prematch wellness does not relate to external match load."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p3: 6-8 d recovery 'sufficient to restore subjective wellness'; p6 limitation on questionnaire validity and reliability."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Abstract and p8-9: 17 NCAA Division III players, 14-day preseason; RSI declined with sRPE load, PRS with mechanical load; 24 enrolled, 7 excluded; relationships may change over a season; positions may need closer monitoring."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Abstract p1 and p7 match: biased dashboard if MCAR is violated; suggests EWMA or multiple imputation; Fig. 4 compares each method 'against itself, not a known ground truth'."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "Abstract and p10 match: evidence inconclusive; continuous scale 'likely a more appropriate way'."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "Framework key messages p10: 'Load and response/adaptation are distinct but inseparable; misrepresenting or ignoring one undermines the value of the other.'"
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Abstract: 22 subjects (11 men, 11 women) in an environmental chamber; p8: 98% sensitivity, 81% specificity, 0.12 false alarms/h at 38.5 C. The 'acceptable tradeoff' sentence (p12) compares this result with the authors' earlier 39.0 C work (88%/96%), and p9 notes thresholds can be set for sensitivity 'at the expense of ending a training exercise early'. The claim combines these accurately and flags the heat-illness setting."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p5: wellness items not psychometrically validated, 'changes exceeding the TE ... be interpreted alongside other monitoring data'; no relation to injury or performance."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "p5 Practical applications and p4 discussion match."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p3 results: Little's test p < 0.001; response rate decreased over time; only cornerback vs tight end/full back differed by position; 'profoundly different' by day of week. 75 of 109 athletes analyzed."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "p1 definition of sensitivity and p5 conclusion on SNR > 1.5 match."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p6: 'consider wellness responses in the context of each player ... using relative changes'; p3 gives the motivation explanation as reason (2)."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Review p8 on Colby et al. (Australian rules football): maximum-speed exposure categories, sensitivity 0.05-0.18, specificity 0.80-0.90 across the 8- and 4-week categories reported."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "p10: groupings 'typically based on the Z scores of 1 team ... generalizability of these results to teams and athletes other than those studied is limited'."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "Framework p11 key messages: one variable per quadrant; neuromuscular load 'The weakest area; GPS ... offers little insight into internal neuromuscular strain'; collect only information that can inform timely decisions."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "Written partly as directives ('Judge each change against...', 'Check the pattern of missing data before you trust the dashboard') at Limited tier. These are process steps, not a choice between maintain, modify or investigate, and the brief does not select a course, so not critical; phrasing them as what the evidence supports would fit the Limited gate better."
+    },
+    {
+      "location": "limitations[2]",
+      "severity": "minor",
+      "note": "'The only team-sport miss and false-alarm data are from one injury study' should be scoped to the cited sources; the same review also reports a multivariate model AUC (0.70, p8) that bears on discrimination."
+    },
+    {
+      "location": "evidenceConfidence.rationale",
+      "severity": "minor",
+      "note": "'All samples are small and from one team' does not fit the systematic review or the laboratory heat study; it applies to the primary team-sport cohorts."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right: sources address single components (noise, individual baselines, responsive measures, missing data) but none tests a combined process for disagreeing indicators, multiple-comparison control or false-alarm costs; samples are small single-team cohorts and the wellness findings partly conflict. Recommended Direction is null; actions are options, with professional judgment labeled. (Standard applied across SS01-SS03: imperative wording is flagged only in the bottom line; it is accepted in actions titled 'Option' and in guardrails.)",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Gives a usable layered process (local noise and SNR, individual baselines, separate group planning from individual follow-up, check missingness, agree flag thresholds knowing false alarms) and is explicit that no source says which indicator wins. Long for a two-minute read, and the false-alarm guidance rests on indirect evidence, which the brief says.",
+  "suggestedDrafterFixes": [
+    "At Limited tier, phrase the bottom line as what the evidence supports, not as instructions.",
+    "Scope every 'only' or 'no evidence' statement to 'in the cited sources', and check the full source for related data (for example AUC) before claiming exclusivity.",
+    "Make the confidence rationale's sample description match every source type cited, not only the primary cohorts."
+  ]
+}

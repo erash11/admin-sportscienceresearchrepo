@@ -1,0 +1,7 @@
+PASS brief structure docs/ask-library-eval/iteration-4/briefs/SS02.json
+PASS source-excerpt audit (39 excerpts checked)
+Tier: Limited; claims kept 23/24; sources 9
+  NOTE: Removed unverifiable excerpt for C11 (library 251, page 6).
+  NOTE: Removed claim C11: 1 of 2 excerpts could not be verified.
+  NOTE: Dropped unverified claim references from actions[1].
+A named human claim auditor must confirm interpretation fidelity before delivery.

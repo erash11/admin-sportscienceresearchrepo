@@ -1,0 +1,170 @@
+{
+  "questionId": "PT01",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "705 p2 states transition was 'driven by a continuous comparison between different drills ... and the way the knee and soft tissues responded ... along with defined stage-specific criteria'."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "705 p1 abstract gives 97 followed, 84% RTC (100% pro, 80% amateur), 10% reinjury and the 'almost prepared' conclusion; design is a Level 4 case series with no control group."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "1322 p5 discussion: 'response to previous loading and strength (92.3% LOA) should be prioritised to decide the dosage'; p4 table comment: 'High agreement that examination was vital prior to progressions in dosage' (88.2%)."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "1322 p1 abstract, verbatim with 89.8%."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "1322 p4 table statement, 98.4% agreement."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "1322 p1 (40%, 66.1%, 68.9% did not reach agreement) and p6 strength-benchmark statement (66.1%)."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "696 p3 states the three-assessment prerequisite; p1 confirms 'Clinical Commentary', 'Level of Evidence: 5' and that effectiveness 'remains to be' evaluated."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "696 p3, all three thresholds verbatim."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "1518 p11 Table: with -layout the LSI>90%, RFD LSI>85% and 95% running items sit in the Late-stage (weeks 13-18) hamstring-goals column, matching the claim."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "1542 p8, both sentences verbatim; single EPL player."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "1542 p2, IPC test used weekly and more frequently after RTS, absolute and relative to the noninvolved limb."
+    },
+    {
+      "claimId": "C12",
+      "rating": "minor",
+      "note": "1600 p13 says this; but 1600 describes itself as a 'clinical commentary', not a narrative review. Label only; content accurate."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "396 p8; Ligue 1 professional player (p1-2)."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "1322 p2 key-points box, verbatim."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "1322 p2, verbatim."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "705 p8, numbers and 'underprepared for the DEC demands' verbatim."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "705 p4 (33%, 90% vs 71%, P=.016) and p6 uncertainty statement. Note: 705 p6 itself reports '86%' and 'Most players (43%) did not reach stage 5', a source inconsistency, not a brief error."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "1542 p4: '%ILA was now <10%' plus absence of progressive tightness or acute pain, then on-pitch running next day."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "1542 p8, values verbatim."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "396 p3 values verbatim; source indeed gives no reference basis for the percentages; hamstring graft confirmed ('in the case of a hamstring graft as in the present case')."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "396 p6, verbatim."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "696 p5, verbatim."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "1322 p12 limitations paragraph, verbatim."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "705 p8, verbatim."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "1322 p10; ref 92 is Hickey et al., a randomized controlled trial of pain-free vs pain-threshold rehabilitation, so 'earlier trial work' is accurate."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "1322 p10, verbatim."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[0]",
+      "severity": "minor",
+      "note": "Title 'check the response to the last loads first' implies a priority order; C3 says response to loading and strength should be prioritised to decide exercise dose, not that it is checked first. At Limited this edges toward selecting a course."
+    },
+    {
+      "location": "monitoring[0]",
+      "severity": "minor",
+      "note": "'Check pain during the session and after it' is not in the cited claims (C14, C15). The 1322 p4 table does say 'assessing response—both during and after exercise—especially in terms of pain', so it is source-true but uncited."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "The suggestion that injury type 'may explain part of the difference' is the drafter's inference, not a source finding; it is hedged and not presented as evidence."
+    },
+    {
+      "location": "evidenceConfidence.dimensions.sourceReview",
+      "severity": "minor",
+      "note": "Calls 1600 a narrative review; the source calls itself a clinical commentary."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: one Delphi, one uncontrolled case series, two single-player cases, a review, a commentary and a Level 5 algorithm, almost all male soccer and injury-specific, with unresolved tension on strength benchmarks and imaging. recommendedDirection is null and actions are labeled options.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "A PT gets a clear multi-criteria frame (load response, symptoms, strength/exam, stage criteria, stepped task demand), concrete example thresholds each labeled by injury and design, and plain transferability warnings (male soccer, no collegiate/female/court samples). Clearance stays with treating clinicians.",
+  "suggestedDrafterFixes": [
+    "Avoid ordinal words such as 'first' in option titles at Limited unless a source states that order.",
+    "When a monitoring or action sentence adds a detail (e.g., 'during and after'), either attach a claim carrying that detail or drop it.",
+    "Take study-design labels from the source's own article-type line (e.g., 'clinical commentary') rather than inferring 'narrative review'."
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SS01",
+  "requestId": "ATL-R-20261009-SS01",
+  "version": 1,
+  "createdAt": "2026-12-12T15:50:32.266Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "How should a sports scientist decide whether a change in an athlete's countermovement-jump measure is large enough to treat as meaningful rather than normal measurement noise?",
+  "decisionContext": {
+    "population": "Healthy collegiate athletes monitored repeatedly",
+    "sport": "Team-sport performance program using the same force-platform system",
+    "phase": "Weekly in-season monitoring",
+    "outcome": "Distinguish a potentially meaningful within-athlete change from expected test variability",
+    "constraints": "Same protocol and metric; limited repeated trials; no diagnosis or readiness clearance is requested"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Two primary studies and one narrative review use the same method: compare a within-athlete CMJ change with the test's typical error (CV), and check signal against noise. But no source tested this decision rule against later performance or availability outcomes, and the Australian football authors say so. The direct CMJ data come from professional Australian football and elite youth soccer, not collegiate athletes. The review's worked examples use hypothetical data, and some supporting sources use other tests.",
+    "dimensions": {
+      "sourceReview": "Two primary CMJ studies: in-season test-retest and weekly data in professional Australian footballers, and CMJ error before and after a training session in 22 elite U19 male soccer players. One narrative review with hypothetical worked examples. One dual-platform validity study (2 recreational male soccer players), one depth study (17 CrossFit athletes), and two reliability studies on other tests (adductor squeeze, countermovement push-up).",
+      "directness": "Direct on method (CV, signal-to-noise ratio, comparing a change with error). Not direct on whether a change above the CV predicts any outcome. Threshold values come from other populations, tests and settings.",
+      "consistency": "Sources agree that a change should be judged against the test's own measurement error. They use different reference points (CV, smallest worthwhile change, smallest detectable difference), and reported CMJ CVs differ widely by metric.",
+      "transferability": "No source studied collegiate athletes doing in-season CMJ monitoring. Reported CVs come from professional Australian football and elite youth soccer, and the review authors say measurement error is likely to vary between populations."
+    }
+  },
+  "bottomLine": {
+    "text": "The cited sources judge a CMJ change against the test's own typical error, expressed as a CV. A change larger than the CV is treated as one that exceeds noise. Reported CMJ CVs differ by metric and setting: 2.1% to 7.0% across variables in professional Australian football, and 21.8% for peak power in elite youth soccer. So a borrowed number is a weak guide. No source tested this rule against later outcomes, so the evidence is Limited.",
+    "claimIds": [
+      "C2",
+      "C3",
+      "C5",
+      "C7",
+      "C16",
+      "C18",
+      "C20"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: measure your own noise",
+      "text": "Run a test-retest under the same protocol you use each week, and express typical error as a CV% for each metric. In the Australian football study, the two tests were on one training day, 5 minutes apart, after a field session. Those authors note that a fully rested state is recommended for true reliability, so a same-day estimate may not match your week-to-week conditions. The review authors say measurement error is likely to vary between populations.",
+      "claimIds": [
+        "C2",
+        "C4",
+        "C7",
+        "C19"
+      ]
+    },
+    {
+      "title": "Option: compare each change with the CV",
+      "text": "Treat a within-athlete change as exceeding noise only when it is larger than the test CV. In hypothetical group data, one review shows a 2.9% jump height change that is smaller than a 3.8% CV, so it cannot be considered real. The same review sets each athlete's target as the baseline score multiplied by (1 + CV/100), using each athlete's own CV. In an adductor squeeze study (a different test), the CV (6.3%) was larger than the smallest worthwhile change (5.0%), and the authors treated changes above the CV as more meaningful.",
+      "claimIds": [
+        "C3",
+        "C7",
+        "C8",
+        "C11",
+        "C23",
+        "C24"
+      ]
+    },
+    {
+      "title": "Option: check that the metric can show weekly change",
+      "text": "Compute a signal-to-noise ratio: weekly CV% divided by test CV%. One study rated this ratio poor below 1.0, acceptable from 1.0 to 1.5, and good above 1.5. In elite youth soccer, the CMJ smallest worthwhile change was smaller than its typical error. Those authors say a test is usually considered good when the noise is smaller than the smallest worthwhile change.",
+      "claimIds": [
+        "C1",
+        "C2",
+        "C10",
+        "C17",
+        "C20"
+      ]
+    },
+    {
+      "title": "Option: prefer lower-error metrics",
+      "text": "In professional Australian football, concentric mean force (CV 2.1%) and relative peak force (CV 2.6%) showed the greatest ability to detect changes above typical error. RSImod had a CV of 7.0%. In elite youth soccer, CMJ peak power had a CV of 21.8%. A push-up study cites CMJ literature that reports poor rate of force development reliability (CV 11.8%). Small changes in high-error metrics are hard to separate from noise.",
+      "claimIds": [
+        "C5",
+        "C13",
+        "C16",
+        "C20"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Same system, same protocol",
+      "text": "Keep the same force platform system. Between two systems, fixed or proportional bias affected several CMJ variables, although jump height, RSImod and countermovement depth showed no bias. Those authors advise standardizing the force platform system between testing occasions. A CMJ review advises aligning test instructions with the purpose of the test and keeping them consistent.",
+      "claimIds": [
+        "C14",
+        "C25"
+      ]
+    },
+    {
+      "label": "Countermovement depth",
+      "text": "Professional judgment (not tested by the cited evidence as a monitoring rule): when jump height changes, look at countermovement depth too. In CrossFit athletes, depth and jump height had a quadratic relationship, with an individual depth that gave the highest jump.",
+      "claimIds": [
+        "C14",
+        "C15"
+      ]
+    },
+    {
+      "label": "Number of trials",
+      "text": "Professional judgment (not tested by the cited evidence for the CMJ): averaging more trials may lower noise. The hip thrust study authors note that typical error decreases by a factor of the square root of n.",
+      "claimIds": [
+        "C22"
+      ]
+    },
+    {
+      "label": "Return to baseline",
+      "text": "For fatigue monitoring, track how long a metric takes to return to baseline, and use a test-retest protocol, as a narrative review advises.",
+      "claimIds": [
+        "C9"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "A change larger than the noise means only that the change probably exceeds measurement error. The Australian football authors did not relate these data to injury or performance. It does not diagnose, show readiness, or clear an athlete. Professional judgment (not tested by the cited evidence): use a flagged change to start a conversation with the athlete's performance and medical staff.",
+      "claimIds": [
+        "C3",
+        "C18"
+      ]
+    },
+    {
+      "text": "Do not borrow thresholds from other tests or populations. Push-up and adductor thresholds belong to those tests. Professional Australian football and youth soccer CVs may not match collegiate athletes in your setting.",
+      "claimIds": [
+        "C6",
+        "C7",
+        "C11",
+        "C12"
+      ]
+    },
+    {
+      "text": "A reliable test is not always the best test for tracking change. Check the signal-to-noise ratio as well as reliability.",
+      "claimIds": [
+        "C2",
+        "C12"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The main in-season CMJ data come from professional Australian footballers at one club, and the second CMJ error estimate comes from 22 elite U19 male soccer players. No source studied collegiate athletes.",
+      "claimIds": [
+        "C1",
+        "C10"
+      ]
+    },
+    {
+      "text": "The Australian football test-retest was done after a field training session, not in a fully rested state. The youth soccer CMJ error came from tests before and after a non-fatiguing training session.",
+      "claimIds": [
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "text": "No source related changes above the CV to injury or performance outcomes.",
+      "claimIds": [
+        "C18"
+      ]
+    },
+    {
+      "text": "The worked examples in the narrative review use hypothetical data. They show a method, not tested outcomes.",
+      "claimIds": [
+        "C8",
+        "C23"
+      ]
+    },
+    {
+      "text": "Some supporting thresholds come from other tests: an adductor squeeze in professional Australian footballers and a countermovement push-up in 10 male college athletes.",
+      "claimIds": [
+        "C11",
+        "C12"
+      ]
+    },
+    {
+      "text": "The system comparison used only 2 recreational male soccer players, and the depth study used 17 CrossFit athletes.",
+      "claimIds": [
+        "C14",
+        "C15"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Test-retest and weekly-variation CMJ data from collegiate team-sport athletes on your own system could change which metrics and thresholds fit best.",
+      "claimIds": [
+        "C6",
+        "C7"
+      ]
+    },
+    {
+      "text": "Studies that link changes above the test CV to later performance or availability outcomes would show whether these thresholds matter in practice.",
+      "claimIds": [
+        "C18"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "Sources use different reference points for meaningful change. The youth soccer study judges usefulness by comparing the smallest worthwhile change with typical error, and the CMJ noise there was larger than the smallest worthwhile change. An adductor study found the CV larger than the smallest worthwhile change and treated changes above the CV as more meaningful. The Australian football authors describe earlier college-athlete CMJ CVs (2.7% to 4.3%) as lower than theirs and link the difference to field versus laboratory setting. A single published threshold should not be adopted as-is.",
+    "claimIds": [
+      "C6",
+      "C10",
+      "C11",
+      "C20"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "380",
+      "sourceFile": "Measurement Characteristics of Athlete Monitoring Tools in Professional Australian Football.pdf",
+      "citation": "Ryan S, Pacecca E, Tebble J, Hocking J, Kempton T, Coutts AJ. Measurement Characteristics of Athlete Monitoring Tools in Professional Australian Football. International Journal of Sports Physiology and Performance. 2020;15(4):457-463.",
+      "year": 2020,
+      "doi": "10.1123/ijspp.2019-0060",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "1986",
+      "sourceFile": "Selecting Metrics That Matter - Comparing the Use of the Countermovement Jump for Performance Profiling, Neuromuscular Fatigue Monitoring, and I.pdf",
+      "citation": "Bishop C, Jordan M, Torres-Ronda L, Loturco I, Harry J, Virgile A, et al. Selecting Metrics That Matter: Comparing the Use of the Countermovement Jump for Performance Profiling, Neuromuscular Fatigue Monitoring, and Injury Rehabilitation Testing. Strength and Conditioning Journal. 2023.",
+      "year": 2023,
+      "doi": "10.1519/ssc.0000000000000772",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1783",
+      "sourceFile": "The ballistic hip thrust test - A potential tool to monitor neuromuscular performance.pdf",
+      "citation": "Brown MA, Hader K, Guilhem G, Simpson BM, Buchheit M, Lacome M. The ballistic hip thrust test: a potential tool to monitor neuromuscular performance. Biology of Sport. 2022;39(1):73-77.",
+      "year": 2022,
+      "doi": "10.5114/biolsport.2021.102920",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "381",
+      "sourceFile": "Measurement Properties of an Adductor Strength-Assessment System in Professional Australian Footballers.pdf",
+      "citation": "Ryan S, Kempton T, Pacecca E, Coutts AJ. Measurement Properties of an Adductor Strength-Assessment System in Professional Australian Footballers. International Journal of Sports Physiology and Performance. 2019;14(2):256-259.",
+      "year": 2019,
+      "doi": "10.1123/ijspp.2018-0264",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "749",
+      "sourceFile": "The test-retest reliability of force plate-derived parameters of the countermovement push-up as a power assessment tool.pdf",
+      "citation": "Parry GN, Herrington LC, Horsley IG. The test-retest reliability of force plate-derived parameters of the countermovement push-up as a power assessment tool. Journal of Sport Rehabilitation. 2020;29(3):381-383.",
+      "year": 2020,
+      "doi": "10.1123/jsr.2018-0419",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "477",
+      "sourceFile": "Validity of the Hawkin Dynamics wireless dual force platform system against a piezoelectric laboratory grade system for vertical countermovement jump variables.pdf",
+      "citation": "Dos'Santos T, Evans DT, Read DB. Validity of the Hawkin Dynamics wireless dual force platform system against a piezoelectric laboratory grade system for vertical countermovement jump variables. Journal of Strength and Conditioning Research. 2024;38(6):1144-1148.",
+      "year": 2024,
+      "doi": "10.1519/JSC.0000000000004785",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "319",
+      "sourceFile": "Influence of countermovement depth on net force, push-off time, vertical impulse and performance during jumping.pdf",
+      "citation": "Pommerell F, Boyas S, Samozino P, Morel B, Begue J, Rahmani A, Peyrot N. Influence of countermovement depth on net force, push-off time, vertical impulse and performance during jumping. Journal of Electromyography and Kinesiology. 2024;79:102945.",
+      "year": 2024,
+      "doi": "10.1016/j.jelekin.2024.102945",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In 42 professional Australian footballers from one club during a competition season, test-retest reliability was used as noise and weekly variation as signal for monitoring tools including the countermovement jump.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "Test-retest reliability (noise) and weekly variation (signal) data were collected from 42 professional Australian footballers from 1 club during a competition season."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In that study, typical test error was reported as CV% and intraclass correlation, and sensitivity was calculated as weekly CV% divided by test CV% to give a signal-to-noise ratio.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "Typical test error was reported as coefficient of variation percentage (CV%) and intraclass coefficients. Sensitivity was calculated by dividing weekly CV% by test CV% to produce a signal to noise ratio."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The authors state that combining signal and noise lets practitioners identify meaningful changes, which they define as changes that exceed the noise in the test.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "This information is important to coaches and scientists as it allows conﬁdent interpretation of athlete monitoring data by identifying meaningful changes (ie, those that exceed the “noise” in the test)."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In professional Australian footballers, the CMJ test-retest used an identical protocol on a main training day with tests 5 minutes apart, and each test was a 50% warm-up repetition followed by 3 maximum-effort repetitions.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 3,
+          "excerpt": "Test-retest reliability was conducted using an identical protocol in the afternoon of a main training day, with tests separated by 5 minutes of passive recovery."
+        },
+        {
+          "libraryId": "380",
+          "page": 3,
+          "excerpt": "Verbal cues were provided to prompt a 50% warm-up repetition, followed by 3 maximum effort repetitions from the same starting position."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "In professional Australian footballers, concentric mean force (SNR 2.3) and relative peak force (SNR 2.5) showed the greatest capability to detect changes above typical test error, with test CVs of 2.1% and 2.6%, and the authors suggest they may be the most responsive CMJ measures to monitor in that setting.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "with concentric mean force (SNR: 2.3) and relative peak force (SNR: 2.5) displaying the greatest capability to detect changes that exceed the typical test error."
+        },
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "Interestingly, these 2 variables also displayed similarly low typical test error (CV%: 2.1 and 2.6, respectively) to those reported previously,20 suggesting they may be the most responsive CMJ measures for coaches and scientists of professional AF teams to monitor."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "The same authors cite earlier college-athlete research reporting interday CMJ CVs of 2.7% to 4.3% for relative peak power, relative peak force and relative mean force, which they describe as lower than their own, and suggest the training-environment versus laboratory setting may explain the differences.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "However, previous research in college athletes reported lower interday CVs than those reported in our study, with test CV% ranging from 2.7% to 4.3% in relative peak power, relative peak force, and relative mean force"
+        },
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "The differences in ﬁndings may be explained by the design of the present study in measuring CMJ performance within a professional AF training environment"
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "A narrative review on CMJ metric selection advises checking whether a change in a metric is greater or less than the test error, such as the CV, because measurement error is likely to vary between populations.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 6,
+          "excerpt": "it would be more meaningful to establish whether any change in a given metric is greater or less than the error in the test (e.g., the coefficient of variation [CV])"
+        },
+        {
+          "libraryId": "1986",
+          "page": 6,
+          "excerpt": "and would provide a greater layer of depth in data analysis, given measurement error is likely to vary between populations."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The same review illustrates, with example data for 3 individual athletes, using each athlete's baseline CV to set individual target scores so that meaningful change can be established.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 6,
+          "excerpt": "Example mean jump height data for 3 individual athletes after a 6-wk training intervention, with baseline coefficient of variation used to set individual target scores, enabling meaningful change to be established"
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "The review advises practitioners to consider how long metrics take to return to baseline and to use test-retest protocols when using the CMJ for neuromuscular fatigue monitoring.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 6,
+          "excerpt": "practitioners should also be cognizant of how long it takes metrics to return to baseline or non-fatigued values, highlighting the importance of test-retest protocols if using the CMJ for neuromuscular fatigue monitoring purposes."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In 22 elite U19 male soccer players, test usefulness was judged by comparing the smallest worthwhile change (signal) with typical error (noise), and the authors report that the CMJ and ballistic hip thrust showed similar moderate usefulness.",
+      "evidence": [
+        {
+          "libraryId": "1783",
+          "page": 3,
+          "excerpt": "The usefulness of the tests were assessed by comparing the signal (SWC) to the noise (TE) for each test (BHT and CMJ) and metric"
+        },
+        {
+          "libraryId": "1783",
+          "page": 1,
+          "excerpt": "BHT and CMJ showed similar moderate levels of usefulness. The BHT test showed moderate levels of reliability and usefulness."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "For an adductor squeeze test in professional Australian footballers (not a CMJ), the test CV (6.3%) exceeded the smallest worthwhile change (5.0%), and the authors concluded that changes exceeding the CV are more meaningful than the smallest worthwhile change.",
+      "evidence": [
+        {
+          "libraryId": "381",
+          "page": 2,
+          "excerpt": "such SNRs are reﬂective of the CV of this system exceeding the calculated SWC, indicating that changes that exceed the CV (6.3%) are more meaningful than the SWC (5.0%)."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "In a countermovement push-up reliability study of 10 male college athletes (an upper-body test, not a CMJ), the authors state that smallest detectable differences separate meaningful change from measurement error, that force changes of 8% to 9% indicate meaningful change for that test when monitoring training effects and long-term development, and that reliable tests are not necessarily the most effective for monitoring performance changes.",
+      "evidence": [
+        {
+          "libraryId": "749",
+          "page": 2,
+          "excerpt": "Smallest detectable differences (SDDs) allow practitioners to deduce meaningful changes in performance rather than changes due to measurement errors."
+        },
+        {
+          "libraryId": "749",
+          "page": 3,
+          "excerpt": "practitioners should be looking for changes from 8% to 9% in order to determine meaningful change, particularly if they are using CMPU to monitor training program effects and long-term athlete development"
+        },
+        {
+          "libraryId": "749",
+          "page": 3,
+          "excerpt": "because tests that are deemed reliable are not necessarily the most effective for monitoring performance changes."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The push-up study authors cite CMJ literature reporting poor rate of force development reliability (CV 11.8%, ICC .75), consistent with their own push-up finding.",
+      "evidence": [
+        {
+          "libraryId": "749",
+          "page": 3,
+          "excerpt": "our ﬁndings are consistent with poor RFD reliability values (CV = 11.8%, ICC = .75%) presented within the CMJ literature"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In 2 recreational male soccer players doing 25 CMJs each on two force platform systems at the same time, fixed bias affected 6 of 16 variables and proportional bias affected 10 of 16. Jump height, RSImod and countermovement depth showed no fixed or proportional bias and differed by 1.0% to 1.7%. The authors still advise standardizing the force platform system between testing occasions.",
+      "evidence": [
+        {
+          "libraryId": "477",
+          "page": 1,
+          "excerpt": "Fixed bias was observed for 6 of 16 variables (peak and mean braking power, mean propulsion force, TTT, FT, and BW), while proportional bias was present for 10 of 16 variables"
+        },
+        {
+          "libraryId": "477",
+          "page": 4,
+          "excerpt": "outcome (i.e., JH, RSImod) and strategy variable (countermovement depth) displayed no fixed or proportional bias, near perfect agreement, with negligible percentage differences (1.0-1.7%)"
+        },
+        {
+          "libraryId": "477",
+          "page": 4,
+          "excerpt": "However, practitioners are still advised to standardize the force platform systems between testing occasions."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "In 17 CrossFit athletes, push-off distance (countermovement depth) and maximal jump height had a quadratic relationship, with an individual push-off distance that maximized jump height.",
+      "evidence": [
+        {
+          "libraryId": "319",
+          "page": 1,
+          "excerpt": "Results confirmed that push-off distance and maximal jump height were related by a quadratic relationship, and that exists an individual push-off distance maximizing maximal jump height."
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In professional Australian footballers, RSImod had a test CV of 7.0% and a signal-to-noise ratio of 1.9.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "We found RSImod to have relatively low TE (CV%: 7.0%) and high sensitivity (SNR: 1.9), indicating it to be a useful global measure of CMJ performance in professional AF players."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The Australian football study rated signal-to-noise ratios as poor below 1.0, acceptable from 1.0 to 1.5, and good above 1.5.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 4,
+          "excerpt": "SNRs were assessed as “poor” if <1.0, “acceptable” if 1.0 to 1.5, and “good” if >1.5, adapted from research in other professional sports"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The Australian football authors did not relate their monitoring data to injury or performance outcomes and state that further work is needed to establish efficacy.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "The current study did not relate these monitoring data against outcome measures (ie, injury or performance); therefore, further work is required to establish their efﬁcacy as monitoring tools."
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "The Australian football authors could not collect CMJ test-retest data in a fully rested state, which they note is recommended for assessing true reliability.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "we were unable to collect CMJ and eccentric hamstring test data from athletes in a completely rested state (ie, after overnight rest), which is recommended for assessment of true reliability."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In elite U19 male soccer players tested before and after a training session, CMJ typical error as a CV was 5.9% for concentric mean force (smallest worthwhile change 2.8%, ratio 0.47) and 21.8% for peak power (smallest worthwhile change 5.3%, ratio 0.24).",
+      "evidence": [
+        {
+          "libraryId": "1783",
+          "page": 1,
+          "excerpt": "Assessment 2: Participants performed a 1-set workout of 3 repetitions of the CMJ and 4 repetitions of the BHT tests pre- and post-training to compare the usefulness of both tests."
+        },
+        {
+          "libraryId": "1783",
+          "page": 3,
+          "excerpt": "Conc. Mean Force (N) CMJ 1268 ± 180 1277 ± 170 5.9 ± 2.5 2.8% 0.47"
+        },
+        {
+          "libraryId": "1783",
+          "page": 3,
+          "excerpt": "Peak Power (W) CMJ 3328 ± 876 3647 ± 988 21.8 ± 9.9 5.3% 0.24"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The ballistic hip thrust study authors note that typical error decreases by a factor of the square root of n.",
+      "evidence": [
+        {
+          "libraryId": "1783",
+          "page": 4,
+          "excerpt": "shown the reliability and usefulness of the BHT to be similar to the CMJ. As TE decreases by a factor of √n"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "In hypothetical group data, the CMJ review shows a 2.9% jump height change that is less than a 3.8% CV and so cannot be considered real.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 7,
+          "excerpt": "This data is hypothetical, so the details of any intervention are redundant here."
+        },
+        {
+          "libraryId": "1986",
+          "page": 7,
+          "excerpt": "Specifically, jump height shows a 2.9% change which is less than the 3.8% CV value; thus, it cannot be considered real."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The review sets an individual target by converting the athlete's CV to a decimal, adding 1, and multiplying by the athlete's earlier test score.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 7,
+          "excerpt": "Once converted to a decimal, this is added to a value of 1 and then multiplied by the previously determined test score"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The CMJ review advises practitioners to align test instructions with why they use the CMJ and to keep them consistent.",
+      "evidence": [
+        {
+          "libraryId": "1986",
+          "page": 5,
+          "excerpt": "once practitioners understand why they are using the CMJ, they should align their test instructions accordingly and remain consistent."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The CMJ measure is a standard force-platform output such as jump height, RSImod or a force variable, collected with the same system and protocol each week.",
+    "Staff can run a test-retest on their own athletes to estimate typical error."
+  ],
+  "coverageGaps": [
+    "CMJ test-retest and weekly-variation data from healthy collegiate team-sport athletes during in-season monitoring.",
+    "No source measured how the number of CMJ trials per session changes CMJ typical error in field monitoring; one hip thrust study only notes that typical error decreases by a factor of the square root of n.",
+    "Evidence that a CMJ change above the test CV predicts later performance, availability or other outcomes."
+  ],
+  "leads": [
+    {
+      "libraryId": "674",
+      "citation": "Thorpe, R. T., Atkinson, G., Drust, B., & Gregson, W. (2017). Monitoring fatigue status in elite team-sport athletes: Implications for practice. International Journal of Sports Physiology and Performance, 12(Suppl 2), S2-27–S2-34. https://doi.org/10.1123/ijspp.2016-0434",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "477",
+      "380",
+      "350",
+      "381",
+      "319",
+      "1783",
+      "556",
+      "1994",
+      "749",
+      "120",
+      "553",
+      "1986",
+      "1562",
+      "2022"
+    ],
+    "claimsProposed": 25,
+    "claimsRemoved": 1,
+    "notes": [
+      "Removed unverifiable excerpt for C21 (library 1783, page 3).",
+      "Removed claim C21: no verified original-source excerpt.",
+      "Dropped unverified claim references from evidenceTension.",
+      "Dropped unverified claim references from actions[2]."
+    ]
+  }
+}

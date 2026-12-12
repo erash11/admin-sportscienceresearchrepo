@@ -1,0 +1,216 @@
+{
+  "questionId": "PN02",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Matches Key Points p2."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Matches abstract p1."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "Matches p5 (citing ref 38) in a section on rapid recovery."
+    },
+    {
+      "claimId": "C4",
+      "rating": "minor",
+      "note": "Bonilla p5 says resistance/power athletes 'do not need much carbohydrates as endurance athletes'; Payne p2 calls evidence inconclusive and suggests 4-7 g/kg/day. 'Two reviews suggest ... need less' slightly overreads Payne, which says inconclusive and cites lower relative energy needs."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Matches Bonilla p5, Naderi p2-3 (Trommelen 5-h trial; glucose-fructose preferred for GI and liver glycogen) and Kelly p10 (Fuchs cyclists)."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Matches Bonilla p5."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Matches Naderi p5."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Matches Kelly abstract p1 for 80-120 kg players."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Abstract p1 and methods: physically fit males 18-30 y, randomized counterbalanced double-blind crossover, ~2.6% BML in ~90-min interval session."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Matches abstract p1: %FR 58.1/73.9/76.9; ORS and SD similar and > water; only ORS suppressed urine in first 60 min."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Matches p10 and p1 introduction."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "Matches Bonilla p4, citing refs 22-24."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Matches Bonilla p4; 'moisturizing beverages (e.g., glycerol)' fairly rendered as hyperhydrating drinks."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Matches Bonilla p4."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "Matches Payne p5."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "Matches Payne p5; ref 9 is the NATA position statement."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Matches Kelly p11 (commercial drinks ~20-25 mmol/L)."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "Matches McCubbin p10 practical applications; methods: 9 runners (7 M, 2 F), 5-h treadmill runs at 30 C."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Matches Bonilla p4 and Payne p4."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Matches SDA position statement abstract p1."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Matches Naderi p8 (ref 144)."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "Matches Jeukendrup Table 1 p4, p5 (Hulston/Yeo cyclists) and p7."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Matches Gunesliol abstract and p3 recruitment."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "Matches Naderi p13 future-research text."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "Matches Payne p5."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "Matches Naderi p7 (ad libitum food with milk, sports drinks or water) and SDA p7."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "Matches Naderi p7 BHI passage."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "Matches SDA p7."
+    },
+    {
+      "claimId": "C29",
+      "rating": "minor",
+      "note": "Matches Kelly p10, but the 1.0-1.2 g/kg/h guidance is framed 'during the preparatory phase' and 'may be useful'; the alternative regimen ('may suit') is not explicitly tied to <8 h gaps. Small framing loss."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "Matches Naderi p2 and p3."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "Matches Naderi p6."
+    },
+    {
+      "claimId": "C33",
+      "rating": "minor",
+      "note": "Ly p11-12 name the EAS Division of Abbott Nutrition as funder, and p4 names the ORS as Pedialyte, but the paper never says the funder makes the ORS; that link is outside knowledge (true). The no-role statement matches."
+    },
+    {
+      "claimId": "C34",
+      "rating": "supported",
+      "note": "Matches Kelly abstract p1."
+    },
+    {
+      "claimId": "C35",
+      "rating": "supported",
+      "note": "Matches Kelly p10 (53% vs 27%, 15 university-standard players)."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "'Reviews add that 20 to 40 g of high-quality protein ... maximizes muscle protein synthesis' rests on one review (C7), and the 1.0-1.2 g/kg/h figures drop Kelly's 'preparatory phase ... may be useful' framing. Neither changes the option."
+    },
+    {
+      "location": "guardrails[2]",
+      "severity": "minor",
+      "note": "Generalizes 'athletes who trained twice a day this way could not hold the same intensity' from two cyclist studies (Hulston, Yeo) without naming the population."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "Leaves out the sodium concentrations the cited reviews give (20-30 mEq/L; 40-60 mEq/L for short gaps), though the question asks about sodium. Not an integrity error, but a usefulness gap."
+    },
+    {
+      "location": "limitations[2], evidenceConfidence.dimensions.transferability",
+      "severity": "minor",
+      "note": "'Trained 3 days per week' has no supporting claim. It is true per the Gunesliol methods ('training sessions per week was 3') but cannot be traced in the brief."
+    },
+    {
+      "location": "evidenceConfidence.dimensions.sourceReview, limitations[1]",
+      "severity": "minor",
+      "note": "'Funded by the maker of the oral rehydration solution' carries C33's outside-knowledge link (Abbott makes Pedialyte); the paper names only the funder."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right. The sources are mostly narrative reviews in endurance, power and rugby league populations, plus one lab rehydration trial, with real disagreements (daily CHO, food vs aggressive rehydration, sodium replacement). None tests a lift-then-field-practice day. recommendedDirection is null and the actions are framed as options.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Covers all four parts of the question (carbohydrate, protein, fluid, sodium) with source-attributed amounts, GI-friendly carbohydrate choices, and an honest tension section. A dietitian could build a two-session plan from it, though the sodium amounts are missing and the text is dense for a two-minute read.",
+  "suggestedDrafterFixes": [
+    "When the question names a nutrient (e.g., sodium), surface the source's concrete amounts for it in an action if the claims contain them.",
+    "Keep source hedges ('may be useful', 'during the preparatory phase') in claims and action text that restate a dose.",
+    "Say 'one review' rather than 'reviews' when only one claim source supports the point.",
+    "Name the study population (e.g., cyclists) in guardrails that rely on a single population."
+  ]
+}

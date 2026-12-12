@@ -14,6 +14,7 @@ Goal D: run `npm run pilot:draft` on all 12 questions in `docs/ask-library-pilot
 | 2 | v1.1: prompt rules for caveats, scales, provenance, strict claim removal | 12/12 | 10 (6 briefs) | 8/12 (67%) | Worse. False "no evidence" statements about content outside the passages shown, dropped comparators and conditions, cited background presented as own results, tiers too high. |
 | 3 (void) | v1.2 with a layout-only verifier | not audited | | | Two-column PDFs broke verification; see `iteration-3-void/README.md`. |
 | **3** | **v1.2: full-text critic pass, verification against layout and reading-order text** | **12/12** | **0** | **12/12 (100%)** | All briefs scored 4/5. 358 claims: 345 supported, 13 minor, none overstated or unsupported. |
+| 4 (2026-12-12) | v1.2 unchanged, rerun on the 2,012-paper library (`run-iteration.sh`) | 12/12 | 3 (2 briefs: PT03, SP03) | 12/12 (100%) | 333 claims: 323 supported, 10 minor, none overstated or unsupported. All 3 critical failures are the same bug: when the gate removes a claim (both times paper 212, Buchheit 2023, excerpts not matched), the sentences built on it stay in the brief untraced. The text was accurate against the PDF, but untraceable. Fix: drop or rewrite every statement that rested on a removed claim. |
 
 Both targets are met at iteration 3. Library: the 946-record state on the batch PR branches (`ATL_LIBRARY_ROOT`), so some cited records go live only when PRs #9-#11 merge.
 

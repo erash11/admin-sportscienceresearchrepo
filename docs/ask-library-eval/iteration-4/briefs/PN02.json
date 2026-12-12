@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-PN02",
+  "requestId": "ATL-R-20261009-PN02",
+  "version": 1,
+  "createdAt": "2026-12-12T15:53:24.562Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "How should carbohydrate, fluid, sodium, and recovery intake be organized across a same-day lift and field-practice schedule when the goal is to support both sessions without creating unnecessary gastrointestinal burden?",
+  "decisionContext": {
+    "population": "Collegiate team-sport athletes",
+    "sport": "Strength session followed later by field practice",
+    "phase": "High-demand two-session training day",
+    "outcome": "Preserve training quality and between-session recovery",
+    "constraints": "Four to six hours between sessions; campus dining options; variable sweat loss and gastrointestinal tolerance"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Several reviews and one randomized crossover trial address carbohydrate, protein, fluid, and sodium intake between two sessions on the same day. No source tests a strength session followed by field practice, and no source studies collegiate team-sport athletes over a 4 to 6 hour gap. Most amounts come from narrative reviews that cite earlier work in endurance or mixed populations. The sources disagree on several points: how much daily carbohydrate heavily muscled athletes need, whether food eaten with any drink is enough for rehydration when the gap is under 12 hours, whether sodium drinks retain more fluid than water, and how much sweat sodium must be replaced. The decision context does not settle these disagreements.",
+    "dimensions": {
+      "sourceReview": "Most sources are narrative reviews and one position statement, and many of their figures are cited from earlier studies. There is one randomized, double-blind crossover rehydration trial in 26 male athletes, funded by the maker of the oral rehydration solution it tested. There is one lab trial in 9 ultraendurance runners. There is one observational diet study in 185 collegiate American football players in Turkey.",
+      "directness": "The evidence on recovery nutrition between sessions is direct in topic. It is indirect for the lift-then-field sequence, the 4 to 6 hour gap, and collegiate team-sport athletes.",
+      "consistency": "The sources agree that carbohydrate, protein, fluid, and sodium matter when recovery time is short. They disagree on daily carbohydrate amounts, on food-based versus more aggressive rehydration, on whether sodium drinks outperform water, and on how fully sweat sodium must be replaced.",
+      "transferability": "The populations are endurance athletes, power athletes, professional rugby league players, ultraendurance runners in heat, lab athletes with about 2.6% body mass loss, and Turkish collegiate football players who trained 3 days per week. None is a collegiate team that lifts first and then does field practice."
+    }
+  },
+  "bottomLine": {
+    "text": "When a second session follows on the same day, the sources support planned carbohydrate, protein, fluid, and sodium intake after the first session. Reviews cite guidelines of about 1 to 1.2 g/kg/h carbohydrate for the first 4 hours when fast glycogen recovery is the priority, plus about 20 to 40 g of protein. Glucose plus fructose sources are linked with fewer gut complaints. In one trial, two sodium drinks kept more fluid than water, but reviews report that food eaten with water, milk, or a sports drink gives similar fluid balance. No source tests a lift followed by field practice, so the evidence is Limited.",
+    "claimIds": [
+      "C1",
+      "C5",
+      "C7",
+      "C10",
+      "C24",
+      "C26",
+      "C29",
+      "C30"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: weigh athletes around each session",
+      "text": "Staff can measure body mass before and after the lift and the practice to estimate each athlete's fluid loss. One review states that sweat testing is most accurate at an intensity and in an environment like the real session.",
+      "claimIds": [
+        "C19"
+      ]
+    },
+    {
+      "title": "Option: plan a post-lift feed with carbohydrate and protein",
+      "text": "If the afternoon practice needs high glycogen, one option is the guideline that reviews cite: 1 to 1.2 g/kg/h carbohydrate for the first 4 hours. A rugby league review cites guidance of 1.0 to 1.2 g/kg/h for the first 4 hours when sessions are less than 8 hours apart, or 1.0 to 1.2 g/kg within 1 hour and then 0.6 to 1.0 g/kg every 2 hours. That review also suggests 1.0 to 1.5 g/kg carbohydrate plus 0.25 to 0.55 g/kg protein in the 0 to 2 hours after exercise. One review reports no evidence for more than 1.2 g/kg/h. Reviews add that 20 to 40 g of high-quality protein after exercise maximizes muscle protein synthesis for 3 to 4 hours. They also state that carbohydrate plus protein may help athletes who train more than once a day. A rugby review cites a small simulation study in which eating carbohydrate at 1 hour restored more glycogen than eating it at 2 hours. Professional judgment (not tested by the cited evidence): a lift may use less glycogen than field practice, so staff can set the amount by the demand of the afternoon practice and by each athlete's body size.",
+      "claimIds": [
+        "C7",
+        "C8",
+        "C29",
+        "C30",
+        "C32",
+        "C35"
+      ]
+    },
+    {
+      "title": "Option: choose carbohydrate sources that are easy on the gut",
+      "text": "Staff can offer glucose plus fructose sources, such as sucrose, in dining options and drinks. Reviews link these with fewer gut complaints. One review notes that in a cited trial, sucrose or fructose did not restore muscle glycogen faster than glucose alone. Professional judgment (not tested by the cited evidence): athletes with poor gut tolerance can split their intake into smaller feeds across the 4 to 6 hour gap instead of eating one large meal.",
+      "claimIds": [
+        "C5"
+      ]
+    },
+    {
+      "title": "Option: rehydrate with sodium, from food or drinks",
+      "text": "One review states that fluid losses should be replaced quickly when another session follows on the same day. Reviews advise replacing 100 to 150% of the fluid lost, spread over the hours between sessions and paired with sodium. In one trial, athletes who replaced only 100% did not reach full hydration by 3.5 hours. In that trial, a sports drink and an oral rehydration solution both kept more fluid than water. Reviews also report that food eaten with water, milk, or a sports drink gives similar fluid balance over 2 to 4 hours. One review states that sodium-rich foods may be enough when time allows, but that gaps under 12 hours need more aggressive rehydration.",
+      "claimIds": [
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C15",
+        "C25",
+        "C26"
+      ]
+    },
+    {
+      "title": "Option: drink small amounts during practice",
+      "text": "A power-athlete review, citing a position statement, describes about 200 mL every 15 to 20 minutes, as the athlete is able, as an effective way to maintain hydration without hurting gut function.",
+      "claimIds": [
+        "C16"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Body mass change",
+      "text": "Track the change in body mass from before to after both sessions to find athletes with large fluid deficits.",
+      "claimIds": [
+        "C11",
+        "C19"
+      ]
+    },
+    {
+      "label": "Gut tolerance and thirst",
+      "text": "Record gut symptoms and thirst responses. A heat position statement says these help shape fluid plans, together with fuel needs.",
+      "claimIds": [
+        "C20"
+      ]
+    },
+    {
+      "label": "Baseline daily carbohydrate",
+      "text": "Check that daily carbohydrate intake is adequate. In one diet-record study of 185 collegiate American football players in Turkey, intake was low in carbohydrate and high in fat and sodium.",
+      "claimIds": [
+        "C23"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "This brief informs staff judgment. It is not an individual prescription. Athletic Performance and nutrition staff should set each athlete's plan, and should account for that athlete's sweat loss and gut tolerance.",
+      "claimIds": [
+        "C18",
+        "C20"
+      ]
+    },
+    {
+      "text": "Do not use glycerol or other hyperhydration agents without professional advice, because they can cause gut discomfort.",
+      "claimIds": [
+        "C14"
+      ]
+    },
+    {
+      "text": "Withholding carbohydrate between two sessions is a method to drive training adaptation, not a recovery strategy. In the cited studies, athletes who trained twice a day this way could not hold the same intensity. Avoid it when the goal is the quality of the second session.",
+      "claimIds": [
+        "C22"
+      ]
+    },
+    {
+      "text": "Creatine does not appear to affect glycogen recovery within the first 6 hours, so it is unlikely to help glycogen recovery within a 4 to 6 hour gap.",
+      "claimIds": [
+        "C21"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "No source tests a strength session followed by field practice. The authors of one review call for research on two-a-day resistance training and on real-world team sports.",
+      "claimIds": [
+        "C24"
+      ]
+    },
+    {
+      "text": "The only randomized trial used 26 male athletes. They lost about 2.6% of body mass in a lab interval protocol, and recovery was measured over 3.5 hours. The maker of the oral rehydration solution funded the trial. The authors state that the funder had no role in the design or analysis.",
+      "claimIds": [
+        "C9",
+        "C11",
+        "C33"
+      ]
+    },
+    {
+      "text": "Many amounts in the reviews are cited from earlier studies in professional rugby league players, power athletes, or endurance athletes. The sodium-testing findings come from 9 ultraendurance runners in heat. The collegiate diet data come from Turkish players who trained 3 days per week.",
+      "claimIds": [
+        "C4",
+        "C8",
+        "C17",
+        "C18",
+        "C23"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "A trial in collegiate team-sport athletes that compares recovery intakes between a lift and a later field practice.",
+      "claimIds": [
+        "C24"
+      ]
+    },
+    {
+      "text": "Field data on gut tolerance and sodium needs in team-sport athletes who eat from campus dining between two sessions.",
+      "claimIds": [
+        "C17",
+        "C18",
+        "C28"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "Daily carbohydrate: one review advises more than 8 g/kg/day for rapid recovery. A rugby league review suggests about 6 to 8 g/kg/day. A power-athlete review calls the evidence inconclusive and suggests 4 to 7 g/kg/day for highly muscled athletes to avoid weight gain. Rehydration: one review states that gaps under 12 hours need more aggressive rehydration than sodium-rich food. Other reviews report that food eaten with any drink gives similar fluid balance over 2 to 4 hours. Drinks: in one trial, sodium drinks kept more fluid than water, but a cited beverage index study found sports drinks no different from water. Sodium: a rugby league review states that drink sodium must match sweat sodium of 20 to 80 mmol/L. A heat position statement states that the kidneys conserve sodium after exercise, so complete replacement is unnecessary. A trial in ultraendurance runners found personalized sweat sodium replacement less precise than many expect.",
+    "claimIds": [
+      "C3",
+      "C4",
+      "C10",
+      "C13",
+      "C17",
+      "C18",
+      "C26",
+      "C27",
+      "C28",
+      "C34"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1403",
+      "sourceFile": "Nutritional strategies to improve post-exercise recovery and subsequent exercise performance - A narrative review.pdf",
+      "citation": "Naderi A, Rothschild JA, Santos HO, Hamidvand A, Koozehchian MS, Ghazzagh A, et al. Nutritional Strategies to Improve Post-exercise Recovery and Subsequent Exercise Performance: A Narrative Review. Sports Medicine. 2025.",
+      "year": 2025,
+      "doi": "10.1007/s40279-025-02213-6",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1696",
+      "sourceFile": "The 4R's framework of nutritional strategies for post-exercise recovery - A review with emphasis on new generation of carbohydrates.pdf",
+      "citation": "Bonilla DA, Pérez-Idárraga A, Odriozola-Martínez A, Kreider RB. The 4R's Framework of Nutritional Strategies for Post-Exercise Recovery: A Review with Emphasis on New Generation of Carbohydrates. Int. J. Environ. Res. Public Health. 2021;18:103.",
+      "year": 2021,
+      "doi": "10.3390/ijerph18010103",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1967",
+      "sourceFile": "Nutritional considerations for the power athlete.pdf",
+      "citation": "Payne J, Welshans M, Seeland S, Nielsen M. Nutritional Considerations for the Power Athlete. Current Sports Medicine Reports. 2022;21(7):224-231.",
+      "year": 2022,
+      "doi": "10.1249/jsr.0000000000000975",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "729",
+      "sourceFile": "Inside the belly of a Beast - Individualizing nutrition for young professional male Rugby League players - A review.pdf",
+      "citation": "Kelly VG, Oliver LS, Bowtell J, Jenkins DG. Inside the Belly of a Beast: Individualizing Nutrition for Young, Professional Male Rugby League Players: A Review. International Journal of Sport Nutrition and Exercise Metabolism. 2020.",
+      "year": 2020,
+      "doi": "10.1123/ijsnem.2019-0321",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1468",
+      "sourceFile": "Post-exercise rehydration in athletes - Effects of sodium and carbohydrate in commercial hydration beverages.pdf",
+      "citation": "Ly NQ, Hamstra-Wright KL, Horswill CA. Post-Exercise Rehydration in Athletes: Effects of Sodium and Carbohydrate in Commercial Hydration Beverages. Nutrients. 2023;15:4759.",
+      "year": 2023,
+      "doi": "10.3390/nu15224759",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1114",
+      "sourceFile": "Effect of personalized sodium replacement on fluid and sodium balance and thermophysiological strain during and after ultraendurance running in the heat.pdf",
+      "citation": "McCubbin AJ, da Costa RJS. Effect of Personalized Sodium Replacement on Fluid and Sodium Balance and Thermophysiological Strain During and After Ultraendurance Running in the Heat. Int J Sports Physiol Perform. 2023.",
+      "year": 2023,
+      "doi": "10.1123/ijspp.2023-0295",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1631",
+      "sourceFile": "Sports Dietitians Australia Position Statement- Nutrition for Exercise in Hot Environments.pdf",
+      "citation": "McCubbin AJ, Allanson BA, Caldwell Odgers JN, Cort MM, Costa RJS, Cox GR, et al. Sports Dietitians Australia Position Statement: Nutrition for Exercise in Hot Environments. Int J Sport Nutr Exerc Metab. 2020 (ahead of print).",
+      "year": 2020,
+      "doi": "10.1123/ijsnem.2019-0300",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1406",
+      "sourceFile": "Periodized Nutrition for        Athletes.pdf",
+      "citation": "Jeukendrup AE. Periodized Nutrition for Athletes. Sports Med. 2017;47(Suppl 1):S51-S63.",
+      "year": 2017,
+      "doi": "10.1007/s40279-017-0694-2",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "203",
+      "sourceFile": "Evaluation of dietary intake and body composition of collegiate American football players.pdf",
+      "citation": "Guneşliol BE, Baş M. Evaluation of Dietary Intake and Body Composition of Collegiate American Football Players. Progress in Nutrition. 2021;23(4):e2021198. doi:10.23751/pn.v23i4.11548",
+      "year": 2021,
+      "doi": "10.23751/pn.v23i4.11548",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A narrative review states that athletes should eat adequate carbohydrate, protein, and fluid after exercise when the next session is less than 24 hours away.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 2,
+          "excerpt": "Athletes should consume adequate carbohydrates, protein, and fluids to optimize post-exercise recovery, which is critical to maintain performance in the subsequent competition/training session when the recovery period is less than 24 h."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The same review reports that carbohydrate is essential for glycogen replenishment, especially in the first hours after exercise, and that the effect depends on type, timing, and amount.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 1,
+          "excerpt": "Carbohydrate ingestion is essential for glycogen replenishment, especially within the initial hours post-exercise, with its impact dependent on the types, timing, and amount."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "A review, citing earlier guidance, states that when rapid recovery is needed in a limited time, athletes should eat more than 8 g/kg/day of carbohydrate and a high-carbohydrate meal within two hours after exercise, with at least 1.2 g/kg/h for the first four hours.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 5,
+          "excerpt": "Hence, if rapid recovery is required due to a limited time period available, the priority should be to consume large amounts of daily carbohydrates (>8 g·kg−1 body mass·day−1 )"
+        },
+        {
+          "libraryId": "1696",
+          "page": 5,
+          "excerpt": "and to eat a high carbohydrate meal within two hours following exercise with at least 1.2 g·kg−1 ·h−1 for the first four hours of recovery"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "Two narrative reviews suggest that resistance or power athletes need less carbohydrate than endurance athletes. One calls the evidence inconclusive and suggests 4 to 7 g/kg/day for highly muscled athletes, to avoid weight gain from more carbohydrate than needed.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 5,
+          "excerpt": "resistance/power athletes do not need much carbohydrates as endurance athletes to maintain optimal liver and muscle glycogen"
+        },
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Studies are inconclusive as to whether a high carbohydrate intake is as beneficial in power sports as it is in endurance sports."
+        },
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "To balance carbohydrate needs with preventing excess weight gain from a higher carbohydrate intake than is necessary, a moderate carbohydrate recommendation of 4 to 7 g·kg−1 BW−1 d−1 could be beneficial for highly muscled athletes."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Reviews link glucose plus fructose (sucrose) with fewer gut complaints after exercise. One review states that this mix restores muscle glycogen fast. Another notes that in a cited 5-hour recovery trial, sucrose or fructose did not raise muscle glycogen more than glucose alone, but did reduce gut complaints. A rugby league review cites a study in trained cyclists who reported less upper gut distress with sucrose than with glucose.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 5,
+          "excerpt": "Ingestion of a glucose polymer or the combination of glucose and fructose (sucrose) results in a fast replenishment of muscle glycogen stores whilst also minimizing gastrointestinal distress"
+        },
+        {
+          "libraryId": "1403",
+          "page": 2,
+          "excerpt": "did not further augment muscle glycogen replenishment during a 5-h recovery window, despite a notable reduction in gastrointestinal complaints associated with sucrose or fructose compared with glucose alone"
+        },
+        {
+          "libraryId": "1403",
+          "page": 3,
+          "excerpt": "Nevertheless, co-ingestion of glucose with fructose is preferred owing to reduced gastrointestinal complaints and the beneficial effect on liver glycogen replenishment"
+        },
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "Following glycogen-depleting exercise, trained cyclists presented lower subjective ratings of upper gastrointestinal distress after consuming 1.5 g/kg of sucrose, a multiple-transportable CHO source, than with glucose ingestion"
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "A review states that protein is not needed to raise insulin when carbohydrate intake is sufficient, at 1.2 g/kg/h.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 5,
+          "excerpt": "there is no need for protein and/or amino acid ingestion in order to enhance the insulin levels if sufficient carbohydrates are consumed (1.2 g·kg−1 ·h−1 )."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "A review reports that 20 to 40 g of high-quality protein after exercise maximizes muscle protein synthesis for about 3 to 4 hours, depending on the muscle mass used. It states that adequate protein is especially important when rapid recovery between sessions is needed.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 5,
+          "excerpt": "research suggesting that 20-40 g of high-quality protein consumed after exercise maximizes MPS rates for several hours (i.e., 3-4 h), the exact dose dependent on muscle mass involved during exercise"
+        },
+        {
+          "libraryId": "1403",
+          "page": 5,
+          "excerpt": "Adequate protein intake is particularly essential when rapid recovery is required between training sessions or competitions [55]."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "A review of young professional rugby league players (80 to 120 kg) suggests about 80 to 180 g of carbohydrate (1.0 to 1.5 g/kg) plus 20 to 67 g of protein (0.25 to 0.55 g/kg) in the 0 to 2 hours after exercise.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 1,
+          "excerpt": "Carbohydrate intakes of approximately 80-180 g (1.0-1.5 g/kg) plus 20-67 g protein (0.25-0.55 g/kg) 0-2 hr postexercise will optimize glycogen resynthesis and muscle protein synthesis."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "In a randomized, double-blind crossover trial, 26 male athletes lost about 2.6% of body mass in a 90-minute interval session with no drinking, in each of three trials. They then replaced 100% of the loss with water, a sports drink (18 mmol/L sodium, 6% carbohydrate), or an oral rehydration solution (45 mmol/L sodium, 2.5% carbohydrate).",
+      "evidence": [
+        {
+          "libraryId": "1468",
+          "page": 1,
+          "excerpt": "To induce 2.6% body mass loss (BML, p > 0.05 between treatments), 26 athletes performed three 90 min interval training sessions without drinking fluids."
+        },
+        {
+          "libraryId": "1468",
+          "page": 1,
+          "excerpt": "hypothesized a more complete rehydration for the ORS (45 mmol Na/L and 2.5% CHO) and that the %FR for the ORS and SD (18 mmol Na/L and 6% CHO) would exceed the water placebo (W)."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In that trial, fluid retained at 3.5 hours was 58% with water, 74% with the sports drink, and 77% with the oral rehydration solution. The two sodium drinks were similar and both beat water. In the first 60 minutes, only the oral rehydration solution suppressed urine output more than water.",
+      "evidence": [
+        {
+          "libraryId": "1468",
+          "page": 1,
+          "excerpt": "Post-exercise, participants replaced 100% of BML and were observed for 3.5 h for the %FR. Mean ± SD for the %FR at 3.5 h was 58.1 ± 12.6% (W), 73.9 ± 10.9% (SD), and 76.9 ± 8.0% (ORS)."
+        },
+        {
+          "libraryId": "1468",
+          "page": 1,
+          "excerpt": "Two-way ANOVA revealed a significant interaction with the ORS having greater suppression of urine production in the first 60 min vs. W (SD did not differ from W)."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "Athletes in that trial who drank 100% of the fluid they lost did not reach full hydration after 3.5 hours, in part because of the protocol design. The authors cite earlier recommendations to drink 125 to 150% of the volume lost to offset urine losses before the next exercise.",
+      "evidence": [
+        {
+          "libraryId": "1468",
+          "page": 10,
+          "excerpt": "At the end of 3.5 h of recovery, though, our participants did not achieve euhydration based on their initial body weight in part by protocol design for which participants ingested 100% of fluid replacement needs."
+        },
+        {
+          "libraryId": "1468",
+          "page": 1,
+          "excerpt": "To restore euhydration after exercise, ingesting from 125 to 150% of the volume lost has been recommended to offset urine losses during the recovery preceding subsequent exercise"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "A review, citing earlier work, advises drinking 150% of weight lost over a recovery shorter than 4 hours, with 20 to 30 mEq/L sodium. It adds that a drink with 40 to 60 mEq/L sodium has improved fluid retention when there is little time between sessions.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "for quick rehydration, it is recommended the consumption of 150% of the weight lost after exercise over a short recovery period (less than 4 h) [22,23], with a sodium concentration between 20 and 30 mEq·L−1 [18]."
+        },
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "it has even been shown that consuming a sodiumcontaining drink between 40 and 60 mEq·L−1 can improve fluid retention and rehydration when there is little time between sessions or when there is moderate dehydration"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The same review states that sodium-rich foods may be enough to restore hydration if time allows. It also states that recovery under 12 hours needs more aggressive rehydration strategies, including hyperhydrating drinks such as glycerol.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "If recovery time and opportunities allow it, the consumption of sodium-rich foods, such as crackers, peanuts, bread, milk, cheese, ham, kabanos, and soups, may be sufficient to regain the state of euhydration."
+        },
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "However, if the recovery time is less than 12 h, more aggressive rehydration strategies and the use of moisturizing beverages (e.g., glycerol) are required before the next training or competition [25]."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "The review advises professional input before using hyperhydration agents, to avoid gut discomfort.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "professional advice is recommended to avoid potential gastrointestinal discomfort with any hyperhydration agent."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "A power-athlete review states that fluid losses should be replaced quickly, and that this matters more when another session follows on the same day.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "Ideally, body fluid losses related to exercise should be replaced within a short timeframe. This becomes more important if additional exercise bouts are planned within the same day (7)."
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The same review, citing a position statement, describes about 200 mL of fluid every 15 to 20 minutes during exercise, as the athlete is able, as an effective way to maintain hydration without hurting gut function.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "Generally, ingesting ~200 mL of fluid every 15 to 20 min as able is an effective strategy to maintain hydration without compromising GI function (9)."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "A rugby league review, citing earlier work, states that drink sodium at or above sweat sodium (20 to 80 mmol/L) is needed to keep fluid balance positive. This is higher than in typical commercial sports drinks.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 11,
+          "excerpt": "Adding sodium to ﬂuids at a concentration equal to or greater than that of the sweat lost (20-80 mmol/L) is required to maintain positive ﬂuid balance and is somewhat higher than the concentrations typically seen in commercial sports drinks"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "In a lab trial of 9 ultraendurance runners during 5 hours of running in heat, the authors concluded that personalized sweat sodium testing and replacement are likely less precise than many athletes and practitioners expect.",
+      "evidence": [
+        {
+          "libraryId": "1114",
+          "page": 10,
+          "excerpt": "Our ﬁndings under controlled laboratory conditions suggest that personalized sweat sodium testing and replacement are unlikely to be as precise as many athletes and practitioners expect."
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "Reviews recommend measuring body mass before and after exercise to assess fluid status. One states that sweat rate testing is most accurate at an intensity and in an environment similar to competition.",
+      "evidence": [
+        {
+          "libraryId": "1696",
+          "page": 4,
+          "excerpt": "Thus, measuring pre and post-exercise body mass is a recommended practice to assess fluid status."
+        },
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "When using sweat rate testing to develop a personalized hydration plan, it should be performed at a similar intensity and environment as competition for maximal accuracy."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "A position statement on exercise in heat says fluid balance during exercise, gut tolerance to fluid, and thirst responses should inform fluid plans together with fuel needs.",
+      "evidence": [
+        {
+          "libraryId": "1631",
+          "page": 1,
+          "excerpt": "The assessment of ﬂuid balance during exercise, together with gastrointestinal tolerance to ﬂuid intake, and the appropriateness of thirst responses provide valuable information to inform ﬂuid replacement strategies that should be integrated with event fuel requirements."
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "A review, citing earlier work, reports that creatine does not appear to affect glycogen recovery in the first 6 hours after exercise. Creatine has raised glycogen storage over 5 days.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 8,
+          "excerpt": "However, creatine does not appear to affect muscle glycogen recovery within the initial 6 h following exercise but has been shown to increase glycogen storage over a 5-day period [144]."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "A periodized-nutrition review describes withholding carbohydrate between two sessions on purpose, so the second session starts low in glycogen, as a method to drive adaptation. It reports that in cited studies, cyclists who trained twice a day this way could not hold the same intensity as cyclists who trained once a day. It also cites work showing that carbohydrate helps maintain the quality of endurance training.",
+      "evidence": [
+        {
+          "libraryId": "1406",
+          "page": 4,
+          "excerpt": "Limited or no carbohydrate intake between the two sessions. The first training will lower muscle glycogen so that the second training is performed in a lowglycogen state."
+        },
+        {
+          "libraryId": "1406",
+          "page": 5,
+          "excerpt": "The first observation in both studies was that the cyclists who trained twice a day (train low) could not maintain the same intensity as the cyclists who trained once a day."
+        },
+        {
+          "libraryId": "1406",
+          "page": 7,
+          "excerpt": "carbohydrates have been shown to be important to maintain the quality of endurance training [31, 63] and reduce symptoms of fatigue and overreaching"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "In an observational study of 185 collegiate American football players on teams in Ankara, Turkey, 3-day diet records showed intake high in fat, cholesterol, and sodium but low in carbohydrate and potassium.",
+      "evidence": [
+        {
+          "libraryId": "203",
+          "page": 1,
+          "excerpt": "One-hundred and eighty-five collegiate American football players voluntarily participated in this observational study."
+        },
+        {
+          "libraryId": "203",
+          "page": 1,
+          "excerpt": "Collegiate American football players consumed high amounts of fat, dietary cholesterol, and sodium but were low in carbohydrates and potassium."
+        },
+        {
+          "libraryId": "203",
+          "page": 3,
+          "excerpt": "The participants were recruited from college-level teams (Ankara Cats, Baskent Knights, Bilkent Judges, Hacettepe Red Deers, METU Falcons, TOBB ETU Fire Ants) in Ankara."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The authors of a recovery-nutrition review state that two-a-day resistance training needs more research, and that findings must be tested in real-world sports, including team sports.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 13,
+          "excerpt": "Given that athletes such as bodybuilders and powerlifters often engage in two training sessions per day, future research is needed to explore this training strategy."
+        },
+        {
+          "libraryId": "1403",
+          "page": 13,
+          "excerpt": "a greater emphasis on the practical application of these strategies in real-world sports contexts, including team sports and ultra-endurance events, would help bridge the gap between laboratory findings and field performance."
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "A power-athlete review states that sweat losses generally need 100 to 150% replacement, especially when the next session is less than 4 hours away. It advises spreading the fluid over the hours between sessions and pairing it with sodium to limit urine loss.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "Body mass losses related to sweat generally require 100% to 150% of calculated fluid losses due to fluid bolus-initiated diuresis, especially during times where recovery time is limited before the next exercise bout (less than 4 h)."
+        },
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "This should be spread out over as many hours as available between exercise bouts and paired with sodium intake to prevent large amounts being lost through urine output."
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "Two reviews, citing earlier studies, report that when food is eaten with drinks during 2 to 4 hours of recovery, fluid balance is similar whatever the drink, and that food likely helps rehydration.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 7,
+          "excerpt": "Studies examining the co-ingestion of various foods with beverages ad libitum during 2-4 h of recovery from exercise-induced dehydration have indicated that, regardless of beverage choice, similar recovery fluid balance [117, 118] and subsequent exercise performance [118] can be achieved"
+        },
+        {
+          "libraryId": "1631",
+          "page": 7,
+          "excerpt": "When combined with voluntary food intake, the choice of postexercise beverage does not appear to inﬂuence restoration of hydration status"
+        },
+        {
+          "libraryId": "1631",
+          "page": 7,
+          "excerpt": "The simultaneous consumption of food is likely to facilitate postexercise rehydration"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "A review cites a beverage hydration index study in which sports drinks, cola, tea, and coffee did not differ from water in fluid retention, which suggests that volume matters more than drink type.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 7,
+          "excerpt": "Notably, beverages such as cola (regular and diet), tea (hot and iced), coffee, lager, sparkling water, and sports drinks did not differ from water in terms of BHI, suggesting that the volume of consumed liquid is more important than its source for hydration."
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "A heat position statement, citing earlier work, states that the kidneys conserve sodium after exercise, so complete replacement of sweat sodium is unnecessary. It adds that sodium in rehydration still helps limit urine production.",
+      "evidence": [
+        {
+          "libraryId": "1631",
+          "page": 7,
+          "excerpt": "Sweat Na+ losses during exercise are accompanied by signiﬁcant renal Na+ conservation in the postexercise period (Lichton, 1957), making complete replacement of sweat Na+ losses unnecessary."
+        },
+        {
+          "libraryId": "1631",
+          "page": 7,
+          "excerpt": "in rehydration strategies supports less disturbance to POsm as Pv is being restored, maintaining the secretion of vasopressin and minimizing subsequent urine production"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "A rugby league review, citing earlier guidance, states that the amount of carbohydrate after exercise depends on whether fast glycogen restoration is the priority. When sessions are less than 8 hours apart, it cites 1.0 to 1.2 g/kg/h for the first 4 hours, or 1.0 to 1.2 g/kg within 1 hour and then 0.6 to 1.0 g/kg every 2 hours for 6 hours.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "The amount of CHO intake required postexercise depends on whether rapid restoration of muscle glycogen is the priority (Burke et al., 2017)."
+        },
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "During the preparatory phase, aggressive CHO refeeding of 1.0-1.2 g·kg−1·hr−1 for the ﬁrst 4 hr may be useful when recovery between sessions is less than 8 hr (Burke et al., 2011)."
+        },
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "Alternatively, an initial feed of 1.0-1.2 g/kg CHO within 1 hr following training plus 0.6-1.0 g/kg every 2 hr for 6 hr (Thomas et al., 2016) may suit."
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "A recovery-nutrition review reports that current guidelines advise 1 to 1.2 g/kg/h of carbohydrate in the first 4 hours after exercise, and that there is no evidence to support more than 1.2 g/kg/h.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 2,
+          "excerpt": "contemporary guidelines recommend ingesting 1-1.2 g·kg−1⋅h−1 of carbohydrate in the initial 4-h post-exercise window"
+        },
+        {
+          "libraryId": "1403",
+          "page": 3,
+          "excerpt": "There is currently no evidence to recommend consuming more than 1.2 g·kg−1⋅h−1 of carbohydrates, regardless of type"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "The same review states that eating carbohydrate and protein together after exercise may help athletes who train more than once a day or have less than 24 hours between sessions.",
+      "evidence": [
+        {
+          "libraryId": "1403",
+          "page": 6,
+          "excerpt": "of carbohydrates and protein during post-exercise may be advantageous, especially for athletes engaging in multiple daily training sessions or with less than 24 h between bouts."
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "The rehydration trial was funded by the maker of the oral rehydration solution it tested. The authors state that the funder had no role in the design, data collection, or analysis.",
+      "evidence": [
+        {
+          "libraryId": "1468",
+          "page": 11,
+          "excerpt": "The study was funded by the EAS Division of Abbott Nutrition."
+        },
+        {
+          "libraryId": "1468",
+          "page": 12,
+          "excerpt": "The funding agency had no role in the design of the study; in the collection, analyses, or interpretation of data"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "A rugby league review states that there may not be enough data for sport-specific advice, but suggests that players may need about 6 to 8 g/kg/day of carbohydrate.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 1,
+          "excerpt": "Although there may not be enough data to provide RL-speciﬁc recommendations, the available data suggest that players may require approximately 6-8 g·kg−1·day−1 carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "A rugby league review cites a small simulation study in 15 university-standard players. In it, 1.0 g/kg carbohydrate eaten 1 hour after exercise restored more glycogen than the same feed eaten 2 hours after. The review notes that it is hard to draw conclusions from this sample.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "After a simulated RL exercise protocol, immediate (1 hr post) CHO intakes of 1.0 g/kg very likely increased glycogen (53%), compared with delayed refeeding (2 hr post) (27%) (Bradley et al., 2017), although it is difﬁcult to draw conclusions from 15 university-standard players."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The afternoon field practice is the more glycogen-demanding of the two sessions.",
+    "Heat exposure during practice is unknown, so the heat-specific guidance is treated as conditional."
+  ],
+  "coverageGaps": [
+    "No study of a strength session followed by field practice on the same day.",
+    "No source tests recovery intake over a 4 to 6 hour gap in collegiate team-sport athletes. A rugby league review cites only one small simulation study of refeeding timing in 15 university players.",
+    "No study of gut tolerance or sodium intake when athletes eat from campus dining between two same-day sessions."
+  ],
+  "leads": [],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "1403",
+      "563",
+      "1468",
+      "562",
+      "1967",
+      "729",
+      "1114",
+      "1696",
+      "560",
+      "474",
+      "1631",
+      "1406",
+      "203",
+      "1276"
+    ],
+    "claimsProposed": 34,
+    "claimsRemoved": 0,
+    "notes": []
+  }
+}

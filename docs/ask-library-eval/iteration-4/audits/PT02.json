@@ -1,0 +1,201 @@
+{
+  "questionId": "PT02",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "705 p2, verbatim; 100 male amateur and professional players."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "705 p2, five stages and four elements verbatim."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "705 p1 and p4: 97 followed, 84% RTC, 10 reinjuries, 5 ipsilateral graft and 5 contralateral."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "705 p1 (106/104/88/110/48% of training) and p8 'underprepared for the DEC demands'. The abstract says these 'aligned with team training demands'; reading 88% and 48% as not reaching training levels is a fair interpretation of the numbers."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "396 p8 and p4, both verbatim; Ligue 1 professional player."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "396 p8, 'In addition to usual assessments of lower limb strengths and mechanics' ... 'can be used to guide phase progression'."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "396 p3, verbatim; benchmarks referenced to ref 15, percentages have no stated basis, hamstring graft confirmed."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "711 p1 abstract: 114 studies, 85% knee, 82% ACLR, 'no standardized criterion for RTS clearance'."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "711 p20 table row: Weber et al., n=34, ACLR, 'Quality of movement indicated no correlation with LSI from jump tests'."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "711 p27 limitations, verbatim."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "711 p26 discussion, both sentences verbatim."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "421 p17 reprints the 1322 Delphi abstract; sentence verbatim (85.5%)."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "421 p17, both sentences verbatim."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "1194 p5 (class a running drills, 4-5/10) and p6 (class b: pain-free walking, <3/10, dynamic drills as strength and ROM improve)."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "1194 p1 and p2: 'shared decision to return to full training'; medical team informs 'the coach and athlete'; reinjury risk 'an important factor'."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "425 p25 reprinted abstract of an asymmetry review ('To critically review the evidence'), verbatim."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "396 p3, verbatim."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "396 p6, both excerpts verbatim."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "711 p21 and p14 table rows, verbatim. Each finding comes from one included study."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "705 p8 and p6, verbatim."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "711 p22, cites ref 17 for the benchmarks."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "711 p18 and p17 table rows, verbatim."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "711 p19 table row: Schilling et al. 2020, n=21 'collegiate athletes', ACLR, deficits 'in cleared participants'."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "705 p8, verbatim."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "705 p4 and p6. 705 p6 itself also reports '86%', a source inconsistency, not a brief error."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "1194 p9, verbatim."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "1194 p5 Table 3: Nordbord at pre-injury level, >30 SL bridges, successful high-intensity running and team shared decision appear in the Functional row for 2b and 3c (the more severe classes), not 1a."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "711 p2, verbatim citation of Hurley et al."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "'Passing a test battery does not reliably predict a lower reinjury risk' rests on C10 and C19 but leaves out C28, in which an 8-study review found passing RTS testing 'will lower ACL graft rupture but not contralateral ACL injury'. The cautious direction is defensible, but one side of the evidence is missing. 'The evidence supports a staged, criteria-based field progression' is also firm wording for an uncontrolled case series at Limited."
+    },
+    {
+      "location": "guardrails[1]",
+      "severity": "minor",
+      "note": "Cites C28 in support of 'do not use a passed test battery as proof of low reinjury risk', but C28 partly points the other way (lower graft rupture). The guardrail is safe, but it should say passing was linked to fewer graft ruptures in one review. Source inconsistency, not a brief error: 711 p27 says none of its tests followed athletes after clearance for reinjury, yet its tables and introduction report reinjury findings (C19, C28)."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "Omits the C28 versus C10/C19 tension on whether passing RTS tests lowers reinjury."
+    },
+    {
+      "location": "actions[0]",
+      "severity": "minor",
+      "note": "'That series only included players who later had clearance to return to competition' is carried by no claim. 705 p2 does list 'clearance from the surgeon and sports medicine physician to RTC' as an inclusion criterion, but 'later' is the drafter's timing gloss."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Title 'Use partial team sessions as the bridge' is a directive. The contract says Limited 'presents options without selecting a preferred course'; label it an option like actions[0] and actions[1]."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "Title 'Plan for the deceleration, speed, and mechanical-load gap' is a directive rather than a labeled option at Limited; its text is descriptive evidence plus labeled professional judgment."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "'A handheld dynamometer is a validated alternative' is slightly stronger than C11 ('several studies validate the use of handheld isometric dynamometry against isokinetic')."
+    },
+    {
+      "location": "coverageGaps[4]",
+      "severity": "minor",
+      "note": "A professional-judgment action (log date, session and drill for each signal) was moved into coverageGaps because it had no claim. It is labeled, but it is not a coverage gap."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: no source tests combining signals for the move to modified team practice. The evidence is an uncontrolled case series, a single case, a systematic review of RTS testing, a Delphi and a clinical review, with tension on asymmetry and strength benchmarks. recommendedDirection is null, and Options A and B are offered without a pick.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "It says plainly that no source shows how to weight the signals. It gives two clear progression models, partial team sessions as a bridge, the known deceleration and peak-speed gap, and per-signal monitoring, while keeping decisions with the care team. A PT could organize a progress-or-hold discussion from it in two minutes.",
+  "suggestedDrafterFixes": [
+    "When a claim cited by a statement partly contradicts it (here C28), state both sides in the statement or list the conflict in evidenceTension.",
+    "Label every action at Limited as an option, including bridge and planning steps, and avoid 'The evidence supports X' openings in the bottom line at Limited.",
+    "Do not move uncited professional-judgment actions into coverageGaps. Drop them, or keep them as labeled professional judgment in an action or monitoring item.",
+    "Prefer the full Delphi paper (1322, local) over a research-digest abstract reprint (421) when both are in the library, so the claim can carry the panel's detail and page context."
+  ]
+}

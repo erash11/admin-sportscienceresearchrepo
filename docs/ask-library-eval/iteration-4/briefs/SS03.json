@@ -1,0 +1,763 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SS03",
+  "requestId": "ATL-R-20261009-SS03",
+  "version": 1,
+  "createdAt": "2026-12-12T15:51:11.069Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "When workload, wellness, neuromuscular, and schedule-based indicators disagree during a congested week, how should the sports science process account for measurement error, individual baselines, and the cost of false alarms before recommending whether training should be maintained, modified, or investigated further?",
+  "decisionContext": {
+    "population": "Collegiate roster with different positions, minutes, and training histories",
+    "sport": "Team sport using multiple monitoring systems",
+    "phase": "Congested competition week",
+    "outcome": "Produce a transparent decision-support process rather than a single readiness score",
+    "constraints": "Missing data; multiple comparisons; limited time for retesting; staff must distinguish group planning from individual follow-up"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Several sources address single parts of the process: measurement noise, individual baselines, which measures respond, and missing data. No cited source tests a full decision process for indicators that disagree, so the tier cannot be Moderate. All samples are small and from one team. Only one studied a congested match schedule. The two wellness studies point different ways, and the context only partly explains the gap.",
+    "dimensions": {
+      "sourceReview": "Every claim is checked against original source text. The designs are one reliability study, small single-team cohort studies, one systematic review of GPS workload and injury, one methods article on missing data, two expert or practitioner commentaries, and one laboratory heat study.",
+      "directness": "Partial. The sources test single parts of the process, for example signal to noise ratio, wellness compared with heart rate variability, timing of jump testing, and patterns of missing data. No source tests how to combine disagreeing indicators or how to correct for many comparisons. Evidence on false alarm and miss rates is indirect: one injury study reported in a systematic review, and one laboratory heat study.",
+      "consistency": "Mostly consistent on individual variability, on reading change against each athlete's own baseline, and on reading load and response measures together. Wellness changed with a congested schedule in one study, but prematch wellness did not relate to match load in another study with 6 to 8 days between matches.",
+      "transferability": "Mixed. Three sources are collegiate: 8 Iranian collegiate soccer players, 17 Division III American football players in preseason, and 75 college football players wearing sleep rings. The others are professional Australian football, elite soccer in preseason, and one laboratory heat study. Congested-week evidence in collegiate athletes is thin."
+    }
+  },
+  "bottomLine": {
+    "text": "The cited evidence supports a process with layers, not one readiness score, but no source tests the full process. Judge each change against that measure's own noise and, where possible, the athlete's own baseline. Expect athletes, positions and measures to respond differently, and do not expect all measures to move together. Check the pattern of missing data before you trust the dashboard. No cited source tests a rule for which indicator wins when they disagree, so that step stays professional judgment.",
+    "claimIds": [
+      "C3",
+      "C5",
+      "C21",
+      "C22",
+      "C7",
+      "C9",
+      "C13",
+      "C14",
+      "C18",
+      "C20"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: keep group planning and individual follow-up as separate steps",
+      "text": "One commentary puts keeping players available first in a congested period, even if they are not at their individual peak. Two studies expressed wellness against each player's own mean and SD, and one study recommends individual monitoring in a team environment. A practitioner commentary says load and response measures are distinct but cannot be separated. Professional judgment (not tested by the cited evidence): plan the group from load and schedule data, and start individual follow-up from change against each athlete's own baseline.",
+      "claimIds": [
+        "C2",
+        "C5",
+        "C22",
+        "C7",
+        "C16"
+      ]
+    },
+    {
+      "title": "Option: measure your own noise before you act on change",
+      "text": "One professional club measured test error with test-retest data and divided weekly variation by it to get a signal to noise ratio. The authors define a sensitive test as one that detects change beyond the typical error, and say a ratio above 1.5 gives more useful information. Their heart rate test error was much higher than earlier studies reported, possibly because of protocol, sample and device differences. So noise values from other settings may not transfer. The same authors advise reading changes beyond the typical error alongside other monitoring data.",
+      "claimIds": [
+        "C3",
+        "C4",
+        "C21",
+        "C18"
+      ]
+    },
+    {
+      "title": "Option: favor measures that responded in similar settings",
+      "text": "In 8 Iranian collegiate soccer players, a wellness index changed more than one morning heart rate variability reading during a congested match schedule. The authors note the heart rate variability value came from a single time point. In one professional club, soreness and stress were the most sensitive wellness items, and changes in sleep, motivation and fatigue needed caution. In 18 elite soccer players after preseason matches, drops in the jump ratio FT:CT (flight time to contraction time) lasted to later time points than drops in jump height. Those authors suggest testing FT:CT at least 42 hours after a match.",
+      "claimIds": [
+        "C9",
+        "C10",
+        "C19",
+        "C6",
+        "C8"
+      ]
+    },
+    {
+      "title": "Option: check the missing-data pattern before you read the dashboard",
+      "text": "In 75 college football players wearing sleep rings, data were likely not missing at random. Wear dropped across the season and differed a lot by day of the week. The author says this makes a dashboard biased if missing values are simply deleted. The author suggests imputation, for example exponentially weighted moving averages or multiple imputation. Imputation means filling in missing values with a model. The author could only compare each imputation method with itself, not with true values.",
+      "claimIds": [
+        "C20",
+        "C14"
+      ]
+    },
+    {
+      "title": "Option: set flag thresholds with false alarms in mind",
+      "text": "Professional judgment (not tested by the cited evidence): agree on thresholds before the week starts, and accept that many checks at once will produce some false flags. Route a flag from one indicator alone to a quick check-in or a retest, not to a change in training. In one injury study reported in a systematic review, workload risk categories cleared most uninjured players correctly but missed most injured players. A laboratory heat study accepted lower specificity for higher sensitivity, at the cost of ending training early for some people.",
+      "claimIds": [
+        "C23",
+        "C17"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Noise per tool",
+      "text": "Record the typical error and the signal to noise ratio of each tool from test-retest data. The cited club's values differed from earlier work, so local values matter. Professional judgment (not tested by the cited evidence): recheck them when a protocol or device changes.",
+      "claimIds": [
+        "C3",
+        "C4",
+        "C21"
+      ]
+    },
+    {
+      "label": "Individual baseline",
+      "text": "Express wellness and other response measures against each athlete's own mean and SD. In one study, individual variability may relate to position, tactics and physical characteristics. In another, some positions may need closer monitoring.",
+      "claimIds": [
+        "C5",
+        "C22",
+        "C7",
+        "C13"
+      ]
+    },
+    {
+      "label": "Missing-data pattern",
+      "text": "Check whether missing entries cluster by day of the week, time in the season, position or athlete before you trust group averages. In one college football team, missingness differed by day of week and fell across the season.",
+      "claimIds": [
+        "C20",
+        "C14"
+      ]
+    },
+    {
+      "label": "Coverage across measure types",
+      "text": "One practitioner commentary advises at least one measure each for metabolic load, neuromuscular load, and the response of each system, and collecting only data that can inform timely decisions. It rates GPS as weak for neuromuscular strain.",
+      "claimIds": [
+        "C25"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Do not present a workload flag as an injury prediction. A systematic review found the evidence inconclusive on whether any GPS workload metric predicts injury consistently across team sports.",
+      "claimIds": [
+        "C15"
+      ]
+    },
+    {
+      "text": "Do not take thresholds from small single-team studies as universal cut points. A systematic review says results from one team's groupings transfer poorly to other teams, and the relationships seen in a 14-day collegiate preseason may change across a season.",
+      "claimIds": [
+        "C24",
+        "C13"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "All direct evidence comes from small, single-team samples: professional Australian football (42 and 34 players), elite soccer in preseason (18), Iranian collegiate soccer (8), Division III American football in preseason (17 analyzed), and one college football team's sleep data (75). Only one study looked at a congested match schedule.",
+      "claimIds": [
+        "C3",
+        "C6",
+        "C9",
+        "C11",
+        "C13",
+        "C20"
+      ]
+    },
+    {
+      "text": "The wellness questionnaires in two studies were not formally validated. This limits how much weight one questionnaire item can carry.",
+      "claimIds": [
+        "C12",
+        "C18"
+      ]
+    },
+    {
+      "text": "No cited source tests how to combine indicators that disagree, how to correct for many comparisons, or what false alarms cost a team-sport program. The only team-sport miss and false-alarm data are from one injury study reported in a systematic review.",
+      "claimIds": [
+        "C23"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Local test-retest data that show a tool's noise is larger than its weekly signal. That tool would then carry less weight in the process.",
+      "claimIds": [
+        "C3",
+        "C21"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "In 8 collegiate soccer players, a wellness index changed more than heart rate variability during a congested match schedule. In 34 elite Australian football players with typically 6 to 8 days between matches, prematch wellness did not relate to external match load. Those authors offer two explanations: the gap between matches restored wellness, or match motivation overrode it. A congested week has shorter gaps, so the first explanation may not hold there. The studies asked different questions, so the tension is only partly resolved.",
+    "claimIds": [
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C22"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "14",
+      "sourceFile": "A commentary of factors related to player availability and its influence on performance in elite team sports.pdf",
+      "citation": "Calleja-González J, Mallo J, Cos F, et al. A commentary of factors related to player availability and its influence on performance in elite team sports. Front Sports Act Living. 2023;4:1077934.",
+      "year": 2023,
+      "doi": "10.3389/fspor.2022.1077934",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "380",
+      "sourceFile": "Measurement Characteristics of Athlete Monitoring Tools in Professional Australian Football.pdf",
+      "citation": "Ryan S, Pacecca E, Tebble J, Hocking J, Kempton T, Coutts AJ. Measurement Characteristics of Athlete Monitoring Tools in Professional Australian Football. International Journal of Sports Physiology and Performance. 2020;15(4):457-463.",
+      "year": 2020,
+      "doi": "10.1123/ijspp.2019-0060",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "281",
+      "sourceFile": "Identification of Sensitive     Measures of Recovery After External Load From Football Match Play.pdf",
+      "citation": "Rowell, A. E., Aughey, R. J., Hopkins, W. G., Stewart, A. M., & Cormack, S. J. (2017). Identification of sensitive measures of recovery after external load from football match play. International Journal of Sports Physiology and Performance, 12(7), 969–976.",
+      "year": 2017,
+      "doi": "10.1123/ijspp.2016-0522",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "778",
+      "sourceFile": "Monitoring collegiate soccer players during a congested match schedule- Heart rate variability versus subjective wellness measures.pdf",
+      "citation": "Rabbani A, Karami Baseri M, Reisi J, Clemente FM, Kargarfard M. Monitoring collegiate soccer players during a congested match schedule: Heart rate variability versus subjective wellness measures. Physiology & Behavior. 2018;194:527-531.",
+      "year": 2018,
+      "doi": "10.1016/j.physbeh.2018.07.001",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "431",
+      "sourceFile": "No Influence of Prematch Subjective Wellness Ratings on External Load During Elite Australian Football Match Play.pdf",
+      "citation": "Bellinger PM, Ferguson C, Newans T, Minahan CL. No Influence of Prematch Subjective Wellness Ratings on External Load During Elite Australian Football Match Play. International Journal of Sports Physiology and Performance. 2020;(Ahead of Print):1-7. doi:10.1123/ijspp.2019-0395",
+      "year": 2020,
+      "doi": "10.1123/ijspp.2019-0395",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "493",
+      "sourceFile": "Relationship between training load and recovery in collegiate American football players during pre-season training.pdf",
+      "citation": "Jagim AR, Wright GA, Camic CL, Kisiolek JN, Luedke J, Oliver JM, Fischer KM, Jones MT. Relationship between training load and recovery in collegiate American football players during pre-season training. Science and Medicine in Football. 2021;5(4):330-338.",
+      "year": 2021,
+      "doi": "10.1080/24733938.2020.1863455",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "393",
+      "sourceFile": "Missing data in sport science - A didactic example using wearables in American football.pdf",
+      "citation": "Tenan MS. Missing Data in Sport Science: A Didactic Example Using Wearables in American Football. Sports Med. 2023.",
+      "year": 2023,
+      "doi": "10.1007/s40279-023-01829-w",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "1220",
+      "sourceFile": "GPS derived workload metrics and injury risk in team-based field sports - A systematic review.pdf",
+      "citation": "Kupperman N, Hertel J. Global Positioning System-Derived Workload Metrics and Injury Risk in Team-Based Field Sports: A Systematic Review. J Athl Train. 2020;55(9).",
+      "year": 2020,
+      "doi": "10.4085/1062-6050-473-19",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "132",
+      "sourceFile": "Data everyhwere, insight nowhere - A practical quadrant-based model for monitoring training load vs response in elite football.pdf",
+      "citation": "Buchheit M, Hader K. Data everywhere, insight nowhere: a practical quadrant-based model for monitoring training load vs. response in elite football. Sport Performance & Science Reports. 2025;258(May):v1.",
+      "year": 2025,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "820",
+      "sourceFile": "Prospective validation of 2B-Cool - Integrating wearables and individualized predictive analytics to reduce heat injuries.pdf",
+      "citation": "Laxminarayan S, Hornby S, Belval LN, Giersch GEW, Morrissey MC, Casa DJ, et al. Prospective Validation of 2B-Cool: Integrating Wearables and Individualized Predictive Analytics to Reduce Heat Injuries. Med Sci Sports Exerc. 2023;55(4):751-764.",
+      "year": 2023,
+      "doi": "10.1249/MSS.0000000000003093",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "An expert commentary on elite team sports recommends, citing a consensus statement, that a primary goal of workload monitoring is to inform decisions on player unavailability for training. It also recommends complementing quantitative measures with qualitative assessments such as perceived exertion and wellness.",
+      "evidence": [
+        {
+          "libraryId": "14",
+          "page": 5,
+          "excerpt": "A primary goal of workload monitoring should be to assist and inform player/coach/manager decision making on player unavailability for training"
+        },
+        {
+          "libraryId": "14",
+          "page": 5,
+          "excerpt": "Complementing quantitative methods (e.g., number of actions, distance covered, acceleration/decelerations) with qualitative assessments (e.g., perceived exertion, wellness)."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The same commentary states that in a match-congested period the priority is keeping players available and injury free, even if players are not at their individual peak.",
+      "evidence": [
+        {
+          "libraryId": "14",
+          "page": 2,
+          "excerpt": "during the match-congested period the priority is to have the players available to compete (particularly remaining injury free), even if players are not at their individual peak of performance."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In 42 professional Australian football players from one club, sensitivity was calculated as weekly variation divided by test error (signal to noise ratio). All tools tested had acceptable sensitivity, with ratios from 1.3 to 11.1.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "Sensitivity was calculated by dividing weekly CV% by test CV% to produce a signal to noise ratio."
+        },
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "All measures displayed acceptable sensitivity. Signal to noise ratio ranged from 1.3 to 11.1."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In that study, typical test error for exercise and recovery heart rate was much higher than earlier research reported. The authors suggest differences in protocol, sample size and heart rate monitor brand as possible reasons.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "We found the typical test error in HRex and HRR to be considerably higher than those reported in previous research using similar protocols"
+        },
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "with disparities possibly due to subtle differences in test protocols, the smaller sample of players and the different manufacturer of the heart rate monitors used in the present study"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "In that study, perceptual wellness responses were reported against each player's own mean and SD as a z score.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 2,
+          "excerpt": "All perceptual wellness responses were reported relative to players’ individual mean and SD as a z score."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "In 18 elite soccer players from one Australian A League club across 3 preseason matches, reductions in the countermovement jump ratio FT:CT lasted to later time points after matches than reductions in jump height. The authors concluded that FT:CT was the more sensitive recovery measure.",
+      "evidence": [
+        {
+          "libraryId": "281",
+          "page": 1,
+          "excerpt": "from 1 Australian A League club across 3 consecutive preseason Football Federation Australia matches."
+        },
+        {
+          "libraryId": "281",
+          "page": 1,
+          "excerpt": "Reductions in FT:CT persisted at later postmatch time points than changes in jump height."
+        },
+        {
+          "libraryId": "281",
+          "page": 1,
+          "excerpt": "Although jump height was reduced immediately postmatch, FT:CT provided a more sensitive measure of recovery."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "In the same elite soccer study, individual variability appeared important above low match loads, possibly related to position, tactics and physical characteristics. The authors recommend individual monitoring in a team environment.",
+      "evidence": [
+        {
+          "libraryId": "281",
+          "page": 6,
+          "excerpt": "Beyond the 500-au threshold of low match load, it appears that individual variability (demonstrated by the wide confidence intervals) plays an important role. These individual differences may be related to position, tactics, and physical characteristics."
+        },
+        {
+          "libraryId": "281",
+          "page": 7,
+          "excerpt": "raise questions regarding the utility of regular monitoring of salivary hormones in A League football. Individual monitoring is recommended in a team environment."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The authors of the elite soccer study report that players with a PlayerLoad above 500 au had reduced jump performance for at least 42 hours. They suggest assessing FT:CT from a countermovement jump at least 42 hours after a match to help inform training prescription.",
+      "evidence": [
+        {
+          "libraryId": "281",
+          "page": 7,
+          "excerpt": "Football players accumulating a PlayerLoad of >500 au have reduced CMJ performance for at least 42 hours."
+        },
+        {
+          "libraryId": "281",
+          "page": 7,
+          "excerpt": "Practitioners should consider assessing this variable from a CMJ at least 42 hours postmatch to help inform training prescription."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "In 8 Iranian collegiate soccer players, the Hooper wellness index was moderately more sensitive to a congested match schedule than Ln rMSSD heart rate variability. Heart rate variability came from a single time point, which the authors give as a likely reason for the difference from earlier studies. They note the sample was small, the period brief, and the level not professional.",
+      "evidence": [
+        {
+          "libraryId": "778",
+          "page": 1,
+          "excerpt": "to compare their sensitivity to a congested match schedule in collegiate soccer players (n = 8)"
+        },
+        {
+          "libraryId": "778",
+          "page": 1,
+          "excerpt": "The Hooper index showed a moderately higher sensitivity than Ln rMSSD to a congested match schedule"
+        },
+        {
+          "libraryId": "778",
+          "page": 4,
+          "excerpt": "whereas only one time point was used for data collection in the present study."
+        },
+        {
+          "libraryId": "778",
+          "page": 4,
+          "excerpt": "The size of the sample was small, the observation period was quite brief and the competitive level was not professional."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In that collegiate study, the Hooper index rose during the congested phase, which means poorer wellness because a higher score is worse on its 7-point items. The heart rate variability measures changed only trivially.",
+      "evidence": [
+        {
+          "libraryId": "778",
+          "page": 1,
+          "excerpt": "While the Hooper index showed an almost certainly moderate increase (+49.8%, [33.9; 67.5%]), ES, 1.05 [0.76; 1.34], heart rate variability measures (i.e., Ln rMSSD and SDNN) only changed with a possible trivial eﬀect"
+        },
+        {
+          "libraryId": "778",
+          "page": 3,
+          "excerpt": "with each question scored on a 7-point scale (with ‘1’ and ‘7’ representing ‘very very good’ and ‘very very poor’ wellness ratings, respectively)."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In 34 elite male Australian football players, prematch perceived wellness did not relate to external match load.",
+      "evidence": [
+        {
+          "libraryId": "431",
+          "page": 1,
+          "excerpt": "A total of 34 elite male Australian football players completed a subjective wellness questionnaire in the days leading into the match"
+        },
+        {
+          "libraryId": "431",
+          "page": 1,
+          "excerpt": "The results of this study suggest that prematch perceived wellness does not relate to external match load in elite Australian football players."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "The authors of the Australian football study suggest the typical 6 to 8 days between matches was long enough to restore wellness. They note their questionnaire had not been rigorously checked for validity and reliability.",
+      "evidence": [
+        {
+          "libraryId": "431",
+          "page": 3,
+          "excerpt": "the between-match recovery duration (typically 6-8 d) is sufﬁcient to restore subjective wellness to values that do not impact upon the subsequent external match loads"
+        },
+        {
+          "libraryId": "431",
+          "page": 6,
+          "excerpt": "it had not undergone a rigorous process of development and evaluation to ensure that the responses would have an acceptable degree of validity and reliability"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "In Division III American football players during a 14-day preseason, next-day reactive strength (RSI) related to session RPE load, and perceived recovery related more to mechanical load. The authors suggest a combination of load and recovery metrics may be needed for each player, and that some positions may need closer monitoring. The sample was small (24 enrolled, 7 later excluded), and the relationships may change across a season.",
+      "evidence": [
+        {
+          "libraryId": "493",
+          "page": 2,
+          "excerpt": "Next-day RSI values were influenced by sRPE load while next-day PRS appears to be more influenced by ML."
+        },
+        {
+          "libraryId": "493",
+          "page": 2,
+          "excerpt": "A combination of training load and recovery metrics may be needed to monitor the fatigue and state of readiness of each player."
+        },
+        {
+          "libraryId": "493",
+          "page": 9,
+          "excerpt": "therefore certain positions may need to be monitored more closely for training stress-related declines in performance and recovery."
+        },
+        {
+          "libraryId": "493",
+          "page": 8,
+          "excerpt": "Due to equipment limitations, only twenty-four players were enrolled in the monitoring project with 7 later being excluded from the final analysis due to injuries suffered throughout the pre-season period."
+        },
+        {
+          "libraryId": "493",
+          "page": 8,
+          "excerpt": "The observed relationships between training load and recovery may change throughout the course of an entire season."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "A methods article using wearable data from one college American football team states that violating the missing completely at random assumption makes a dashboard biased. It suggests imputation, such as exponentially weighted moving averages or multiple imputation. It compared each imputation method only with itself, not with true values.",
+      "evidence": [
+        {
+          "libraryId": "393",
+          "page": 1,
+          "excerpt": "Whether data are aggregated on a dashboard as simple histograms and averages or with higher-level analytics, violating the ‘missing completely at random’ assumption results in a biased dashboard."
+        },
+        {
+          "libraryId": "393",
+          "page": 7,
+          "excerpt": "the current suggested course of action for dashboards in sport science is to not assume that data are MCAR unless proven otherwise and also consider an appropriate univariate imputation technique (such as exponentially weighted moving averages) or multiple imputation when possible."
+        },
+        {
+          "libraryId": "393",
+          "page": 7,
+          "excerpt": "the analysis in Fig. 4 is comparing each imputation type against itself, not a known ground truth."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "A systematic review of GPS workload metrics found the evidence inconclusive on whether any metric consistently predicts injury across team field sports. It suggests using workload metrics on a continuous scale rather than in stratified categories.",
+      "evidence": [
+        {
+          "libraryId": "1220",
+          "page": 1,
+          "excerpt": "the body of evidence was inconclusive as to whether any specific metrics could consistently predict injury risk across multiple team-based field sports."
+        },
+        {
+          "libraryId": "1220",
+          "page": 10,
+          "excerpt": "The use of workload metrics on a continuous scale, rather than in stratiﬁed categories, is likely a more appropriate way to apply these measures to assess injury risk."
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "A practitioner commentary on elite football states that training load and response are distinct but cannot be separated, and that ignoring one undermines the other.",
+      "evidence": [
+        {
+          "libraryId": "132",
+          "page": 10,
+          "excerpt": "Load and response/adaptation are distinct but inseparable; misrepresenting or ignoring one undermines the value of the other."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "In a laboratory heat stress validation of a wearable warning system in 22 adults, the 38.5°C alert had 98% sensitivity, 81% specificity and 0.12 false alarms per hour. The authors call lower specificity for higher sensitivity an acceptable trade-off, at the cost of ending training early for some individuals. This is a heat-illness setting, not team-sport readiness monitoring.",
+      "evidence": [
+        {
+          "libraryId": "820",
+          "page": 8,
+          "excerpt": "For the 38.50°C threshold, the early-warning algorithm yielded an overall sensitivity of 98%, specificity of 81%, effective prediction horizon of 36 min, and false alarm rate of 0.12 events per hour"
+        },
+        {
+          "libraryId": "820",
+          "page": 12,
+          "excerpt": "we noted a reduction in specificity for an increase in sensitivity, which is an acceptable tradeoff to help reduce the risk of heat illnesses in the U.S. military during field training."
+        },
+        {
+          "libraryId": "820",
+          "page": 9,
+          "excerpt": "This gives us the flexibility to modulate the threshold to increase sensitivity to heat illness and minimize casualties at the expense of ending a training exercise early for certain Service members."
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The authors of the Australian football reliability study note their wellness items were not developed with accepted psychometric validation, and recommend reading changes beyond typical error alongside other monitoring data. They did not relate their measures to injury or performance.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "they have not been developed using accepted psychometric validation approaches; therefore, it is recommended that changes exceeding the TE in the measures reported in this study be interpreted alongside other monitoring data."
+        },
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "The current study did not relate these monitoring data against outcome measures (ie, injury or performance)"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In that study, perceived soreness and stress were the most sensitive wellness items. The authors advise caution when reading changes in sleep quality, motivation and fatigue.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "Perceived soreness and stress are the most sensitive elements of common perceptual wellness questionnaires in professional AF."
+        },
+        {
+          "libraryId": "380",
+          "page": 4,
+          "excerpt": "therefore, coaches and scientists should interpret changes in sleep quality, motivation, and fatigue with relative caution."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In one college American football team's sleep ring data, missing data likely violated the missing completely at random assumption. Response rate fell across the season and differed strongly by day of the week. By position, only one pair of positions differed.",
+      "evidence": [
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "Little’s test indicated that the data likely violated the MCAR assumption (p < 0.001)."
+        },
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "Response rate significantly decreased across time (Fig. 1). Response rate varied by player position (Fig. 2)"
+        },
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "though post-hoc comparisons indicated that only the cornerback vs tight end/full back comparison was statistically different at the 0.05 alpha level."
+        },
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "The response rates were profoundly different when stratified by day of the week"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "The Australian football reliability study defines a sensitive test as one that detects change beyond its typical error. The authors say tests with a signal to noise ratio above 1.5 give more useful information than those from 1.0 to 1.5.",
+      "evidence": [
+        {
+          "libraryId": "380",
+          "page": 1,
+          "excerpt": "sensitivity (the extent to which a test can detect changes beyond the typical error [TE] in results)"
+        },
+        {
+          "libraryId": "380",
+          "page": 5,
+          "excerpt": "While we classiﬁed tests with an SNR of 1.0 to 1.5 as acceptable, those that display an SNR of >1.5 will provide practitioners with more useful information when assessing changes in constructs of ﬁtness and fatigue."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The Australian football match study authors suggest reading wellness in the context of each player, using relative changes. They give a second possible reason for their null result: players may not regulate match intensity as they do in training because of match motivation.",
+      "evidence": [
+        {
+          "libraryId": "431",
+          "page": 6,
+          "excerpt": "It is important to consider wellness responses in the context of each player, and we suggest using relative changes in wellness"
+        },
+        {
+          "libraryId": "431",
+          "page": 3,
+          "excerpt": "(2) players do not regulate their running and movement intensity as they do in training due to the heightened motivation of competitive match play."
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The systematic review reports that, in one included Australian football study, exposure categories for maximum-speed running had good specificity but low sensitivity for injury (sensitivity 0.05 to 0.18, specificity 0.80 to 0.90). So the categories cleared most uninjured players correctly but missed most injured players.",
+      "evidence": [
+        {
+          "libraryId": "1220",
+          "page": 8,
+          "excerpt": "categories had good speciﬁcity (ability to identify players who were not injured), but low sensitivity (did not identify players who were injured"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The systematic review notes that workload groupings are usually based on one team's z scores, which limits how well results transfer to other teams.",
+      "evidence": [
+        {
+          "libraryId": "1220",
+          "page": 10,
+          "excerpt": "Differences in injury risk may have occurred within speciﬁc workload groupings, but the generalizability of these results to teams and athletes other than those studied is limited."
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The practitioner commentary recommends at least one measure for each of metabolic load, neuromuscular load, and the response of each system. It rates neuromuscular load as the weakest area, with GPS giving little insight into internal strain, and advises collecting only data that can inform timely decisions.",
+      "evidence": [
+        {
+          "libraryId": "132",
+          "page": 11,
+          "excerpt": "To ensure comprehensive coverage, at least one variable should be monitored per quadrant (i.e., one proxy for metabolic load, neuromuscular load, metabolic adaptation, and neuromuscular acute response and adaptation), forming the minimum viable monitoring system."
+        },
+        {
+          "libraryId": "132",
+          "page": 11,
+          "excerpt": "The weakest area; GPS is commonly used but offers little insight into internal neuromuscular strain."
+        },
+        {
+          "libraryId": "132",
+          "page": 11,
+          "excerpt": "Only collect information that can realistically inform timely decisions within your specific staffing and resource constraints."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The program has some mix of GPS or accelerometer load, session RPE, a wellness questionnaire and force plate jump testing, because the context names no specific systems.",
+    "Retesting within the week is possible for only a few athletes, so the process uses retest as a targeted follow-up, not a routine step."
+  ],
+  "coverageGaps": [
+    "No study that tests a decision rule for workload, wellness, neuromuscular and schedule indicators that disagree.",
+    "No team-sport evidence on correcting for many comparisons. Miss and false-alarm data come only from one injury study reported in a systematic review, and none come from readiness flags.",
+    "Little collegiate congested-week evidence that uses several monitoring systems across different positions and minutes. The one collegiate congested-schedule study had 8 players.",
+    "A collegiate, multi-sport study that tests a decision rule for disagreeing indicators during congested weeks, and reports false-alarm and miss rates.",
+    "This brief informs professional judgment. It does not diagnose, clear an athlete, or set policy. Professional judgment (not tested by the cited evidence): send individual concerns that look medical to the Athletic Medicine staff."
+  ],
+  "leads": [
+    {
+      "libraryId": "664",
+      "citation": "Rebelo, A., Bishop, C., Thorpe, R. T., Turner, A. N., & Gabbett, T. J. (2026). Monitoring training effects in athletes: A multidimensional framework for decision-making. Sports Medicine, 56(7), 1603–1624. https://doi.org/10.1007/s40279-026-02417-4",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    },
+    {
+      "libraryId": "665",
+      "citation": "Robertson, S., Bartlett, J. D., & Gastin, P. B. (2017). Red, amber, or green? Athlete monitoring in team sport: The need for decision-support systems. International Journal of Sports Physiology and Performance, 12(Suppl 2), S2-73–S2-79. https://doi.org/10.1123/ijspp.2016-0541",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "14",
+      "270",
+      "281",
+      "778",
+      "1772",
+      "820",
+      "431",
+      "415",
+      "50",
+      "493",
+      "1220",
+      "132",
+      "380",
+      "393"
+    ],
+    "claimsProposed": 25,
+    "claimsRemoved": 0,
+    "notes": [
+      "Moved whatCouldChange[0] to coverageGaps: it cites no claim.",
+      "Moved guardrails[1] to coverageGaps: it cites no claim."
+    ]
+  }
+}

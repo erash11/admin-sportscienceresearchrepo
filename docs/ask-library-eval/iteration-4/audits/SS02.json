@@ -1,0 +1,149 @@
+{
+  "questionId": "SS02",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Review p5: neuromuscular screening tests 'provide practitioners with limited information to predict the training readiness and injury risk status of their athletes in isolation, hence we suggest caution'; 'utility of many of the monitoring measures ... remains unknown'."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p5 verbatim: adductor strength and CMJ reduced after matches, 'sensitivity to changes in training load are unknown', use 'in conjunction with other measures'."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "p5: 'changes in these and similar measures administered regularly (i.e., each week between matches) can prompt further examination of other monitoring data'."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Abstract: 39 male U19 players, two consecutive weeks, post-training CMJ and HS reductions all days p < 0.001, no significant correlations with daily acceleration/deceleration counts; p8 limitations on modest sample and two-week period."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Abstract and p8: cumulative effect and timing 'may play a more substantial role' (not tested); total distance, high-intensity running, academic or psychosocial demands 'may play a more predictive role'."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Abstract: n = 10 adult male Olympic-level players; ASRM decrements after both tournaments; LnRMSSD decrements only for the international tournament, p = 0.02-0.07; p5 limitations as stated."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Introduction p2: inclusion of objective (HRV) and subjective markers 'enable a more complete evaluation of individual responses'; correctly framed as introduction."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Abstract and p4: microcycle length affected external load but not perceived wellness; caution for team level and training methodology. LaLiga Smartbank is the second division."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Introduction p2: cites earlier work that morning wellness was more sensitive than HR indices to daily load fluctuations, and states coaches should measure both. Correctly framed as cited work."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Abstract: 45 players, Daily PCA components for external load, perceived wellness and internal load; soreness below the redundancy threshold, 'a distinct element'."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "Abstract p1 verbatim. The paper names the cohort 'Collegiate American Football' (West Virginia University, college-age males)."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "p8: 'GPS-derived data provide only indirect estimates of changes in neuromuscular load and lack a true physiological anchor'."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Abstract: 37 professional players, 8-week in-season mesocycle; external load varied between microcycles despite consistent planned stimulus."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Practical applications p5 and p4: wellness widely used to prompt investigation; 'evidence of validity for most of these questionnaires is lacking'."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "p3: 'These responses are often compared to an individual's normal response (z-score)'."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p4: cites Gastin 2013b linking poorer wellness to higher training load, and Gallo 2016 (no match load-wellness relation) as the basis for 'only an acute assessment of training readiness'."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "p8: DOMS peaked on MD-3 while the largest CMJ/HS impairments were on MD-4 and MD-5."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "Hamstring study p6: no systematic group-level differences, considerable interindividual variation; suggests adding subjective and contextual data. Exploratory, 25 injuries in 25 players."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p3 Results: Little's test p < 0.001; response rate significantly decreased across time."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "Framework p11 key message on the minimum setup for training responses matches the excerpt."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "Table 5 p9 (layout text): the 'Jump tests' row reads 'Valid for both short-term fatigue and long-term adaptation; requires, however, max effort, precise scheduling, and relates to players' buy-in'."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "p5 conclusion verbatim."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "Abstract: no clear differences in internal or external match load between tournaments; 'factors separate from competition alone may impact'. The practical implications name chaotic travel, consistent with the brief's 'disrupted travel'."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "The sentence on the hamstring study ('suggests the same individual-baseline approach for training load, but it did not test this approach') is accurate (p6: 'establishing a baseline TL profile for each player ... assess deviations from each player's normal TL patterns'), but the action cites only C21, and C24's text does not carry this point. Untraced. The drafter log shows claim C11 (hamstring study p6) was removed for an unverifiable excerpt and its references dropped from actions[1]; the sentence survived. I verified it on p6."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "Uses the microcycle-length study as evidence that wellness does not respond to load; that study varied schedule length, not load directly. The inference is reasonable and the brief notes that the studies asked different things, but it could say so for this study."
+    },
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "Gives only the review's cautions on neuromuscular tests. The same review's practical applications (p5) say adductor strength and CMJ 'are useful neuromuscular fatigue measures following AF matches and should be administered to guide acute delivery of training load'. Not misleading for the stable-test question, but the balance is lost."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: no source tests the specific mixed-signal pattern, the advice to combine measures comes from a review, a framework and author discussion, wellness-load findings conflict, and samples are professional male or U19 players with no collegiate test of the question. Recommended Direction is null and every action is an option, with professional judgment labeled.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Gives staff a clear interpretation (a stable jump test does not show the athlete is coping, because its sensitivity to load is unknown) and concrete follow-up options: check data completeness, individual baselines, soreness separately, the whole week, non-training stressors, and test conditions. It keeps exposure decisions for symptomatic athletes with clinicians. Honest about transferability.",
+  "suggestedDrafterFixes": [
+    "Require every sentence in an action to map to text in one of its cited claims; cite the claim that carries it or drop the sentence.",
+    "When a study varied a proxy (schedule length) rather than the construct in the question (load), say so where it is used as evidence."
+  ]
+}

@@ -1,0 +1,16 @@
+PASS brief structure docs/ask-library-eval/iteration-4/briefs/PN03.json
+PASS source-excerpt audit (70 excerpts checked)
+Tier: Limited; claims kept 49/52; sources 12
+  NOTE: Removed unverifiable excerpt for C17 (library 562, page 10).
+  NOTE: Removed claim C17: 1 of 3 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C39 (library 730, page 5).
+  NOTE: Removed claim C39: no verified original-source excerpt.
+  NOTE: Realigned C43 excerpt to exact source text.
+  NOTE: Removed unverifiable excerpt for C44 (library 730, page 17).
+  NOTE: Removed claim C44: no verified original-source excerpt.
+  NOTE: Dropped unverified claim references from evidenceTension.
+  NOTE: Dropped unverified claim references from bottomLine.
+  NOTE: Dropped unverified claim references from limitations[3].
+  NOTE: Dropped unverified claim references from guardrails[3].
+  NOTE: Removed guardrails[5]: none of its supporting claims survived verification.
+A named human claim auditor must confirm interpretation fidelity before delivery.

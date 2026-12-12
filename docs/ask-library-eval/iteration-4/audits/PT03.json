@@ -1,0 +1,175 @@
+{
+  "questionId": "PT03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "1322 p1 abstract, both sentences verbatim (89.8%)."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "1322 p6 table statement (98.3%), and p12 'decision to RTS is a shared decision ... rather than strict criteria', citing ref 192."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "1322 p6 table: 'Completing full unrestricted training session should be a criterion for RTS' at 93.3%; comment 'less agreement on the dosage of full sprinting'."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "1322 p12, verbatim (LOA 83.3%)."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "1322 p12, both sentences verbatim (LOA 98.6%)."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "1322 p4 table statement, 96.8%."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "462 p2 sample and p9 finding verbatim; p1-2 introduction says 'In an earlier study we showed' >90% recovery 'does not imply that a sprinter considers himself or herself ready', which supports the 'earlier paper' sentence."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "705 p1 numbers verbatim. 705 p8 says 'Because of the lack of preinjury GPS data in most players, we compared our OFR workload data with the available literature', which supports the baseline caveat."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "705 p1 conclusion and 396 p4, verbatim."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "396 p3 (citing ref 13) and p8, verbatim."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "683: 58 male players (methods), Δ 0.11% vs 0-2 efforts and 0.12% vs 5-6 efforts (p7), decrease direction confirmed ('eccentric hamstring strength significantly decreased when 7–8 weekly sprint efforts ... were completed'), and p12 'did not directly measure injury risk'. Calling the difference 'very small' elsewhere fits the reported Δ."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "396 p8, both sentences verbatim."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "486: 'Eight male athletes', recruited as 'amateur athletes', treadmill high-speed run at 75% of maximal sprint velocity, and p8 'none of the exercises came close to elongation stress values during high-speed running'. Title says three exercises (rocker, perpetuum mobile run fast and slow, NHE), so 'two hip-dominant plus Nordic' is consistent."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "705 p8, all three excerpts verbatim."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "396 p3, verbatim."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "396 p4: surveyed elite practitioners reported adapted training 'for several weeks at minimum for injuries as long as that of an ACL' (ref 16)."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "396 p3, verbatim; percentages have no stated reference basis, and the brief says they come from one team's practice."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "396 p6, verbatim."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "1322 p12 (pain-free sprinting 96.7%, volume, speed and intensity 'at (and preferably beyond) competition levels') and p5 table (95.2%)."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[3]",
+      "severity": "critical",
+      "note": "Option (a), '>95% of maximal speed 2 days before a match ... no match hamstring injuries ... CIs overlapped ... on 3 to 5 day turnarounds this may apply only to substitutes', cites only C3 and C12, and neither addresses timing. It is residue of removed claim C11 (library 212, Buchheit et al. 2023), and 212 is not in sources. I checked the 212 PDF: the D-2 no-injury result, the CI-overlap caveat and the no-causation caveat are there, but the substitutes remark is tied to 'periods of match congestion', not to '3 to 5 day turnarounds'. The brief also leaves out the pooled result: 'there was no difference in injury rate between training sequences including vs. not including near-to-MSS running exposures'."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "Option (b) 'Limit weekly efforts above 90 percent' goes slightly beyond 683, whose authors recommend monitoring weekly efforts >90% and on p12 even refer to 'the targeted 7–8 weekly efforts'. The direction matches the paper's main conclusion that strength decreased at 7-8 efforts."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "Point one restates the uncited 2-days-before timing finding. Residue of removed claim C11 (library 212, Buchheit et al. 2023, Biology of Sport). After the drafter dropped C11, its content stayed in the prose but no surviving claim carries it, and 212 is not in sources."
+    },
+    {
+      "location": "guardrails[1]",
+      "severity": "minor",
+      "note": "Names 'the 2-days-before timing' as a number in the brief with no claim behind it (same C11 residue)."
+    },
+    {
+      "location": "limitations[1]",
+      "severity": "minor",
+      "note": "Refers to sprint-timing data around matches in healthy elite players. Residue of removed claim C11 (library 212); no surviving claim or listed source carries it."
+    },
+    {
+      "location": "whatCouldChange[1]",
+      "severity": "minor",
+      "note": "Refers to sprint-timing data around matches in healthy elite players. Residue of removed claim C11 (library 212); no surviving claim or listed source carries it."
+    },
+    {
+      "location": "coverageGaps[3]",
+      "severity": "minor",
+      "note": "Refers to sprint-timing data around matches in healthy elite players. Residue of removed claim C11 (library 212); no surviving claim or listed source carries it."
+    },
+    {
+      "location": "evidenceConfidence.dimensions.transferability",
+      "severity": "minor",
+      "note": "Refers to sprint-timing data around matches in healthy elite players. Residue of removed claim C11 (library 212); no surviving claim or listed source carries it."
+    },
+    {
+      "location": "evidenceConfidence.dimensions.sourceReview",
+      "severity": "minor",
+      "note": "Counts '2 observational cohort studies' and seven sources in all, but only six sources are listed (one cohort, 683); the second was the removed 212."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "'came nowhere near running elongation stress, so gym work alone may not cover sprint demands' slightly strengthens C14 ('none ... came close', against 75% treadmill running in 8 amateurs). The inference is hedged."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "'each day' cadence is not in C5 or C7. Harmless operational detail, but it is not labeled professional judgment."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: no source tests a 7-10 day plan or progress/hold/regress rules, populations are mostly male soccer or sprinters with hamstring or ACL injury, and sources disagree on sprint dosing and strength benchmarks. recommendedDirection is null and all actions are labeled options, with 'no pick' on sprint timing.",
+  "safetyIssues": [],
+  "criticalFailures": [
+    {
+      "location": "actions[3]",
+      "note": "A sprint-timing option ('>95% max speed 2 days before a match') is presented as evidence, but no surviving claim or listed source supports it. The drafter removed claim C11 and left its text in place. The underlying library paper reports the D-2 finding, but the brief leaves out that paper's pooled null result and moves the substitutes caveat from 'match congestion' to '3 to 5 day turnarounds'."
+    }
+  ],
+  "useful": true,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Useful with reservations. The options (agree owners, partial sessions to close the high-speed and deceleration gap, a multi-criteria panel with labeled progress/hold/step-back rules, GPS against pre-injury baseline) suit PT and performance staff coordinating the final days, and clearance stays with clinicians. The critical failure does not mislead the decision: the sprint-timing option is offered with 'no pick', overlapping CIs, no causal claim and a healthy-player caveat, and the D-2 finding is in the library paper. It is still untraceable, and it omits the pooled null, so it must be fixed before delivery.",
+  "suggestedDrafterFixes": [
+    "When the verifier removes a claim, remove or rewrite every sentence that rested on it, not just the claimId references, then re-run the critic over the edited statements.",
+    "Recompute the sourceReview design counts and the sources list after claims are removed.",
+    "For observational injury-timing findings, report the pooled or primary comparison next to any subgroup result (e.g., 'no difference overall; no injuries in the D-2 subgroup')."
+  ]
+}

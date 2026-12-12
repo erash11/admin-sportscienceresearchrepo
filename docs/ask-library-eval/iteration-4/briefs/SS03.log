@@ -1,0 +1,6 @@
+PASS brief structure docs/ask-library-eval/iteration-4/briefs/SS03.json
+PASS source-excerpt audit (56 excerpts checked)
+Tier: Limited; claims kept 25/25; sources 10
+  NOTE: Moved whatCouldChange[0] to coverageGaps: it cites no claim.
+  NOTE: Moved guardrails[1] to coverageGaps: it cites no claim.
+A named human claim auditor must confirm interpretation fidelity before delivery.

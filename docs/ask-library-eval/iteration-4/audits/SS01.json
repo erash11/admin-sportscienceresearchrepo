@@ -1,0 +1,161 @@
+{
+  "questionId": "SS01",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "minor",
+      "note": "Matches the abstract p1 (42 players, test-retest as noise, weekly variation as signal), but the CMJ test-retest itself used 18 players (Table 3, p4); the claim reads as if all 42 contributed test-retest data. No sample size for the CMJ reliability estimate appears elsewhere in the brief. Does not change the decision."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Abstract p1 matches verbatim: CV% and ICC reported; SNR = weekly CV% / test CV%."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "p1 introduction: 'identifying meaningful changes (ie, those that exceed the \"noise\" in the test)'."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p3: test-retest 'in the afternoon of a main training day, with tests separated by 5 minutes of passive recovery'; '50% warm-up repetition, followed by 3 maximum effort repetitions'."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "p5 discussion gives SNR 2.3 and 2.5 and CV 2.1% and 2.6%, 'most responsive CMJ measures for coaches and scientists of professional AF teams'; Table 3 confirms CVs."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "p5 says this verbatim and attributes the gap to field vs laboratory setting. Note the source's own Table 3 CVs for comparable variables (2.1-3.5%) are not clearly higher than 2.7-4.3%, so the authors' contrast is internally weak; the claim reports it faithfully."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "p6: 'more meaningful to establish whether any change in a given metric is greater or less than the error in the test (e.g., the coefficient of variation [CV])... given measurement error is likely to vary between populations'."
+    },
+    {
+      "claimId": "C8",
+      "rating": "minor",
+      "note": "Table 3 caption p6 matches, but the caption's context is dropped: the example is a pre/post comparison 'after a 6-wk training intervention', not weekly monitoring, and the brief never says so (see actions[1])."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p6 verbatim."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "p3 methods and p1 abstract: usefulness = SWC vs TE; 'BHT and CMJ showed similar moderate levels of usefulness'. 22 elite U19 male players (mean age 16.4)."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Adductor study p2 discussion: 'changes that exceed the CV (6.3%) are more meaningful than the SWC (5.0%)'."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p2 and p3 match; sample is 10 male college athletes (physically active, age 24). The 8-9% figure is for force with the push-up test."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "p3: 'consistent with poor RFD reliability values (CV = 11.8%, ICC = .75%) presented within the CMJ literature'. Correctly framed as cited CMJ literature."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Abstract p1: fixed bias 6/16, proportional bias 10/16, 2 male recreational soccer players, 25 CMJs each, simultaneous collection; p4: JH, RSImod and depth no bias, 1.0-1.7% difference; 'still advised to standardize the force platform systems between testing occasions'."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "Abstract: 17 CrossFit athletes (three women); 'push-off distance and maximal jump height were related by a quadratic relationship, and that exists an individual push-off distance maximizing maximal jump height'. Push-off distance was manipulated, which the claim's 'countermovement depth' gloss reasonably reflects."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p5: 'RSImod to have relatively low TE (CV%: 7.0%) and high sensitivity (SNR: 1.9)'."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "p4 statistical analyses: poor <1.0, acceptable 1.0-1.5, good >1.5."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p5 verbatim: did not relate data to injury or performance; further work required."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "p5: test-retest followed a field training session; could not test 'in a completely rested state (ie, after overnight rest), which is recommended for assessment of true reliability'."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Table 2 p3: CMJ concentric mean force TE as CV 5.9%, SWC 2.8%, SWC/TE 0.47; peak power 21.8%, 5.3%, 0.24. Pre/post a non-fatiguing session (methods p2)."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p4 discussion: 'As TE decreases by a factor of the square root of n ... pooling more trials would increase the signal-to-noise-ratio'."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "p7: 'This data is hypothetical'; 'jump height shows a 2.9% change which is less than the 3.8% CV value; thus, it cannot be considered real.' (group data, n = 20)."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "p7 describes exactly this calculation (CV/100 + 1, multiplied by the previous test score)."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p5: 'once practitioners understand why they are using the CMJ, they should align their test instructions accordingly and remain consistent'."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "Applies the review's individual target method (baseline x (1 + CV/100)) to weekly change without saying the worked example (Table 3) was a pre/post comparison after a 6-week training intervention, and does not say how an individual CV is obtained under the 'limited repeated trials' constraint."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Last sentence ('a test is usually considered good when the noise is smaller than the smallest worthwhile change') is accurate to the hip thrust paper p3 but is not in any cited claim's text or excerpt, so it is untraced. The drafter log shows claim C21 (hip thrust p3) was removed and its references dropped from actions[2]; the sentence survived. I verified it on p3."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "Repeats the Australian football authors' statement that earlier college-athlete CVs (2.7-4.3%) were lower than theirs, but that paper's own Table 3 values for comparable variables (2.1-3.5%) are not higher; the tension is weaker than presented. Faithful to the text, so not critical."
+    },
+    {
+      "location": "limitations[3]",
+      "severity": "minor",
+      "note": "Calls both worked examples hypothetical; the review labels only the group table (Table 2) 'hypothetical' and Table 3 'example data'. Harmless in practice."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right: the method evidence is consistent (judge change against test error), but no source tests the rule against outcomes, the CMJ error data come from professional Australian football and U19 soccer rather than collegiate athletes, and several thresholds come from other tests. Recommended Direction is null and actions are labeled as options.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Directly answers the question with a usable method (local test-retest CV, compare change with CV, check SNR, prefer low-error metrics) and is honest that borrowed thresholds transfer poorly. A practitioner could act on it in two minutes. It would be stronger if it noted that a 1 x CV cut-off is a lenient noise rule compared with the SDD-type thresholds it mentions in passing.",
+  "suggestedDrafterFixes": [
+    "Require every sentence in a statement to map to text in one of its cited claims; drop or add a claim for accurate but untraced sentences.",
+    "When carrying a worked method into the user's setting, state the setting it was shown in (for example a 6-week pre/post intervention vs weekly monitoring).",
+    "In the critic pass, check whether an author's comparison with prior work is consistent with the paper's own tables before presenting it as evidence tension.",
+    "Only call data 'hypothetical' where the source says so."
+  ]
+}

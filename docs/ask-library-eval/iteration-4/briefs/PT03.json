@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-PT03",
+  "requestId": "ATL-R-20261009-PT03",
+  "version": 1,
+  "createdAt": "2026-12-12T15:50:39.872Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "When symptoms and clinic-based measures have normalized but high-speed and sport-specific exposure remain incomplete, how should physical therapy and performance staff structure the next 7–10 days and define progress, hold, or regress criteria without relying on a single return-to-sport cutoff?",
+  "decisionContext": {
+    "population": "Collegiate athlete nearing unrestricted participation after a lower-extremity injury",
+    "sport": "Field sport with sprinting, cutting, and reactive demands",
+    "phase": "Modified participation to unrestricted team activity",
+    "outcome": "Coordinate staged exposure and decision ownership across rehabilitation and performance staff",
+    "constraints": "Limited practice opportunities; competition schedule continues; no athlete-identifying or diagnosis-specific data"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "The sources give direct expert consensus and case evidence on return-to-sport criteria, on-field progression and sprint exposure. Most of it comes from hamstring injury or ACL reconstruction in male soccer players, plus one small group of elite sprinters. No source tests a 7 to 10 day plan or a progress, hold or regress decision process. The sources also disagree on two points: how long adapted training should last, and whether strength benchmarks show readiness. So the direction stays open and the actions are options.",
+    "dimensions": {
+      "sourceReview": "Every claim was checked against the original source text. The sources are 1 international Delphi consensus, 1 single-player case report, 1 case series without a control group, 1 elite sprinter case series, 2 observational cohort studies and 1 small laboratory study.",
+      "directness": "The sources speak directly to return-to-sport criteria, field progression, partial team training and high-speed exposure. None tests a 7 to 10 day transition plan or explicit progress, hold or regress decision rules.",
+      "consistency": "The sources agree on these points: one test cutoff does not show readiness, controlled field work stays below match demands, and the decision is shared across the team. They do not agree on sprint dose and timing. They also do not agree on how much weight strength benchmarks should carry. One case report cites a survey that says adapted training lasts several weeks after long absences, which is longer than a 7 to 10 day window.",
+      "transferability": "The populations are professional and amateur male soccer players, 18 national or international sprinters (8 female, 10 male), 8 male amateur athletes and an expert panel. None studied collegiate athletes. The sprint timing data come from healthy elite players, not athletes returning from injury. No source studied a lower-extremity injury in general without a specific diagnosis."
+    }
+  },
+  "bottomLine": {
+    "text": "The evidence supports a return-to-sport decision built from several criteria and shared across the team, not from one test cutoff. In elite sprinters, strength and flexibility tests above 90 percent of the uninjured leg did not match the sprinters' own judgment that they were ready for maximal speed. In male soccer players after ACL reconstruction, controlled field rehabilitation stayed below published match demands. Experts agreed on full unrestricted training, pain-free sprinting at competition-level dose, pre-injury GPS baselines and athlete confidence as criteria. The evidence does not show how to fit these into 7 to 10 days.",
+    "claimIds": [
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C7",
+      "C8",
+      "C9",
+      "C15",
+      "C20"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: agree owners and the plan first",
+      "text": "One option is to agree the whole plan within the multidisciplinary team, with the athlete engaged, and to name who owns each decision. The case-report authors say late conditioning phases still need daily collaboration between physios, doctors and performance staff. Professional judgment (not tested by the cited evidence): physical therapy keeps clinical progression and clearance; performance staff own exposure delivery and GPS reporting; decide in advance who has the final say each day.",
+      "claimIds": [
+        "C2",
+        "C6",
+        "C13"
+      ]
+    },
+    {
+      "title": "Option: use partial team sessions to close the high-speed and deceleration gap",
+      "text": "One option is to bring the athlete into parts of team sessions while their own load is still managed, and to add individual high-speed, sprint and change-of-direction work. In an ACL case series, field rehabilitation did not fully prepare players for team training, and deceleration stayed lowest. A single-player case report said nothing replaces competition for cutting and decelerating at high pace. Progress running speed and change-of-direction intensity step by step. Three laboratory hamstring exercises peaked at short muscle length and came nowhere near running elongation stress, so gym work alone may not cover sprint demands. Professional judgment (not tested by the cited evidence): plan for this phase to continue past 7 to 10 days if the exposure gap is not closed.",
+      "claimIds": [
+        "C8",
+        "C9",
+        "C10",
+        "C14",
+        "C15",
+        "C16",
+        "C17"
+      ]
+    },
+    {
+      "title": "Option: use a panel of criteria, not one cutoff",
+      "text": "One option is to define progress with several criteria together: full unrestricted training sessions completed, pain-free sprinting with volume, speed and intensity at competition level, GPS exposure near the athlete's pre-injury baseline, and athlete confidence. Do not rely on one strength or clinic score. One ACL case used hamstring strength benchmarks (above 70 percent isometric to run above 15 km/h, above 90 percent eccentric for near-maximal speed) to gate running speed. Treat these as one team's practice, not a validated rule. Professional judgment (not tested by the cited evidence): progress when the planned exposure is completed with no symptom response and stable confidence; hold when exposure is incomplete; step back and refer to the treating clinician when symptoms or a new asymmetry appear during sprinting or high-speed work.",
+      "claimIds": [
+        "C3",
+        "C4",
+        "C5",
+        "C7",
+        "C18",
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "title": "Option: place near-maximal sprint exposure around competition on purpose",
+      "text": "There are two options from observational data in healthy soccer players, with no pick. (a) Put near-maximal exposure (more than 95 percent of maximal speed) 2 days before a match. Elite teams saw no match hamstring injuries with this timing. The confidence intervals overlapped, the design cannot show cause, and the authors say that on 3 to 5 day turnarounds this may apply only to substitutes. (b) Limit weekly efforts above 90 percent of maximal velocity. Weeks with 7 to 8 such efforts went with a very small drop in eccentric hamstring strength, and that study did not measure injury. The expert panel agreed less on how much full sprinting to dose.",
+      "claimIds": [
+        "C3",
+        "C12"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "GPS exposure versus pre-injury baseline",
+      "text": "Compare daily and weekly high-speed distance, sprint distance, peak speed, accelerations and decelerations with the athlete's historical training and match baseline. Where wearable data allow, also track stride mechanics and step impulse asymmetry. In one ACL case, a new asymmetry came with knee pain and the player stopped running for a few days.",
+      "claimIds": [
+        "C4",
+        "C8",
+        "C10",
+        "C19"
+      ]
+    },
+    {
+      "label": "Athlete confidence and apprehension",
+      "text": "Record the athlete's own readiness and apprehension each day. Do not treat feeling ready as proof of low risk. The hamstring consensus authors say some athletes feel ready but may still be at risk of reinjury.",
+      "claimIds": [
+        "C5",
+        "C7"
+      ]
+    },
+    {
+      "label": "Response to sprint volume",
+      "text": "Where hamstring loading is relevant, watch eccentric hamstring strength across weeks with more near-maximal efforts. The drop seen in professional footballers was very small, and that study did not measure injury. Professional judgment (not tested by the cited evidence): read a drop as a reason to hold, not as a stand-alone stop rule.",
+      "claimIds": [
+        "C12"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "This brief informs criteria and monitoring only. Progression and clearance decisions stay with the treating clinicians, as part of a shared decision with the athlete and staff.",
+      "claimIds": [
+        "C2",
+        "C6"
+      ]
+    },
+    {
+      "text": "Do not turn the single numbers in this brief into a pass or fail rule. These include the 90 percent test levels, the 70 and 90 percent strength benchmarks, the 7 to 8 weekly efforts and the 2-days-before timing. Each comes from one population and one study design, and the strength benchmarks come from one player.",
+      "claimIds": [
+        "C7",
+        "C12",
+        "C18"
+      ]
+    },
+    {
+      "text": "Most evidence is from hamstring injury or ACL reconstruction. Professional judgment (not tested by the cited evidence): adapt the approach to the specific injury with the treating clinician; do not copy hamstring-specific or graft-specific steps across diagnoses.",
+      "claimIds": [
+        "C8",
+        "C10",
+        "C12",
+        "C18"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "No source studied collegiate athletes. The populations are male professional and amateur soccer players, 18 elite sprinters (8 female, 10 male) and 8 male amateur athletes. Female data are limited to the small sprinter group.",
+      "claimIds": [
+        "C7",
+        "C8",
+        "C12",
+        "C14"
+      ]
+    },
+    {
+      "text": "The sprint timing and sprint volume findings are observational and come from healthy players. The sprint volume study measured eccentric strength, not injury. The return-to-sport criteria come from expert consensus, not trials.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C12"
+      ]
+    },
+    {
+      "text": "The field-demand and collaboration evidence comes from a single-player case report and a case series without a control group. The case series compared its workloads with published values, not with the players' own pre-injury GPS data.",
+      "claimIds": [
+        "C8",
+        "C9",
+        "C13",
+        "C15"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Trials or cohorts in collegiate field-sport athletes that test multi-criteria return-to-sport panels or explicit progress, hold or regress rules could change this direction or make it stronger.",
+      "claimIds": [
+        "C3",
+        "C7"
+      ]
+    },
+    {
+      "text": "Replication of the near-maximal sprint timing and volume findings in athletes returning from injury could settle the dosing options.",
+      "claimIds": [
+        "C12"
+      ]
+    },
+    {
+      "text": "Data on how long partial or adapted team training should last after shorter absences could show whether 7 to 10 days is enough.",
+      "claimIds": [
+        "C16",
+        "C17"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "The sources pull in different directions on three points. First, sprint dose: exposure above 95 percent of maximal speed 2 days before a match went with no match hamstring injuries, but 7 to 8 weekly efforts above 90 percent went with a very small drop in eccentric hamstring strength, and the expert panel agreed less on full sprint dose. Second, strength benchmarks: one ACL case used strength levels to gate speed, but in elite sprinters strength and flexibility above 90 percent did not match readiness for maximal speed. Third, timing: a survey cited in the ACL case report says adapted training lasts several weeks for long absences, which is longer than the 7 to 10 day window in the question. The context does not resolve these differences.",
+    "claimIds": [
+      "C3",
+      "C7",
+      "C12",
+      "C17",
+      "C18"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1322",
+      "sourceFile": "London International Consensus and Delphi study on hamstring injuries Part 3 - Rehabilitation, running and return to sport.pdf",
+      "citation": "Paton BM, Read P, van Dyk N, Wilson MG, Pollock N, Court N, et al. London International Consensus and Delphi study on hamstring injuries part 3: rehabilitation, running and return to sport. Br J Sports Med. 2023.",
+      "year": 2023,
+      "doi": "10.1136/bjsports-2021-105384",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "462",
+      "sourceFile": "Acute First-Time Hamstring Strains During High-Speed Running A Longitudinal Study Including Clinical and Magnetic Resonance Imaging Findings.pdf",
+      "citation": "Askling CM, Tengvar M, Saartok T, Thorstensson A. Acute first-time hamstring strains during high-speed running. The American Journal of Sports Medicine. 2007;35(2):197-206.",
+      "year": 2007,
+      "doi": "10.1177/0363546506294679",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "705",
+      "sourceFile": "High Return to Competition Rate After On-Field Rehabilitation in Competitive Male Soccer Players After ACL Reconstruction - GPS Tracking in 100 Consecutive Cases.pdf",
+      "citation": "Picinini F, Della Villa F, Tallent J, et al. High Return to Competition Rate After On-Field Rehabilitation in Competitive Male Soccer Players After ACL Reconstruction: GPS Tracking in 100 Consecutive Cases. Orthopaedic Journal of Sports Medicine. 2025;13(3):23259671251320093.",
+      "year": 2025,
+      "doi": "10.1177/23259671251320093",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "396",
+      "sourceFile": "Monitoring the reconditioning of the injured football player with field-based measures - A case study following ACL reconstruction.pdf",
+      "citation": "Buchheit M, Sandua M, Gray A, Hader K, Monnot D, Volante J, Delafosse F. Monitoring the reconditioning of the injured football player with field-based measures: A case study following ACL reconstruction. Aspetar Sports Medicine Journal. 2023:374-381.",
+      "year": 2023,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "683",
+      "sourceFile": "The influence of weekly sprint volume and maximal velocity exposures on eccentric hamstring strength in professional soccer players.pdf",
+      "citation": "Shah S, Collins K, Macgregor LJ. The Influence of Weekly Sprint Volume and Maximal Velocity Exposures on Eccentric Hamstring Strength in Professional Football Players. Sports. 2022;10(8):125.",
+      "year": 2022,
+      "doi": "10.3390/sports10080125",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "486",
+      "sourceFile": "Muscle activity and kinematics during three hamstring strengthening exercises compared to sprinting - A cross-sectional study.pdf",
+      "citation": "Jorge A, Lichtenstein E, Faude O, Roth R. Muscle activity and kinematics during three hamstring strengthening exercises compared to sprinting: A cross-sectional study. International Journal of Sports Physical Therapy. 2024;19(5):569-580.",
+      "year": 2024,
+      "doi": "10.26603/001c.116158",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "An international expert Delphi panel on hamstring injuries recommended individualized rehabilitation based on the athlete, sporting demands and injury type and severity. The panel also said match-play demands and capacity guide the rehabilitation end goal and return-to-sport timing.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 1,
+          "excerpt": "This consensus panel recommends individualised rehabilitation based on the athlete, sporting demands, involved muscle(s) and injury type and severity (89.8%)."
+        },
+        {
+          "libraryId": "1322",
+          "page": 1,
+          "excerpt": "Experts focus on the demands and capacity required for match play when deciding the rehabilitation end goal and timing of RTS (89.8%)."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The hamstring consensus panel agreed (98.3 percent) that return to sport should be a multidisciplinary process that involves all stakeholders. The authors, citing earlier work, also noted that the return-to-sport decision is a shared decision and that the clinician's role may be to give information about risk rather than strict criteria.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 6,
+          "excerpt": "RTS should be a multidisciplinary process that involves all stakeholders ideally."
+        },
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "It should be noted that a decision to RTS is a shared decision and the clinician’s role may be to provide information regarding risk rather than strict criteria to RTS"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The hamstring consensus panel agreed (93.3 percent) that completing a full unrestricted training session should be a return-to-sport criterion. The panel agreed less on the dosage of full sprinting.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 6,
+          "excerpt": "Completing full unrestricted training session should be a criterion for RTS."
+        },
+        {
+          "libraryId": "1322",
+          "page": 6,
+          "excerpt": "There was less agreement on the dosage of full sprinting."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The hamstring consensus clinicians recommended historical training and match-play GPS baseline data as a benchmark for return (83.3 percent agreement).",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "The clinicians also recommended using historical training and match play GPS baseline data as a benchmark (LOA 83.3%)."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The hamstring consensus panel ranked athlete confidence and apprehension highly among return-to-sport criteria. The authors also cautioned that some athletes show few symptoms until sprinting and may feel ready while still at risk of reinjury.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "Athlete confidence and apprehension ranked highly in criteria for RTS (LOA 98.6%)."
+        },
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "However, in HSI, some athletes may present with few symptoms until sprinting, or SSC activity and athletes may feel ready to RTS but are still at risk of reinjury."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "The hamstring consensus panel agreed (96.8 percent) that the whole rehabilitation process should be agreed within the multidisciplinary team, with the athlete engaged.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 4,
+          "excerpt": "The whole rehabilitation process should be agreed within the MDT and have athlete engagement."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "In 18 national or international sprinters (8 female, 10 male) with first-time hamstring strains, strength and flexibility tests of the injured leg exceeded 90 percent of the uninjured leg at 6 weeks. But only 2 sprinters judged themselves ready to run at maximal speed. The authors conclude that a 90 to 95 percent test level did not agree with the sprinters' own judgment. They note that their earlier paper reported the same finding.",
+      "evidence": [
+        {
+          "libraryId": "462",
+          "page": 2,
+          "excerpt": "Eighteen sprinters (8 female and 10 male; age range, 15-28 years; body mass, 53-84 kg; height, 1.59-1.82 m) competing on a national or international level were included."
+        },
+        {
+          "libraryId": "462",
+          "page": 9,
+          "excerpt": "After 6 weeks, the performance of the injured leg in strength and flexibility tests exceeded 90% of that of the uninjured leg, but only 2 sprinters considered themselves ready to run at maximal speed."
+        },
+        {
+          "libraryId": "462",
+          "page": 9,
+          "excerpt": "Thus, a 90% to 95% level of test performance, as often is recommended as a criterion for full return to sports, was not in agreement with the sprinters’ own judgment that they could return safely to maximal speed running."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "In a case series of 100 male professional and amateur soccer players after ACL reconstruction, final-stage on-field rehabilitation workloads reached about the level of published team-training values for several GPS metrics. Deceleration distance reached only 48 percent of team training. All metrics stayed lower than published match-play values, with deceleration distance at 26 percent. Most players had no pre-injury GPS data, so the comparison was with the literature, not with each player's own baseline.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 1,
+          "excerpt": "Typical external workload outputs in the final OFR stage aligned with team training demands for the total distance (TD) (106%), high-intensity distance (HID) (104%), peak speed (PS) (88%), acceleration distance (ACC) (110%), and deceleration distance (DEC) (48%),"
+        },
+        {
+          "libraryId": "705",
+          "page": 1,
+          "excerpt": "and deceleration distance (DEC) (48%), but they were lower compared with match play demands (TD: 44%; HID: 51%; PS: 82%; ACC: 63%; and DEC: 26%)."
+        },
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "we compared our OFR workload data with the available literature on soccer training and match demands"
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "The ACL soccer case-series authors concluded that completing all five on-field stages almost prepared players for team training, but workloads stayed low compared with match play. A single-player professional soccer ACL case report said nothing replaces competition for some high-pace movements such as cutting and decelerating.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 1,
+          "excerpt": "Completion of all five OFR stages almost prepared them for team training demands; however, workloads remain low compared to match play."
+        },
+        {
+          "libraryId": "396",
+          "page": 4,
+          "excerpt": "This highlights the specificity of match demands and confirms that nothing replaces competition when it comes to performing some specific movements at a high pace (e.g., cutting, decelerating, ball interactions)."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In a single-player professional soccer ACL reconstruction case report (hamstring graft), the authors, citing earlier work, said it is very important to progress running speeds and change-of-direction intensity safely, especially with a hamstring graft. They said wearable GPS and inertial data can monitor stride mechanics and step impulse asymmetry to guide phase progression.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "It is very important to progress safely with running speeds and intensity of changes of direction13, especially in the case of a hamstring graft as in the present case."
+        },
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "add invaluable sport-specific information to monitor stride mechanics and step impulse asymmetries throughout the rehabilitation process, that can be used to guide phase progression"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "In 58 professional male footballers, eccentric hamstring strength changed slightly less favorably in weeks with 7 to 8 sprint efforts above 90 percent of maximum velocity than in weeks with 0 to 2 or 5 to 6 efforts. The difference was about 0.11 to 0.12 percent. The study did not measure injury risk.",
+      "evidence": [
+        {
+          "libraryId": "683",
+          "page": 1,
+          "excerpt": "with significant differences occurring when comparing 7-8 sprint efforts with 0-2 efforts (0.11%, p = 0.03) and 5-6 efforts (0.12%, p = 0.03)."
+        },
+        {
+          "libraryId": "683",
+          "page": 1,
+          "excerpt": "Eccentric hamstring strength levels significantly decrease when 7-8 weekly sprint efforts are completed at >90% of maximum velocity."
+        },
+        {
+          "libraryId": "683",
+          "page": 12,
+          "excerpt": "Although it was established that eccentric hamstring strength is one of the risk factors in hamstring injury, this study did not directly measure injury risk."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "In the professional soccer ACL case report, the authors stressed that late return-to-sport conditioning phases, often seen as led by performance staff, need continuous and parallel multidisciplinary collaboration. They said daily work from physios, doctors and performance staff is compulsory.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "Finally, while these last conditioning phases of the return to sport process may be first seen as heavy performance staff-led (i.e., strength and conditioning, fitness coaches), we need to emphasize the continuous and parallel collaboration that is always required within the multidisciplinary team."
+        },
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "Collaboration and hand-in-hand daily work from all practitioners (i.e., physios, doctors, performance staff) are indeed compulsory for a successful return to sports program16."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In a laboratory study of eight male amateur athletes, three hamstring strengthening exercises (two hip-dominant exercises and the Nordic hamstring exercise) all reached peak activity at short hamstring muscle length. None came close to the elongation stress seen in treadmill running at 75 percent of maximal sprint speed.",
+      "evidence": [
+        {
+          "libraryId": "486",
+          "page": 2,
+          "excerpt": "All examined exercises demonstrated their peak activity at short hamstring muscle length."
+        },
+        {
+          "libraryId": "486",
+          "page": 8,
+          "excerpt": "As hypothesized, none of the exercises came close to elongation stress values during high-speed running."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "The ACL soccer case-series authors concluded that on-field rehabilitation helped preparation for team training but did not fully prepare players for full team training. They said further training, such as modified training, is needed before full team integration, and that players were underprepared for deceleration demands.",
+      "evidence": [
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "this study showed that OFR facilitates RTT preparation but does not fully prepare the players for the workload demands of full team training."
+        },
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "Only some metrics were restored with respect to team training, highlighting the need for further training (eg, modified training) before full integration with the team training practices and before RTC."
+        },
+        {
+          "libraryId": "705",
+          "page": 8,
+          "excerpt": "indicating that players are underprepared for the DEC demands of soccer after OFR."
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In the professional soccer ACL case report, the authors described the return-to-train phase as bringing the player into team sessions step by step while still managing the player's own load, often through partial training sessions.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "This includes progressively introducing the player into team sessions while still managing his own load - this often refers to “partial training sessions”"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The ACL case-report authors cite a survey of elite practitioners. In that survey, players trained in an adapted way, compared with the team, for several weeks at minimum after absences as long as an ACL injury.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 4,
+          "excerpt": "with player training in an adapted manner (in comparison to the team) for several weeks at minimum for injuries as long as that of an ACL"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "In the single-player ACL case report (hamstring graft), the team used hamstring strength benchmarks to gate running speed. Examples were above 70 percent isometric strength to run above 15 km/h, and above 90 percent eccentric strength for speeds close to maximum and maximal change of direction. The authors, citing earlier work, called hamstring strength an important but not unique criterion.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "Hamstring strength is believed to be an important (but not unique) criterion for speed progression14; we used isometric and eccentric benchmarks to guide the run-based metabolic conditioning programming (e.g., >70% isometric strength to run >15 km/h"
+        },
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": ">90% eccentric strength to reach speeds close to max and maximal change of direction intensities"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In the single-player ACL case report, a step impulse asymmetry seen after return to running came with right knee pain, and the player had to stop running for a few days.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 6,
+          "excerpt": "This asymmetry was associated with reported right knee pain and required the player to stop running for a few days."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "The hamstring consensus panel treated pain-free sprinting as crucial for return to sport, with volume, speed and intensity at or above competition levels. The panel also agreed (95.2 percent) that sprinting dose should approach game-level intensities and volumes.",
+      "evidence": [
+        {
+          "libraryId": "1322",
+          "page": 12,
+          "excerpt": "completion of full unrestricted training sessions was crucial (LOA 93.3%), as well as pain-­free sprinting (96.7%), with volume, speed and intensity at (and preferably beyond) competition levels."
+        },
+        {
+          "libraryId": "1322",
+          "page": 5,
+          "excerpt": "Sprinting dosage loads should approach game level intensities and volumes to reduce risk of recurrence on return to sport."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The injury type is not stated, so hamstring and ACL evidence was used as the closest available evidence for a lower-extremity injury in a sprinting and cutting field sport.",
+    "Pre-injury GPS baseline data are assumed to exist for the athlete."
+  ],
+  "coverageGaps": [
+    "No study of collegiate athletes in the final 7 to 10 days before unrestricted participation.",
+    "No tested progress, hold or regress decision rules for the move from modified to unrestricted team activity. The strength benchmarks come from one player's case.",
+    "Female data are limited to 8 sprinters in one small case series. There is no evidence for lower-extremity injuries other than hamstring strain and ACL reconstruction.",
+    "The sprint timing data around matches come from healthy elite players, not athletes returning from injury. No source tested staged exposure inside a congested collegiate schedule with limited practices."
+  ],
+  "leads": [
+    {
+      "libraryId": "630",
+      "citation": "Arede, J., Zhou, R., Singh, H., & Schöllhorn, W. I. (2025). Applying differential learning during rehabilitation after anterior cruciate ligament injury: A basketball single-case study. Healthcare, 13(24), 3247. https://doi.org/10.3390/healthcare13243247",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    },
+    {
+      "libraryId": "614",
+      "citation": "Maestroni L., Read P., Bishop C., Turner A. Strength and Power Training in Rehabilitation: Underpinning Principles and Practical Strategies to Return Athletes to High Performance. Sports Medicine. 2020;50(2):239-252. doi:10.1007/s40279-019-01195-6.",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "486",
+      "396",
+      "425",
+      "705",
+      "683",
+      "462",
+      "424",
+      "427",
+      "473",
+      "212",
+      "1225",
+      "1322",
+      "420",
+      "152"
+    ],
+    "claimsProposed": 20,
+    "claimsRemoved": 1,
+    "notes": [
+      "Removed unverifiable excerpt for C11 (library 212, page 9).",
+      "Removed unverifiable excerpt for C11 (library 212, page 9).",
+      "Removed claim C11: 2 of 3 excerpts could not be verified.",
+      "Dropped unverified claim references from evidenceTension.",
+      "Dropped unverified claim references from limitations[0].",
+      "Dropped unverified claim references from limitations[1].",
+      "Dropped unverified claim references from whatCouldChange[1].",
+      "Dropped unverified claim references from actions[3].",
+      "Dropped unverified claim references from guardrails[1]."
+    ]
+  }
+}

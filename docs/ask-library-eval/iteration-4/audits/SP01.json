@@ -1,0 +1,160 @@
+{
+  "questionId": "SP01",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Abstract and results p5 match: perceived fatigue 'persisted for 48 h after STR ... and SPR ... and 24 h after JUMP'. Table 2 confirms iMVC at 48 h was 637/691, 644/693 and 650/693 N (about 8, 7 and 6% down); twitch force was 5-6% lower at 48 h (p8)."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Matches p8 'some support to the assertion that ... maximal intent should be separated by at least 48 h if peak performance is a priority'."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "STR was 10 x 5 back squats at 80% 1RM (abstract); ~45 min incl. warm-up (p3); applicability 'questionable' for lower-volume training (p9)."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Refresh session (3 x 5 squats at 80% 1RM, 3 x 5 jump squats, 3 x 30 m sprints) was given after final measures and not evaluated (p4); the maintenance statement is cited background (refs 20,21)."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Abstract result quoted accurately; inclusion p4 is 'healthy adult population aged 18-40', and tables show mixed backgrounds."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "p13 text matches, including the population caveat and 'unknown if similar findings would be observed in team-sport athletes'."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Conclusion p18 matches; the dose is explicitly a same-day 4-6 h recommendation, which the claim keeps."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Verbatim future-research statement p18."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p5 matches; the review adds that volume dose-response on fatigue 'has not been explicitly explored', consistent with the brief's gaps."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "p5: 'a low VL (~10-20%) is recommended as a set completion threshold ... reducing recovery time and stress in the following 24-48 hours'."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Abstract p1 and methods p3 match (26 trained men, 75% 1RM, 24 reps, 240 s rest; ROF within 5 min of each exercise)."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p7: n = 7 used isometrics during fixture congestion and the day after a fixture; micro-dose quote is from one practitioner."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Verbatim p1."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p2 introduction cites ref [4]; the claim correctly labels it background, not a finding."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p4 matches; the failure/recovery statement cites ref 104 and the claim says so."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p4 exclusion criterion quoted accurately; 'no data on multi-day windows' is a fair inference from the 1-12 h scope."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Verbatim p4."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p8 suggestion and the 'interpreted with caution' warning both present."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Excerpt is the reference-list title (p20), but Table p9 confirms Woolstenhulme [36] is an included study of 18 Division 1 female basketball players tested 6 h later with no change."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p8 matches; the 1-4 week detraining point is the authors' citation of refs 24-28."
+    },
+    {
+      "claimId": "C21",
+      "rating": "minor",
+      "note": "Quote p5 is accurate, but the source does not name the practitioner's sport ('soccer' is inferred from 'pitch'/'lads'), and the condition also involves positions that miss top-end sprinting."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "Verbatim p5 example (2-4 x 5 at 85% 1RM, stop at RPE 7 or RIR 3)."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "p5: research 'primarily focuses on recreational and powerlifting trainees ... This scarcity of data limits the confidence'."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "Verbatim p2 participant description."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "Limitation p7 and conflict-of-interest statement p8 ('Dello Iacono and Watson declare conflict of interest')."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "'stop well short of failure' is slightly stronger than the narrative review's 'avoiding failure' (its example is RPE 7/RIR 3); does not change practice materially."
+    },
+    {
+      "location": "actions",
+      "severity": "minor",
+      "note": "At Limited the brief labels Option A/B (allowed) but also gives directives ('Do not train to failure', 'Do not use the ~45-minute sessions as a model'); these are cited or labeled professional judgment and select no preferred course, so acceptable."
+    },
+    {
+      "location": "leads",
+      "severity": "minor",
+      "note": "Both keyword leads (inter-limb asymmetry in soccer; ACL single-case) are irrelevant to pre-competition session design and add noise."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right: no source tests a session 48 h before competition; evidence is indirect (high-volume lab study, same-day priming review, narrative review). recommendedDirection is null as required.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Gives a coach the usable constraints (low volume, high intent, avoid failure, VL 10-20% or RPE stop) while being clear that the 4-6 h priming dose and the 48 h fatigue data do not transfer directly. Long but honest about directness; the irrelevant leads are a small distraction.",
+  "suggestedDrafterFixes": [
+    "Do not add sport or role labels to a quoted participant unless the source assigns them.",
+    "Filter keyword leads for topical relevance before listing them, or omit leads when none are on topic.",
+    "Keep qualitative wording at source strength ('avoid failure', not 'well short of failure') unless a cited example sets the margin."
+  ]
+}

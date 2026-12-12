@@ -1,0 +1,149 @@
+{
+  "questionId": "SP02",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Abstract p1 matches, including 'observational study design precludes the examination of causal relationships'. Context p8: 97% of player-sequences had no >95% MSS exposure, so the zero-injury D-2 cell is small (<80 sequences); the claim does not overstate but does not say this."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Abstract p1: '18%, 45% and 72% of turnarounds with > 85% runs for 3, 5 and 7-turnarounds'."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "Abstract p1 and p2: 24 outfield players, reserve squad of a Spanish La Liga club; higher load 'particularly at TD and HMLD'."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p2: 'only analysed training weeks where players had six days between successive matches'."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Abstract p1 figures (72 practitioners, 88%, 82%) match."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "p6: adaptation at 24-48 h 'dependent on ... match completion (\"reduce loads on players who completed the full game\")'; squad rotation cited as a reason for no change."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Verbatim p5 result."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "p10 future-research paragraph; the claim correctly marks it as untested."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p3 describes partial training sessions complemented by tailored gym, HIIT, pitch or recovery work in the late phases."
+    },
+    {
+      "claimId": "C10",
+      "rating": "minor",
+      "note": "p11 text matches and the non-causal caveat is kept, but the source also calls this finding 'preliminary' because the exposure adjustment 'exaggerates football exposure' for early subsequent injuries (p8, p11); that caveat is dropped."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Verbatim p8."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "Abstract p1 matches (72% return based on fatigue markers; mixed responses on conditioning for ET)."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Verbatim p3."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p8-9: 'With not enough time between matches, the emphasis is put on recovery'; D-2 exposures 'may only concern subs for 3- to 5-d turnarounds'; D-2 is D+1 in a 3-d turnaround. Correctly labeled interpretation."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p2 and p8: MD+1R for >60 min, MD+1C for <60 min 'in an attempt to replicate loading during an official match'."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p8: 'the present results reveal that this session does not seem to provide sufficient overload to develop HSR and SPR capabilities'."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "p9 suggestion quoted accurately and labeled as untested."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p5 result (p < 0.01) and p3 inclusion rule (>=60% of 11 conference games) match. The source's subgroup comparison is group-level over the recorded sessions (32 practices, 11 games), and starters had higher yards per minute; the claim omits that but does not misstate it."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Abstract p1 figures match (49 practitioners, 68%)."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p14: 'if replicable ... If an early return must be attempted match playing time should be limited to the strict minimum'."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Abstract p2 verbatim."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p3: hamstring graft case; '>70% isometric strength to run >15 km/h'. Presented as what the case staff did, not a criterion for others."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "p8: 'HSR and SPR weekly accumulation was double for the 90-min vs the 0-min group'."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "The option rests on a zero-injury cell that the source shows was small (most player-sequences had no >95% exposure); the brief says 'association, not cause' and 'rare', but not that the zero count comes from few exposures."
+    },
+    {
+      "location": "actions[0]",
+      "severity": "minor",
+      "note": "'60 or fewer' / 'above 60' slightly restates the source's '<60 min' / '>60 min' groups; immaterial."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Transfers extra-time survey practices to high-minute athletes in ordinary short turnarounds; the brief labels them reported practice after extra-time matches, which is adequate."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: no source tests subgroup dosing in a 72-96 h turnaround; evidence is observational, survey, one case report and one D-II team with 6-day weeks. recommendedDirection is null and actions are framed as options.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Lays out one option per subgroup (top-up for low-minute, reduced volume for high-minute, partial sessions inside the medical plan for returning) with honest transfer caveats and clinician-held clearance. It has no evidence on strength dosing with limited weight-room access and says so.",
+  "suggestedDrafterFixes": [
+    "When a finding rests on a zero-event or small cell, state the denominator or say the cell was small.",
+    "Carry forward a source's own 'preliminary' or measurement-artifact caveat with the finding it qualifies."
+  ]
+}

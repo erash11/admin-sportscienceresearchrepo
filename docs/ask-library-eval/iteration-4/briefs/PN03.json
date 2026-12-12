@@ -1,0 +1,1057 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-PN03",
+  "requestId": "ATL-R-20261009-PN03",
+  "version": 1,
+  "createdAt": "2026-12-12T15:57:08.207Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "During a seven-day travel period with two competitions, limited food access, and athletes with different playing-time demands, how should performance nutrition prioritize and individualize fueling, hydration, recovery, and supplement decisions while protecting sleep and gastrointestinal tolerance?",
+  "decisionContext": {
+    "population": "Collegiate roster with high-minute, low-minute, and returning athletes",
+    "sport": "Traveling team sport",
+    "phase": "Two competitions within seven days",
+    "outcome": "Create an operational nutrition plan that supports readiness across subgroups",
+    "constraints": "Fixed travel and hotel meals; limited refrigeration; variable minutes and sweat response; supplement and clinical decisions require appropriate review"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Expert consensus and narrative reviews agree on a food-first plan, planned travel food, high carbohydrate between close competitions, and fluid replaced from measured loss. No source tests how to fuel high-minute and low-minute players differently. The direct data are small: two Australian Football forwards and one 120-minute soccer study. Sources disagree on whether to scale carbohydrate down for lighter loads, and the context does not settle this. Sleep-nutrition evidence is inconclusive and comes mostly from non-athletes. No source studies collegiate athletes on a seven-day, two-competition road trip.",
+    "dimensions": {
+      "sourceReview": "Most sources are expert consensus (the UEFA statement rates itself as level 5, expert opinion) and narrative reviews. One systematic review and meta-analysis rests mostly on older laboratory studies, and its pooled hydration result was not significant. Direct data are small: a 2-player Australian Football case study and one 120-minute soccer study in 20 competitive male players. A review reports the rugby league tart cherry crossover study secondhand.",
+      "directness": "Advice on travel catering, carbohydrate between games and rehydration is fairly direct. No source compares high-minute with low-minute players. The 2-player study compared two forwards who both played long minutes. The soccer study looked at extra time, not bench roles. Sleep advice comes mostly from studies in healthy adults or poor sleepers.",
+      "consistency": "Sources agree on food first, planned travel food, high carbohydrate between close games, and fluid replacement. They differ on two points: whether to cut carbohydrate for lighter loads or keep it high for all players, and which evening carbohydrate meal is best for sleep. On tart cherry, two sources found no support in football or rugby league.",
+      "transferability": "Most populations are professional or elite male soccer, rugby league, Australian Football, power-sport and track athletes. The soccer extra-time players were about 21 years old but were not collegiate. Some carbohydrate figures are body-mass based for 80 to 120 kg rugby league players."
+    }
+  },
+  "bottomLine": {
+    "text": "The evidence supports a food-first plan with planned travel food, high carbohydrate between close competitions, and fluid replaced from measured loss. No source tests how to scale fuel by playing minutes, so any tiers are professional judgment. Treat sleep foods and recovery supplements as unproven options that need review.",
+    "claimIds": [
+      "C1",
+      "C4",
+      "C5",
+      "C33",
+      "C19",
+      "C38",
+      "C24",
+      "C27"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: plan the food supply before travel",
+      "text": "Check hotel and venue catering against a checklist. The checklist covers buffet eating, food and water hygiene, and food between the three main meals. Locate stores near the hotel, and bring key foods when practical. Pack convenient non-perishable food for after competition. Sports foods can supply carbohydrate when appetite is low or when food must come from away from home. Keep travel food in chilled containers where possible, and check how long hot and cold food stays held. Professional judgment (not tested by the cited evidence): limited refrigeration favors shelf-stable items.",
+      "claimIds": [
+        "C4",
+        "C5",
+        "C6",
+        "C37",
+        "C45",
+        "C3"
+      ]
+    },
+    {
+      "title": "Option: keep carbohydrate high around both competitions, then scale by load",
+      "text": "For congested fixtures, expert guidance is 6 to 8 g/kg/day of carbohydrate for the 48 to 72 hours between games. Players often eat closer to 4 g/kg/day. Soccer guidance for the pre-match meal is 1 to 3 g/kg, 3 to 4 hours before kick-off. After the match, it is about 1 g/kg/hour for 4 hours. A rugby league review gives 1 to 4 g/kg carbohydrate plus about 0.25 g/kg protein, 1 to 4 hours before play. After play, it gives 1.0 to 1.5 g/kg carbohydrate plus 0.25 to 0.55 g/kg protein, 0 to 2 hours after. One review advises less carbohydrate for lighter training loads. A rugby league review suggests individual needs may stay high all season. Professional judgment (not tested by the cited evidence): use the higher end for high-minute athletes, and scale low-minute athletes to their actual training and play load.",
+      "claimIds": [
+        "C33",
+        "C34",
+        "C36",
+        "C10",
+        "C12",
+        "C13",
+        "C52"
+      ]
+    },
+    {
+      "title": "Option: fuel during play for athletes who play long minutes",
+      "text": "The UEFA group cites earlier studies that found benefit from about 30 to 60 g of carbohydrate per hour in simulated football. A power-athlete review gives the same range for very intense exercise or exercise of 1 to 2 hours. In one 2-player case, the player who took 88 g of carbohydrate during play used less glycogen. He also played fewer minutes. Professional judgment (not tested by the cited evidence): put in-game fuel first for high-minute athletes.",
+      "claimIds": [
+        "C35",
+        "C15",
+        "C14"
+      ]
+    },
+    {
+      "title": "Option: protect gut tolerance",
+      "text": "Practice competition foods and fluid plans in training and minor matches first. Keep pre-competition meals lower in protein, fat and fiber. A rugby league review cites a study in trained cyclists after exhausting exercise. In it, sucrose caused less upper gut distress than glucose. Sucrose is a carbohydrate that uses more than one gut absorption route.",
+      "claimIds": [
+        "C41",
+        "C6",
+        "C7",
+        "C8",
+        "C11"
+      ]
+    },
+    {
+      "title": "Option: rehydrate from measured loss",
+      "text": "Sweat rate and sweat sodium vary a lot between players. With more than 12 hours before the next session, normal eating and drinking usually restores fluid balance. If the next session is less than 4 hours away, one review advises replacing 100% to 150% of the fluid lost. Spread it out and take it with sodium. In one soccer study, sweat rate was 26% higher in extra time than in normal time. So athletes who play longer may lose more.",
+      "claimIds": [
+        "C40",
+        "C38",
+        "C19",
+        "C50",
+        "C21"
+      ]
+    },
+    {
+      "title": "Option: protect sleep",
+      "text": "If caffeine is needed, one review advises no more than 100 mg and none in the 4 hours before bed. During travel, treat caffeine as a sleep question, not a hydration question. A team-sport sleep review suggests a high glycemic index meal after evening training or competition may help sleep. Eat it at least 2 hours before bed. Evidence on evening carbohydrate and sleep is inconclusive, so test it per athlete.",
+      "claimIds": [
+        "C22",
+        "C46",
+        "C47",
+        "C48",
+        "C24",
+        "C23"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Hydration",
+      "text": "Get a euhydrated baseline (normal hydration). Use morning weight after the first urine void, over at least 3 days. Then track 24-hour body mass change, together with thirst, how often athletes urinate, and urine color. Sweat losses differ between players, so compare each athlete to their own baseline.",
+      "claimIds": [
+        "C20",
+        "C40"
+      ]
+    },
+    {
+      "label": "Gut and food intake",
+      "text": "Professional judgment (not tested by the cited evidence): log gut symptoms and missed meals after each competition. Change foods for athletes who report distress.",
+      "claimIds": [
+        "C41",
+        "C8"
+      ]
+    },
+    {
+      "label": "Sleep",
+      "text": "Professional judgment (not tested by the cited evidence): record caffeine time and the evening meal for each athlete, and compare them with reported sleep. The sleep-nutrition evidence is inconclusive.",
+      "claimIds": [
+        "C24",
+        "C30"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Giving supplements to a whole team needs extreme caution by everyone involved. Expert groups accept only supplements that pass a risk-benefit review. Athletes should use only supplements that the sports nutritionist or team doctor provides or approves. Professional judgment (not tested by the cited evidence): Athletic Medicine and a registered dietitian make this decision.",
+      "claimIds": [
+        "C2",
+        "C3",
+        "C43",
+        "C31"
+      ]
+    },
+    {
+      "text": "Melatonin has sourcing and side-effect concerns. A medical doctor should oversee any pharmacological sleep aid. Sleep hygiene comes first.",
+      "claimIds": [
+        "C32",
+        "C42"
+      ]
+    },
+    {
+      "text": "A supplement review endorses an earlier review's conclusion on probiotics. Probiotics may help athletes prone to gut problems, but only modestly. They must start well before competition, and they are not yet recommended with confidence. Professional judgment (not tested by the cited evidence): do not start them on the trip without clinical review.",
+      "claimIds": [
+        "C26"
+      ]
+    },
+    {
+      "text": "Do not plan tart cherry juice as a recovery aid for this trip. The UEFA group says the evidence does not support it in football. A cited rugby league study found no effect over two matches. A consensus group does not endorse it for athletes.",
+      "claimIds": [
+        "C28",
+        "C53",
+        "C27"
+      ]
+    },
+    {
+      "text": "The gram-per-kilogram figures come from professional soccer, rugby league, Australian Football and power-athlete sources. They are reference ranges, not prescriptions for this roster.",
+      "claimIds": [
+        "C9",
+        "C10",
+        "C33",
+        "C8",
+        "C15"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "No source compares high-minute and low-minute players. The 2-player Australian Football study compared two forwards. Both loaded carbohydrate first, and both played long minutes (115 and 98). The player who used less glycogen also took 88 g of carbohydrate during play.",
+      "claimIds": [
+        "C14"
+      ]
+    },
+    {
+      "text": "The soccer study tested 120 minutes of play. It did not test bench or low-minute roles.",
+      "claimIds": [
+        "C21"
+      ]
+    },
+    {
+      "text": "Most fueling and travel guidance comes from narrative reviews and expert opinion in professional or elite athletes, not collegiate rosters.",
+      "claimIds": [
+        "C1",
+        "C49",
+        "C4",
+        "C9",
+        "C13"
+      ]
+    },
+    {
+      "text": "The hydration-glycogen review relies on older laboratory studies. Its pooled hydration result was not significant, and its included studies disagree.",
+      "claimIds": [
+        "C16",
+        "C18"
+      ]
+    },
+    {
+      "text": "Evidence on sleep foods comes mostly from small studies in non-athletes. The two sleep reviews cite the same exercise studies, so they are not independent support.",
+      "claimIds": [
+        "C24",
+        "C25",
+        "C48"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Studies in athletes after evening competition could show which evening carbohydrate meal best supports both refueling and sleep.",
+      "claimIds": [
+        "C24",
+        "C47",
+        "C25"
+      ]
+    },
+    {
+      "text": "A study that compares fueling plans for high-minute and low-minute players on the same team in a congested week could test the tiered approach.",
+      "claimIds": [
+        "C13",
+        "C14",
+        "C33"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "One review states that low glycemic index food before bed helps sleep. But it cites the same exercise studies that another review reports as favoring a high glycemic index meal after evening exercise. A hydration review concludes that poor rehydration may raise glycogen use in the next session. But its own pooled result was not significant, and one included study found that glycogen refill was not impaired over 15 hours. One review suggests less carbohydrate for lighter loads. A rugby league review suggests that needs stay high all season.",
+    "claimIds": [
+      "C25",
+      "C48",
+      "C47",
+      "C18",
+      "C12",
+      "C13"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "730",
+      "sourceFile": "UEFA expert group statement on nutrition in elite football - Current evidence to inform practical recommendations and guide future research.pdf",
+      "citation": "Collins J, Maughan RJ, Gleeson M, Bilsborough J, Jeukendrup A, Morton JP, et al. UEFA Expert Group Statement on Nutrition in Elite Football: Current Evidence to Inform Practical Recommendations and Guide Future Research. British Journal of Sports Medicine. 2021;55:416-442.",
+      "year": 2021,
+      "doi": "10.1136/bjsports-2019-101961",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1695",
+      "sourceFile": "Swifter higher stronger - What's on the menu.pdf",
+      "citation": "Burke LM, Hawley JA. Swifter, higher, stronger: What's on the menu? Science. 2018;362(6416):781-787.",
+      "year": 2018,
+      "doi": "10.1126/science.aau2093",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1398",
+      "sourceFile": "Nutrition for Travel- from Jetlag to Catering.pdf",
+      "citation": "Halson SL, Burke LM, Pearce J. Nutrition for Travel- from Jetlag to Catering. International Journal of Sport Nutrition and Exercise Metabolism. 2018.",
+      "year": 2018,
+      "doi": "10.1123/ijsnem.2018-0278",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1967",
+      "sourceFile": "Nutritional considerations for the power athlete.pdf",
+      "citation": "Payne J, Welshans M, Seeland S, Nielsen M. Nutritional Considerations for the Power Athlete. Current Sports Medicine Reports. 2022;21(7):224-231.",
+      "year": 2022,
+      "doi": "10.1249/jsr.0000000000000975",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "729",
+      "sourceFile": "Inside the belly of a Beast - Individualizing nutrition for young professional male Rugby League players - A review.pdf",
+      "citation": "Kelly VG, Oliver LS, Bowtell J, Jenkins DG. Inside the Belly of a Beast: Individualizing Nutrition for Young, Professional Male Rugby League Players: A Review. International Journal of Sport Nutrition and Exercise Metabolism. 2020.",
+      "year": 2020,
+      "doi": "10.1123/ijsnem.2019-0321",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "401",
+      "sourceFile": "Muscle Glycogen Utilization During an Australian Rules Football Game.pdf",
+      "citation": "Routledge, H. E., Leckey, J. J., Lee, M. J., Garnham, A., Graham, S., Burgess, D., Burke, L. M., Erskine, R. M., Close, G. L., & Morton, J. P. (2018). Muscle glycogen utilization during an Australian Rules football game. International Journal of Sports Physiology and Performance.",
+      "year": 2018,
+      "doi": "10.1123/ijspp.2018-0106",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "562",
+      "sourceFile": "Hydration, hyperthermia, glycogen, and recovery - Crucial factors in exercise performance - A systematic review and meta-analysis.pdf",
+      "citation": "López-Torres O, Rodríguez-Longobardo C, Escribano-Tabernero R, Fernández-Elías VE. Hydration, Hyperthermia, Glycogen, and Recovery: Crucial Factors in Exercise Performance—A Systematic Review and Meta-analysis. Nutrients. 2023;15(20):4442.",
+      "year": 2023,
+      "doi": "10.3390/nu15204442",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1199",
+      "sourceFile": "Extended match time exacerbates fatigue and impacts physiological responses in male soccer players.pdf",
+      "citation": "Mohr M, Ermidis G, Jamustas AZ, Vigh-Larsen J, Poulios A, Draganidis D, et al. Extended Match Time Exacerbates Fatigue and Impacts Physiological Responses in Male Soccer Players. Med Sci Sports Exerc. 2022.",
+      "year": 2022,
+      "doi": "10.1249/MSS.0000000000003021",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1932",
+      "sourceFile": "Managing Fatigue in Team Sports - A Brief Review of Concurrent Training Effects Within the Microcycle.pdf",
+      "citation": "Grammenou M, Nulty CD. Managing Fatigue in Team Sports: A Brief Review of Concurrent Training Effects Within the Microcycle. Strength and Conditioning Journal. 2025;47(5):589-600.",
+      "year": 2025,
+      "doi": "10.1519/ssc.0000000000000903",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1394",
+      "sourceFile": "Nutritional interventions to improve sleep in team sport athletes - A narrative review.pdf",
+      "citation": "Gratwicke M, Miles KH, Pyne DB, Pumpa KL, Clark B. Nutritional Interventions to Improve Sleep in Team-Sport Athletes: A Narrative Review. Nutrients. 2021;13:1586.",
+      "year": 2021,
+      "doi": "10.3390/nu13051586",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1266",
+      "sourceFile": "Improving sleep quality to enhance athletic activity - The role of nutrition and supplementation - A mini-short review.pdf",
+      "citation": "Fusi J, Scarfò G, Di Silvestro R, Franzoni F. Improving Sleep Quality to Enhance Athletic Activity, the Role of Nutrition and Supplementation: A Mini-Short Review. Nutrients. 2025;17:1779.",
+      "year": 2025,
+      "doi": "10.3390/nu17111779",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1038",
+      "sourceFile": "Dietary Supplements for Health,                        Adaptation, and Recovery in Athletes.pdf",
+      "citation": "Rawson ES, Miles MP, Larson-Meyer DE. Dietary Supplements for Health, Adaptation, and Recovery in Athletes. Int J Sport Nutr Exerc Metab. 2018.",
+      "year": 2018,
+      "doi": "10.1123/ijsnem.2017-0340",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "The UEFA expert group states that a food-first approach is fundamental, applied within what is practical and feasible in the football setting.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 1,
+          "excerpt": "a ’food first’ philosophy (ie, food over supplements), is fundamental to ensure effective player support. This requires relevant scientific evidence to be applied according to the constraints of what is practical and feasible in the football setting."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The UEFA expert group warns that if the nutritionist or doctor decides to give supplements to a whole team, everyone involved must take extreme caution.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 16,
+          "excerpt": "where it may be decided by the sports nutritionist or doctor that supplements should be given to a whole team (either the same mix or a different combination per player), extreme caution must be taken by everyone involved."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "A narrative review reports that expert groups accept supplements that pass a risk-benefit analysis. It adds that sports foods supply energy or nutrients when everyday foods are impractical.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "now pragmatically accept the use of supplements passing a risk-benefit analysis as being safe, effective, legal, and appropriate to an athlete’s age and maturation in their sport."
+        },
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "sports foods providing energy or nutrients when it is impractical to consume everyday foods (e.g., sports drinks and protein supplements)"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "A travel nutrition review lists three checklist items: buffet management, protocols for food, water and personal hygiene, and nutritional support between the three main meals.",
+      "evidence": [
+        {
+          "libraryId": "1398",
+          "page": 3,
+          "excerpt": "Management of buffet-style eating, destination-appropriate protocols around food/water and personal hygiene, and arrangement of special food needs including access to appropriate nutritional support between the traditional “3 meals a day” schedule should be part of the checklist."
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The same review notes that catering arrangements sometimes fail to cover the between-meal needs of high-energy athletes. It advises locating stores and bringing key foods when practical.",
+      "evidence": [
+        {
+          "libraryId": "1398",
+          "page": 16,
+          "excerpt": "this is especially noticed when allocations do not cover the between-meals needs of athletes with high-energy requirements or goals of nutrition support around training/competition sessions."
+        },
+        {
+          "libraryId": "1398",
+          "page": 24,
+          "excerpt": "Locate supermarkets and fresh food stores to supplement organized catering. Bring additional food supplies (key foods or missing items) with the team if permissible/practical."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "A power-athlete review advises using practice sessions to find the foods each athlete digests most easily. It also advises packing non-perishable food for travel to make sure post-competition fuel is available.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 3,
+          "excerpt": "it is important to use practice sessions to determine which foods are the most easily digested by each individual athlete so there is confidence in food choices leading up to a competition."
+        },
+        {
+          "libraryId": "1967",
+          "page": 3,
+          "excerpt": "When traveling, packing convenient and nonperishable food items from home can help ensure that suitable postcompetition fuel is available."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "A narrative review advises using some training sessions to practice competition fluid and carbohydrate plans and to train the gut to tolerate them.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "Some training sessions should develop competition fluid and CHO intake plans, incorporating practice of event-specific behaviors as well as training the gut function needed to tolerate and deliver these nutrients into the bloodstream."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "A power-athlete review advises pre-exercise meals 1 to 6 hours before competition that are high in carbohydrate (1 to 4 g/kg) and lower in protein, fat and fiber. It notes that intake timing affects gut distress.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Preworkout meals should be high in carbohydrate (1 to 4 g·kg−1 BW), lower in protein, fat, and fiber. Preworkout meals should be consumed 1 to 6 h prior to competition (5)."
+        },
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Timing of macronutrient intake is crucial to augment performance, reduce gastrointestinal (GI) distress, and optimize muscle protein synthesis."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "A review of young professional male rugby league players says the data may not support sport-specific advice. It suggests about 6 to 8 g/kg/day carbohydrate and 1.6 to 2.6 g/kg/day protein.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 1,
+          "excerpt": "Although there may not be enough data to provide RL-speciﬁc recommendations, the available data suggest that players may require approximately 6-8 g·kg−1·day−1 carbohydrate, 1.6-2.6 g·kg−1·day−1 protein"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "For 80 to 120 kg rugby league players, the review suggests 1 to 4 g/kg carbohydrate plus about 0.25 g/kg protein 1 to 4 hours before play. After play, it suggests about 1.0 to 1.5 g/kg carbohydrate plus 0.25 to 0.55 g/kg protein 0 to 2 hours after.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 1,
+          "excerpt": "Competition nutrition should maximize glycogen availability by consuming 1-4 g/kg carbohydrate (∼80-320 g) plus 0.25 g/kg (∼20-30 g) protein, 1-4 hr preexercise for 80-120 kg players."
+        },
+        {
+          "libraryId": "729",
+          "page": 1,
+          "excerpt": "Carbohydrate intakes of approximately 80-180 g (1.0-1.5 g/kg) plus 20-67 g protein (0.25-0.55 g/kg) 0-2 hr postexercise will optimize glycogen resynthesis and muscle protein synthesis."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "The rugby league review cites an earlier study in trained cyclists. After glycogen-depleting exercise, 1.5 g/kg sucrose caused lower upper gut distress ratings than glucose.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 10,
+          "excerpt": "Following glycogen-depleting exercise, trained cyclists presented lower subjective ratings of upper gastrointestinal distress after consuming 1.5 g/kg of sucrose, a multiple-transportable CHO source, than with glucose ingestion (Fuchs et al., 2016)."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "A narrative review recommends high carbohydrate availability for high-intensity or high-quality training sessions. It says carbohydrate can be reduced for lighter training loads.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "For highintensity or high-quality training sessions, high endogenous and exogenous CHO availability is recommended"
+        },
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "CHO intake can be reduced for lighter training loads (2, 29)"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The rugby league review suggests that individualization may supersede periodization, because players need constantly high energy, carbohydrate and protein intakes during the season.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 13,
+          "excerpt": "Individualization may supersede periodization, per se, given that during an RL season, players require constantly high intakes of energy, CHO, and protein"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "Two elite male Australian Football forwards first loaded carbohydrate. Player A played 115 minutes and Player B played 98 minutes. Muscle glycogen fell 66% in Player A and 24% in Player B. The authors list several possible reasons for the difference, including duration and distance. They also note that Player B consumed 88 g of carbohydrate during play.",
+      "evidence": [
+        {
+          "libraryId": "401",
+          "page": 1,
+          "excerpt": "After a 24-h CHO-loading protocol of 8 and 2 g/kg in the prematch meal, 2 elite male forward players had biopsies sampled from m. vastus lateralis before and after participation in a South Australian Football League game."
+        },
+        {
+          "libraryId": "401",
+          "page": 1,
+          "excerpt": "Player A completed more minutes on the ground (115 vs 98 min) and covered greater total distance (12.2 vs 11.2 km) than player B"
+        },
+        {
+          "libraryId": "401",
+          "page": 1,
+          "excerpt": "Muscle glycogen decreased by 66% in player A (pre: 656 mmol/kg dry weight [dw], post: 223 mmol/kg dw) and 24% in player B (pre: 544 mmol/kg dw, post: 416 mmol/kg dw)."
+        },
+        {
+          "libraryId": "401",
+          "page": 2,
+          "excerpt": "While such interindividual variation in glycogen use may be due to differences in total distance covered, duration, prematch muscle glycogen concentrations,11 training status, and muscle oxidative capacity,12 it is noteworthy that Player B also consumed an additional 88 g of CHO during match play."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "A power-athlete review, summarizing earlier studies, reports that 30 to 60 g carbohydrate per hour provides adequate energy for exercise that is very intense or that lasts 1 to 2 hours.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Studies have consistently shown that for exercise that is very intense and/or lasting between 1 and 2 h, a carbohydrate intake of 30 to 60 g h−1 provides adequate energy"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In its introduction, a systematic review cites earlier work. That work reports that with 1 to 1.2 g/kg/h carbohydrate, about 40% of glycogen can be restored in the first hour and about 75% within 4 to 5 hours after exercise.",
+      "evidence": [
+        {
+          "libraryId": "562",
+          "page": 2,
+          "excerpt": "If sufficient carbohydrates (CHO) are ingested (i.e., 1-1.2 g/kg/h), 40% of glycogen levels can be restored within the first hour of recovery [17,18] and around 75% within 4-5 h postexercise [19]."
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The review reports one included study (Neufer et al.) that found glycogen resynthesis was not impaired, despite reduced water content over the first 15 hours of recovery.",
+      "evidence": [
+        {
+          "libraryId": "562",
+          "page": 13,
+          "excerpt": "Neufer et al. [20] concluded that despite reduced water content during the first 15 h of recovery, muscle glycogen resynthesis is not impaired."
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "A power-athlete review says sweat losses generally need 100% to 150% fluid replacement, especially when recovery before the next bout is less than 4 hours. It says that when recovery is more than 12 hours, free food and fluid intake can restore balance.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "Body mass losses related to sweat generally require 100% to 150% of calculated fluid losses due to fluid bolus-initiated diuresis, especially during times where recovery time is limited before the next exercise bout (less than 4 h)."
+        },
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "However, when recovery time is more than 12 h, balance can be achieved by ad libitum food and fluid consumption (9)."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "The same review describes a hydration check. First, take morning weight after the first urine void over at least 3 days. Then track 24-hour body mass change, with thirst, void frequency and urine color.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Determining average euhydrated weight can be done by measuring weight in the morning after initial urine void over a period of at least 3 d."
+        },
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Calculating body mass change compared to these euhydrated values over the course of 24 h can help monitor hydration status throughout the day in addition to the personal cues of thirst, void frequency, and urine color (9)."
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "In 20 competitive male soccer players in a 120-minute game, total sweat loss was about 2.0 L after normal time and nearly 3.5 L by the end of extra time. The sweat rate was 26% higher in extra time than in normal time.",
+      "evidence": [
+        {
+          "libraryId": "1199",
+          "page": 24,
+          "excerpt": "The total sweat rate was 2.04±0.57 L during normal time, which is within the range usually observed in other studies at moderately high temperature (30)"
+        },
+        {
+          "libraryId": "1199",
+          "page": 24,
+          "excerpt": "rose to nearly 3.5 L during extra time, resulting in a 26% higher sweat rate in extra time compared to normal time."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "A team-sport review, citing a caffeine dose and timing trial, gives advice for when caffeine is necessary. It recommends no more than 100 mg, and none for at least 4 hours before bedtime.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 8,
+          "excerpt": "If caffeine consumption is necessary, it is recommended to limit intake to no more than 100 mg and avoid it within a minimum of 4 hours before bedtime (34)."
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "A travel nutrition review suggests that intake before sleep may influence sleep architecture, with carbohydrate composition and meal timing among the important variables. It states that the information is not sufficient for clear recommendations.",
+      "evidence": [
+        {
+          "libraryId": "1398",
+          "page": 9,
+          "excerpt": "Such results suggest that dietary intake prior to sleep has the potential to influence sleep architecture, with CHO composition and timing of meal intake being among the important variables."
+        },
+        {
+          "libraryId": "1398",
+          "page": 9,
+          "excerpt": "Insufficient information currently prevents clear recommendations regarding meal composition and sleep"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "A review of sleep nutrition in team-sport athletes finds carbohydrate for sleep inconclusive, with small possible benefits from high glycemic index foods. It notes that a very low carbohydrate evening meal could cost glycogen restoration, so refueling and sleep must be weighed against each other.",
+      "evidence": [
+        {
+          "libraryId": "1394",
+          "page": 1,
+          "excerpt": "Carbohydrate ingestion to improve sleep parameters is inconclusive, although high glycemic index foods appear to have small benefits."
+        },
+        {
+          "libraryId": "1394",
+          "page": 7,
+          "excerpt": "However, athletes also need to consider the impact of low carbohydrate feeding on muscle and liver glycogen restoration, and decisions on priorities for refueling versus sleep promotion will need to be made."
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "A short review, citing earlier studies, states that low glycemic index food before bed helps sleep in sedentary and physically active people. The two references it gives are the same exercise studies it later describes as favoring a high glycemic index meal after training or as showing no hormone change.",
+      "evidence": [
+        {
+          "libraryId": "1266",
+          "page": 3,
+          "excerpt": "Conversely, low-glycemic-index food consumption before bedtime positively influences sleep in both sedentary and physically active individuals [40,41]."
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "A supplement review endorses an earlier review's (Pyne et al.) conclusion on probiotics. Athletes prone to gut problems, or traveling where gut problems are likely, may benefit modestly from probiotics. Probiotics must start well ahead of competition and are not yet recommended with confidence.",
+      "evidence": [
+        {
+          "libraryId": "1038",
+          "page": 15,
+          "excerpt": "athletes prone to GIT problems or travelling to regions in which GIT problems are more likely may benefit modestly from the above probiotics, but supplementation needs to begin well ahead of competitions and more research is needed before probiotics are recommended with confidence."
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "The same review notes that faster recovery may matter more than adaptation when there are multiple competitions in a short period. But it says tart cherry and curcumin need more research before they can be recommended.",
+      "evidence": [
+        {
+          "libraryId": "1038",
+          "page": 17,
+          "excerpt": "at times, such as when there are multiple competitions in a brief period of time, faster recovery of strength or decreased soreness may be more valued by the athlete than adaptation (Bell et al. 2014)."
+        },
+        {
+          "libraryId": "1038",
+          "page": 17,
+          "excerpt": "curcumin and tart cherry juice may offer some benefits to athletes, although these benefits may be sport/training specific, and more research needs to be conducted before they could be recommended to athletes."
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "The rugby league review cites a single-blind crossover study in 11 professional rugby league players over two consecutive matches. In it, tart cherry did not affect muscle soreness, function or match-related inflammatory markers.",
+      "evidence": [
+        {
+          "libraryId": "729",
+          "page": 13,
+          "excerpt": "Elsewhere, research found that tart cherry did not affect muscle soreness, function, or inflammation following two matches in 11 professional RL players."
+        },
+        {
+          "libraryId": "729",
+          "page": 13,
+          "excerpt": "Inﬂammatory markers were signiﬁcantly increased at full-time compared with 48 hr pre- and postmatch (e.g., interleukin6; 448% increase vs. 48 hr prematch); however, tart cherry had no signiﬁcant effect."
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "A team-sport sleep nutrition review advises dietitians to educate players, coaches and staff so that nutrition and sleep arrangements both get high priority.",
+      "evidence": [
+        {
+          "libraryId": "1394",
+          "page": 10,
+          "excerpt": "Dieticians should work closely with and educate players, coaches, and team staff to ensure that both nutrition and sleep arrangements are given a high priority."
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "A power-athlete review advises athletes to work with a qualified registered dietitian nutritionist, preferably one certified in sports nutrition.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 7,
+          "excerpt": "Athletes should be encouraged to work with a qualified registered dietitian nutritionist, preferably with a certification in sports nutrition."
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "The UEFA expert group notes important sourcing and side-effect considerations for melatonin in travel.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 12,
+          "excerpt": "There are important considerations around the sourcing and side effects of melatonin and readers are directed to a recent review211 for further considerations for travel."
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "For congested fixtures, the UEFA expert group advises keeping carbohydrate at 6 to 8 g/kg/day for the 48 to 72 hours between games. It notes that players often eat closer to 4 g/kg/day.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 3,
+          "excerpt": "Where the match schedule consists of congested fixtures (eg, domestic fixtures, European competition, international games), CHO intake should be maintained within this range (6-8 g/kg BM/day) for the 48-72 hours between games to promote adequate glycogen storage."
+        },
+        {
+          "libraryId": "730",
+          "page": 3,
+          "excerpt": "The reality is that players often consume less than this and daily intake may be closer to about 4 g/kg BM."
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "The UEFA expert group recommends a carbohydrate-rich meal of 1 to 3 g/kg, 3 to 4 hours before kick-off.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "it is recommended that players consume a CHO-rich meal (1-3 g/kg BM) 3-4 hours before kick-off to ensure that they begin the match with adequate glycogen stores."
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "The UEFA expert group cites earlier studies. They show performance benefits in simulated football when athletes consume about 30 to 60 g carbohydrate per hour.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "Research evidence typically shows performance benefits in protocols simulating football matches when CHO is consumed during exercise at rates of ~30-60 g/hour"
+        }
+      ]
+    },
+    {
+      "id": "C36",
+      "text": "The UEFA expert group advises post-match meals and snacks of about 1 g/kg carbohydrate per hour for 4 hours.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "One essential goal is to rapidly replenish CHO stores. Postmatch meals and snacks should target a CHO intake of ~1 g/kg BM/hour for 4 hours."
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "text": "The UEFA expert group says sports foods may be a preferred option when appetite is low or when food must come from away from home.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 5,
+          "excerpt": "Sports foods may provide a preferred option to supply macronutrients, especially to achieve CHO guidelines when appetite may be reduced or when sourcing food away from the home environment."
+        }
+      ]
+    },
+    {
+      "id": "C38",
+      "text": "The UEFA expert group says that in most situations, normal eating and drinking after a match restores fluid and electrolyte balance.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 5,
+          "excerpt": "in most situations there is sufficient opportunity and time to restore euhydration and electrolyte balance with normal eating/drinking practices, while also meeting other recovery objectives."
+        }
+      ]
+    },
+    {
+      "id": "C40",
+      "text": "The UEFA expert group reports that sweat rate and sweat sodium vary greatly between players.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "Sweat rates vary greatly between players and are primarily influenced by the intensity of exercise, environmental conditions and acclimation status."
+        },
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "Sweat also contains electrolytes, primarily sodium, concentrations of which vary substantially between players."
+        }
+      ]
+    },
+    {
+      "id": "C41",
+      "text": "The UEFA expert group advises practicing all match nutrition strategies in training and minor matches. This lets staff build individual plans and find adverse effects.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 4,
+          "excerpt": "All match nutrition strategies, including the use of supplements (eg, sports foods), should be practised in training and minor matches to allow individualised protocols to be developed and to identify adverse effects in players"
+        }
+      ]
+    },
+    {
+      "id": "C42",
+      "text": "The UEFA expert group says a medical doctor should oversee all pharmacological sleep interventions, and that sleep hygiene comes first.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 12,
+          "excerpt": "All pharmacological sleep interventions should be overseen by a medical doctor, although sleep hygiene (as part of wider travel hygiene) should always be considered first."
+        }
+      ]
+    },
+    {
+      "id": "C43",
+      "text": "The UEFA expert group advises players to use only supplements that the sports nutritionist provides or recommends, or that the team doctor approves.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 14,
+          "excerpt": "Players are therefore advised not to purchase their own supplements but to use only those provided/ recommended by the sports nutritionist, or at least agreed on by the team doctor"
+        }
+      ]
+    },
+    {
+      "id": "C45",
+      "text": "A travel nutrition review advises keeping bus travel food in chilled containers and checking how long hot and cold food stays held. It lists portable or non-perishable snacks and sports foods among common gaps in travel catering.",
+      "evidence": [
+        {
+          "libraryId": "1398",
+          "page": 10,
+          "excerpt": "When traveling by bus, food supplies should be in close proximity in appropriately chilled containers (i.e. not in the luggage bays)."
+        },
+        {
+          "libraryId": "1398",
+          "page": 21,
+          "excerpt": "Note practices around duration and temperature of food holding for both hot and cold foods."
+        },
+        {
+          "libraryId": "1398",
+          "page": 16,
+          "excerpt": "Common issues are a lack of fresh fruit and vegetables, items for special diets (e.g. gluten or allergen free, kosher/halal or vegan/vegetarian’ see Lis et al, this issue), portable/non-perishable snacks and specialized sports foods/drinks."
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "text": "A travel nutrition review advises treating caffeine during travel as a sleep question rather than a hydration question.",
+      "evidence": [
+        {
+          "libraryId": "1398",
+          "page": 11,
+          "excerpt": "Therefore, the intake of caffeinated beverages when travelling should be considered in terms of sleep management rather than hydration."
+        }
+      ]
+    },
+    {
+      "id": "C47",
+      "text": "A team-sport sleep review suggests a high glycemic index meal may ease sleep problems after evening training or competition. It says to eat the meal at least 2 hours before bed.",
+      "evidence": [
+        {
+          "libraryId": "1394",
+          "page": 6,
+          "excerpt": "As such, high GI feeding may ameliorate the sleep disturbances experienced by athletes following evening training and competition."
+        },
+        {
+          "libraryId": "1394",
+          "page": 7,
+          "excerpt": "Therefore, high GI feeding should occur at least two hours before bedtime to maximize the potential impact on sleep."
+        }
+      ]
+    },
+    {
+      "id": "C48",
+      "text": "The short review reports an earlier study in which a high glycemic index meal after training improved sleep quality and shortened the time to fall asleep. The sleep review in C47 reports the same study.",
+      "evidence": [
+        {
+          "libraryId": "1266",
+          "page": 3,
+          "excerpt": "Vlahoyiannis et al. (2018) observed that a high-glycemic-index meal after a training session could induce an improvement in sleep quality, with a reduction in sleep onset latency [40]."
+        }
+      ]
+    },
+    {
+      "id": "C49",
+      "text": "The UEFA expert group states that its statement is level 5 evidence (expert opinion).",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 19,
+          "excerpt": "The reader should note that this expert group statement represents level 5 (expert opinion) evidence."
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "text": "The power-athlete review advises spreading rehydration fluid over the hours between bouts and pairing it with sodium.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "This should be spread out over as many hours as available between exercise bouts and paired with sodium intake to prevent large amounts being lost through urine output."
+        }
+      ]
+    },
+    {
+      "id": "C51",
+      "text": "The Australian Football case study authors advise more than 6 g/kg carbohydrate in the 24 hours before match play.",
+      "evidence": [
+        {
+          "libraryId": "401",
+          "page": 3,
+          "excerpt": "sport physiologists and nutritionists should ensure that AF players consume sufficient dietary CHO intake (likely >6 g/kg) in the 24 hours prior to participation in match play."
+        }
+      ]
+    },
+    {
+      "id": "C52",
+      "text": "The UEFA expert group notes that daily training loads depend on factors that include game frequency and player starting status.",
+      "evidence": [
+        {
+          "libraryId": "730",
+          "page": 5,
+          "excerpt": "Absolute daily training loads depend on many factors including phase of the season,89 player position,89 coaching philosophy,88 89 frequency of games,92 player starting status88"
+        }
+      ]
+    },
+    {
+      "id": "C53",
+      "text": "A team-sport sleep review reports that a consensus group does not recommend or endorse tart cherry juice for athletes.",
+      "evidence": [
+        {
+          "libraryId": "1394",
+          "page": 8,
+          "excerpt": "One authoritative consensus group indicated that tart cherry juice interventions in athletes is not recommend nor endorsed [60]."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "Returning athletes means athletes coming back from injury or time away. Their plan is left to the treating clinicians and the dietitian.",
+    "The travel crosses few or no time zones, so jet-lag-specific evidence is applied only as a caution."
+  ],
+  "coverageGaps": [
+    "No study of nutrition during a multi-day road trip with two competitions in collegiate athletes.",
+    "No study compares fueling plans for high-minute and low-minute players on the same team.",
+    "Sources advise chilled containers and careful food holding for travel food, but none tests storage or menu planning when refrigeration is limited.",
+    "Expert guidance covers nutrition during injury rehabilitation, but no source addresses returning athletes during congested travel."
+  ],
+  "leads": [
+    {
+      "libraryId": "613",
+      "citation": "Gordji-Nejad A., Matusch A., Kleedörfer S., Jayeshkumar Patel H., Drzezga A., Elmenhorst D., et al. Single dose creatine improves cognitive performance and induces changes in cerebral high energy phosphates during sleep deprivation. Scientific Reports. 2024;14(1):4937. doi:10.1038/s41598-024-54249-9.",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "730",
+      "1398",
+      "1932",
+      "562",
+      "729",
+      "1967",
+      "1695",
+      "1833",
+      "229",
+      "401",
+      "1038",
+      "1394",
+      "1266",
+      "1199"
+    ],
+    "claimsProposed": 52,
+    "claimsRemoved": 3,
+    "notes": [
+      "Removed unverifiable excerpt for C17 (library 562, page 10).",
+      "Removed claim C17: 1 of 3 excerpts could not be verified.",
+      "Removed unverifiable excerpt for C39 (library 730, page 5).",
+      "Removed claim C39: no verified original-source excerpt.",
+      "Realigned C43 excerpt to exact source text.",
+      "Removed unverifiable excerpt for C44 (library 730, page 17).",
+      "Removed claim C44: no verified original-source excerpt.",
+      "Dropped unverified claim references from evidenceTension.",
+      "Dropped unverified claim references from bottomLine.",
+      "Dropped unverified claim references from limitations[3].",
+      "Dropped unverified claim references from guardrails[3].",
+      "Removed guardrails[5]: none of its supporting claims survived verification."
+    ]
+  }
+}

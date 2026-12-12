@@ -1,0 +1,27 @@
+PASS brief structure docs/ask-library-eval/iteration-4/briefs/SP03.json
+PASS source-excerpt audit (48 excerpts checked)
+Tier: Limited; claims kept 24/29; sources 9
+  NOTE: Removed unverifiable excerpt for C5 (library 212, page 8).
+  NOTE: Removed claim C5: 1 of 3 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C6 (library 212, page 9).
+  NOTE: Removed unverifiable excerpt for C6 (library 212, page 10).
+  NOTE: Removed claim C6: no verified original-source excerpt.
+  NOTE: Removed unverifiable excerpt for C11 (library 473, page 8).
+  NOTE: Removed claim C11: 1 of 3 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C23 (library 473, page 2).
+  NOTE: Removed unverifiable excerpt for C23 (library 473, page 2).
+  NOTE: Removed unverifiable excerpt for C23 (library 473, page 8).
+  NOTE: Removed claim C23: no verified original-source excerpt.
+  NOTE: Corrected page for C24 excerpt from 5 to 6.
+  NOTE: Removed unverifiable excerpt for C26 (library 212, page 9).
+  NOTE: Removed claim C26: no verified original-source excerpt.
+  NOTE: Dropped unverified claim references from evidenceTension.
+  NOTE: Dropped unverified claim references from bottomLine.
+  NOTE: Dropped unverified claim references from limitations[0].
+  NOTE: Dropped unverified claim references from whatCouldChange[0].
+  NOTE: Dropped unverified claim references from whatCouldChange[1].
+  NOTE: Dropped unverified claim references from actions[0].
+  NOTE: Dropped unverified claim references from actions[2].
+  NOTE: Dropped unverified claim references from monitoring[1].
+  NOTE: Removed guardrails[1]: none of its supporting claims survived verification.
+A named human claim auditor must confirm interpretation fidelity before delivery.

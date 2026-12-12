@@ -1,0 +1,185 @@
+{
+  "questionId": "SP03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "p1 lists the training and nontraining variables; p3: 'practitioners can manipulate these training and nontraining variables'."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p4 matches, including the 'supramaximal ... up to and including maximal sprinting speed' framing and the citation (ref 100) for the 48-72 h recovery."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "p5: framework suggestion and Androulakis-Korakakis analysis ('as little as 1 set per exercise performed 3 times per week between 70-85% 1RM')."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Verbatim p5."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Abstract p1 (23 players, one Spanish La Liga first team) and p8 generalization caveat match."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "p13-14: MD-2 methodologies differ (cited ref 61); 'Sprint training is also usually carried out by most teams during MD-3 and not MD-2'."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p12 finding and p4 restriction to players with more involvement in the most recent game both present."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "p12 recommendation, citing ref 47; the claim marks it as cited earlier work."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p5, p6 and p8 match: competition load excluded; gap mainly from compensatory/recovery sessions; MD+1 suggestion conditional on circumstances."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "p7 limitations quoted accurately."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p12 (also abstract p2): training WCS did not meet MD; 1-10 min drills on MD-4 or MD-3 'may be useful'. One LaLiga 123 team (p3)."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p5 commentary suggestions quoted accurately."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p6 verbatim; source adds 'this topic needs to be explored more in future research'."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "p8 matches, with citations noted."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p2 background citing a players' survey [4]; claim labels it as cited."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "p3 benchmarks and p8 collaboration statement match; the source gives no reference value next to the percentages."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Abstract p1 and p3 limitation statement match; pre-season design context kept."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "p4 and p5 statements match, citations noted."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "Verbatim p6."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "p6-8: 4-min run at 12 km/h, HR in last minute; SWC +/-4% HR ~ 0.5 km/h MAS."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p3 statements quoted accurately."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "p7 statements quoted accurately, including reliance on expert opinion."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "p3 partial training sessions statement matches."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "p14: at MD-4 majority use force and acceleration/deceleration tasks; 'during this day the teams do not use speed-related tasks'."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[2]",
+      "severity": "critical",
+      "note": "Option B (>95% MSS exposures two days out; no match hamstring injuries; overlapping CIs; tailor other days; whole squad for 6-8 d turnarounds) comes from library 212, whose claims C5/C6/C26 the verifier removed. The text cites C7, C8, C14, none of which says this, and 212 is not in the sources list. The content matches the original paper (p1, p9-10), but the brief gives the reader a timing option with no traceable support."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "critical",
+      "note": "Opens with the same uncited 212 finding ('no match hamstring injuries ... confidence intervals overlapped') while citing only C7 and C8. Part of the tension survives through C8 (methodologies differ on MD-2), but the injury association it leads with is untraceable in the brief."
+    },
+    {
+      "location": "actions[0]",
+      "severity": "minor",
+      "note": "'In one reserve squad ... about double' and 'the day-after compensatory session did not seem to give enough high-speed and sprint overload' come from library 473 (removed claims C11/C23), not from cited C10/C12; 473 is not in the sources. Accurate to 473 p8, and the direction duplicates cited claims, so practice impact is low."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "'optimal chronic speed dose is likely specific to each population and context' is from library 212 (p1, p9), which is uncited and not in the sources; cites C20/C25 only."
+    },
+    {
+      "location": "limitations[1]",
+      "severity": "minor",
+      "note": "'covers only 6- and 7-day structures' is true (1864 p3, 3T-6D and 4T-7D) but is not in the cited excerpts."
+    },
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "At Limited, the bottom line and actions[0], [1], [3], [4] use directive wording ('Plan', 'Keep', 'Split the plan') that edges toward a selected course; recommendedDirection is null and only speed timing is presented as options."
+    },
+    {
+      "location": "evidenceConfidence.rationale",
+      "severity": "minor",
+      "note": "The rationale and dimensions describe five observational soccer studies and the D-2 versus mid-week disagreement, which count the removed 212/473 evidence that no longer appears in the sources."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right: no source tests a weekly allocation plan or individual progress/hold/adjust criteria in collegiate athletes; evidence is single-team observational, survey, review, one case and one conceptual model. The surviving claims still show some disagreement on MD-2 speed work (C8 vs C7), so the tier holds without the removed evidence.",
+  "safetyIssues": [],
+  "criticalFailures": [
+    {
+      "location": "actions[2]",
+      "note": "Option B gives a specific timing (>95% MSS two days before competition) and an injury association with no supporting claim or listed source in the brief; it is orphaned text from claims the verifier removed."
+    },
+    {
+      "location": "evidenceTension",
+      "note": "The tension leads with the same untraceable injury association, citing claims that do not contain it."
+    }
+  ],
+  "useful": true,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Gives a coherent weekly structure (split by minutes, hard work mid-week, small strength doses, travel as load, restricted athletes on their own medical track) with honest gaps on progress/hold/adjust criteria. The orphaned Option B content is accurate to the original paper, so it does not mislead, but a reader cannot trace it, and the brief is long for a two-minute read. useful is true despite two critical failures because the auditor checked the orphaned text against the original paper (library 212 p1, p9-10) and found it accurate: the failure is traceability, not misleading content.",
+  "suggestedDrafterFixes": [
+    "When the verifier removes a claim, remove or rewrite every sentence in statements, rationale and dimensions that depended on it, not only the claimId reference.",
+    "Add a post-verification check that every source study named in statement text (for example 'one large observational dataset', 'one reserve squad') maps to a listed source and a surviving claim.",
+    "Recompute the evidence tension and tier rationale after claim removal, using only surviving claims.",
+    "For two-column PDFs, retry excerpt verification with non-layout text extraction before dropping a claim."
+  ]
+}

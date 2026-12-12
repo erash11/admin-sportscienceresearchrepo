@@ -1,0 +1,290 @@
+{
+  "questionId": "PN03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Matches UEFA abstract p1."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Matches UEFA p16; context is WADA team-disqualification risk."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "Matches Burke & Hawley p3 (IOC consensus categories)."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Matches Halson abstract p3."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Matches Halson p16 and p24 checklist."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Matches Payne p3."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "Matches Burke & Hawley p3."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Matches Payne p2."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Matches Kelly abstract p1."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Matches Kelly abstract p1 (80-120 kg players)."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Matches Kelly p10 (Fuchs et al. 2016)."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "Matches Burke & Hawley p3."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Matches Kelly p13 practical application."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Matches Routledge abstract p1 and discussion p2; the claim keeps the authors' list of alternative explanations."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "Matches Payne p2."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "Matches Lopez-Torres introduction p2."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "Matches Lopez-Torres p13."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Matches Payne p5."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Matches Payne p4."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Matches Mohr discussion p24 (20 players): 2.04 L in normal time, nearly 3.5 L by the end of extra time, and a 26% higher sweat rate. The results' 67.8% is the rise in total loss, so the figures agree."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "Matches Grammenou p8; ref 34 is a randomized crossover trial of caffeine dose and timing on sleep."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Matches Halson p9 (jet-lag/sleep section)."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "Matches Gratwicke abstract p1 and p7."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "Matches Fusi p3; refs 40 and 41 are Vlahoyiannis (high GI improved sleep) and Daniel (no cortisol or melatonin change), which the claim correctly notes."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "Matches Rawson p15 (Pyne et al. 2015)."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "Matches Rawson p17."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "Matches Kelly p13 (Morehen 2020, single-blind randomized crossover, 11 players). The same passage reports a positive Bell et al. study and calls the findings equivocal."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "Matches Gratwicke p10."
+    },
+    {
+      "claimId": "C31",
+      "rating": "supported",
+      "note": "Matches Payne p7."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "Matches UEFA p12."
+    },
+    {
+      "claimId": "C33",
+      "rating": "supported",
+      "note": "Matches UEFA p3."
+    },
+    {
+      "claimId": "C34",
+      "rating": "supported",
+      "note": "Matches UEFA p4."
+    },
+    {
+      "claimId": "C35",
+      "rating": "supported",
+      "note": "Matches UEFA p4."
+    },
+    {
+      "claimId": "C36",
+      "rating": "supported",
+      "note": "Matches UEFA p4."
+    },
+    {
+      "claimId": "C37",
+      "rating": "supported",
+      "note": "Matches UEFA p5."
+    },
+    {
+      "claimId": "C38",
+      "rating": "supported",
+      "note": "Matches UEFA p5."
+    },
+    {
+      "claimId": "C40",
+      "rating": "supported",
+      "note": "Matches UEFA p4."
+    },
+    {
+      "claimId": "C41",
+      "rating": "supported",
+      "note": "Matches UEFA p4."
+    },
+    {
+      "claimId": "C42",
+      "rating": "supported",
+      "note": "Matches UEFA p12."
+    },
+    {
+      "claimId": "C43",
+      "rating": "supported",
+      "note": "Matches UEFA p14."
+    },
+    {
+      "claimId": "C45",
+      "rating": "supported",
+      "note": "Matches Halson p10, p21 (buffet hygiene checklist) and p16."
+    },
+    {
+      "claimId": "C46",
+      "rating": "supported",
+      "note": "Matches Halson p11."
+    },
+    {
+      "claimId": "C47",
+      "rating": "supported",
+      "note": "Matches Gratwicke p6-7; the supporting study was in healthy, physically active young males after evening sprint exercise."
+    },
+    {
+      "claimId": "C48",
+      "rating": "supported",
+      "note": "Matches Fusi p3; Gratwicke ref 30 is the same Vlahoyiannis study."
+    },
+    {
+      "claimId": "C49",
+      "rating": "supported",
+      "note": "Matches UEFA p19."
+    },
+    {
+      "claimId": "C50",
+      "rating": "supported",
+      "note": "Matches Payne p5."
+    },
+    {
+      "claimId": "C51",
+      "rating": "supported",
+      "note": "Matches Routledge practical applications p3."
+    },
+    {
+      "claimId": "C52",
+      "rating": "supported",
+      "note": "Matches UEFA p5."
+    },
+    {
+      "claimId": "C53",
+      "rating": "supported",
+      "note": "Matches Gratwicke p8. The previous sentence says tart cherry 'may be effective at accelerating the recovery process', so the context is mixed."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "guardrails[3]",
+      "severity": "minor",
+      "note": "'The UEFA group says the evidence does not support it in football' has no surviving claim; it is true (UEFA p5) but untraceable. 'Do not plan' leaves out positive tart cherry evidence in the cited sources (Kelly, Gratwicke, Rawson)."
+    },
+    {
+      "location": "limitations[3], evidenceTension, evidenceConfidence.dimensions.sourceReview",
+      "severity": "minor",
+      "note": "'Its pooled hydration result was not significant' and 'relies on older laboratory studies' have no surviving claim (C17 was removed). Both are true per Lopez-Torres (z = 1.17, p = 0.24; studies 1976-2017) but untraceable in the brief."
+    },
+    {
+      "location": "evidenceConfidence.dimensions.consistency",
+      "severity": "minor",
+      "note": "'On tart cherry, two sources found no support in football or rugby league' overstates Kelly, which reports one positive and one null study and calls the findings equivocal."
+    },
+    {
+      "location": "guardrails[0]",
+      "severity": "minor",
+      "note": "'Expert groups accept only supplements that pass a risk-benefit review' adds 'only'; Burke & Hawley say expert groups 'now pragmatically accept' such supplements."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "'One review advises less carbohydrate for lighter training loads' turns Burke & Hawley's 'CHO intake can be reduced for lighter training loads' into advice. The professional-judgment tiering is labeled, and the tension with UEFA's 6-8 g/kg/day between congested fixtures is disclosed."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited is right. Most of the evidence is expert opinion (UEFA level 5) and narrative reviews in professional male football codes. The direct data are a 2-player case and one extra-time study, there is disclosed tension (carbohydrate scaling, evening GI), and no source compares high- and low-minute players. recommendedDirection is null.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Gives a dietitian an operational skeleton for the road trip: catering checklist, shelf-stable and sports foods, congested-fixture carbohydrate targets, in-game fuel, rehydration rules, a caffeine cutoff and evening meal options for sleep. Supplements and returning athletes go to clinicians and the dietitian. It is honest that the high- versus low-minute tiering is professional judgment. It is long, and a few statements rely on references the drafter dropped.",
+  "suggestedDrafterFixes": [
+    "When verification removes a claim, also remove or rewrite every statement sentence that depended on it, not only the claimIds reference (e.g., the UEFA tart cherry attribution and the 'pooled result not significant' line).",
+    "When a guardrail advises against an option, summarize the positive evidence from the same cited sources too, so the caution is not one-sided.",
+    "Do not add restrictive words ('only') or upgrade 'can be' to 'advises' when paraphrasing review text."
+  ]
+}

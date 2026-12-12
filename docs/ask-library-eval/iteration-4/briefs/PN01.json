@@ -1,0 +1,678 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-PN01",
+  "requestId": "ATL-R-20261009-PN01",
+  "version": 1,
+  "createdAt": "2026-12-12T15:49:34.968Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "What should pre-training fueling and hydration prioritize for a collegiate athlete completing an early-morning high-intensity session when appetite is low and less than 45 minutes are available before training?",
+  "decisionContext": {
+    "population": "Collegiate athletes participating in high-intensity morning training",
+    "sport": "Team-sport training environment",
+    "phase": "Before an early-morning field or court session",
+    "outcome": "Support session quality with a practical, tolerable intake approach",
+    "constraints": "Low appetite; limited preparation time; individual gastrointestinal tolerance; no clinical nutrition condition"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "The pack holds three narrative reviews and one small field study. They support high carbohydrate availability for high-intensity sessions, a pre-exercise meal high in carbohydrate and low in fat and fiber, individual gut-tolerance practice, and caffeine within 60 minutes before exercise. They also support starting euhydrated and spacing fluid over several hours. No source tests what to eat or drink in a window under 45 minutes, with low appetite, before an early-morning team-sport session. The pre-exercise meal guidance names a window of 1 to 6 hours. The hydration sources partly disagree on urine color as a cue.",
+    "dimensions": {
+      "sourceReview": "Narrative reviews (Burke and Hawley 2018; Payne et al. 2022; Silva et al. 2025), plus one field study of 31 male high school football players aged 14 to 18 in hot preseason practices (Ashley et al. 2023). Many review figures cite earlier guidelines and studies, not the reviews' own data.",
+      "directness": "Indirect. The reviews give general pre-exercise and session-fueling principles. The pre-exercise meal window they name (1 to 6 hours) is longer than the available window. No source studies low appetite or a window under 45 minutes.",
+      "consistency": "The reviews agree that high-intensity sessions should start with good carbohydrate availability, that tolerance is individual, and that athletes should start exercise euhydrated. The hydration sources differ on urine color as a cue for body mass loss.",
+      "transferability": "Partial. The carbohydrate and hydration figures come from a review on power athletes. The mouth-rinse finding comes from 1-hour time trials. The field hydration data come from male high school football players in heat. Caffeine benefits in real team-sport matches are not reliably clear. No source studies collegiate team-sport athletes before early-morning sessions, or female athletes."
+    }
+  },
+  "bottomLine": {
+    "text": "The reviews recommend high carbohydrate availability for high-intensity sessions, a pre-exercise meal high in carbohydrate and low in protein, fat and fiber, and practice to find foods each athlete tolerates. The cited meal window is 1 to 6 hours, and glycogen rebuilds at most about 5% of stores per hour, so a 45-minute window gives little time to raise stores. Fluid should be spaced over several hours so the athlete starts euhydrated. Caffeine trials used intake 5 to 60 minutes before exercise. The evidence does not test which small intake works best in a short, low-appetite morning window. Treat the actions as options to trial, not as a tested protocol.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C4",
+      "C15",
+      "C17",
+      "C21",
+      "C23"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: a small, low-fat, low-fiber carbohydrate intake before the session",
+      "text": "The reviews recommend high carbohydrate availability for high-intensity sessions. One review states that pre-exercise meals should be high in carbohydrate (1 to 4 g per kg) and lower in protein, fat and fiber, eaten 1 to 6 hours before. The same review cites studies of 1 g per kg before exercise and 0.5 g per kg during a session that increased total work capacity. Professional judgment (not tested by the cited evidence): with low appetite and under 45 minutes, a smaller, easy-to-digest amount the athlete has already tolerated may be more realistic than the full dose.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C4",
+        "C15"
+      ]
+    },
+    {
+      "title": "Option: move more of the fueling and fluid to the evening before",
+      "text": "Burke and Hawley note that maximal glycogen synthesis is about 5% of normal stores per hour, so athletes need both time and enough carbohydrate to raise stores. One review advises spacing fluid over several hours before exercise, with about 5 to 7 mL per kg at least 4 hours before. Professional judgment (not tested by the cited evidence): when the morning window is short, the prior evening and the time right after waking may need to carry more of the fuel and fluid load.",
+      "claimIds": [
+        "C2",
+        "C21",
+        "C24"
+      ]
+    },
+    {
+      "title": "Option: carbohydrate during the session, or a mouth rinse if the gut is upset",
+      "text": "One review, citing earlier work, states that 30 to 60 g of carbohydrate per hour supports exercise that is very intense or lasts 1 to 2 hours, and helps prevent cognitive fatigue. When gut distress is common, the same review cites that rinsing the mouth with a sweet carbohydrate drink for about 12 seconds every 7 to 10 minutes improved 1-hour time trial performance. Professional judgment (not tested by the cited evidence): for an athlete who cannot eat much before the session, some carbohydrate during the session may make up part of the gap.",
+      "claimIds": [
+        "C16",
+        "C22"
+      ]
+    },
+    {
+      "title": "Find each athlete's tolerable choices in training first",
+      "text": "Use practice sessions to find which foods each athlete digests most easily. For events, Burke and Hawley suggest a personal plan that balances gut comfort, fuel needs, a tolerable fluid deficit and thirst. Some training sessions can also train the gut to tolerate fluid and carbohydrate.",
+      "claimIds": [
+        "C4",
+        "C5",
+        "C6"
+      ]
+    },
+    {
+      "title": "Option: caffeine, trialed in training",
+      "text": "The usual recommendation is about 3 to 6 mg per kg. One review gives the timing as about 1 hour before exercise, and also reports that trials gave caffeine 5 to 60 minutes before testing, with the International Society of Sports Nutrition advising intake 60 minutes or less before. Caffeine gum is absorbed faster than a capsule. Caffeine before a morning session can help performance without hurting that night's sleep. Responses vary between athletes, side effects include gastrointestinal problems, and benefits in real team-sport matches are not reliably clear.",
+      "claimIds": [
+        "C7",
+        "C8",
+        "C9",
+        "C17",
+        "C18",
+        "C19",
+        "C20",
+        "C33"
+      ]
+    },
+    {
+      "title": "Start the session euhydrated without drinking a large volume right before",
+      "text": "One review, citing position statements, sets the goal as starting exercise euhydrated and losing no more than 2% of body mass. It advises spacing fluid over several hours, adding about 3 to 5 mL per kg about 2 hours before if urine is dark or absent, and states that water alone should be adequate for sessions of an hour or less. Starting hyperhydrated (with extra body water) has not shown benefits. Professional judgment (not tested by the cited evidence): in a window under 45 minutes, a small drink the athlete tolerates may be more practical than a large volume.",
+      "claimIds": [
+        "C21",
+        "C23",
+        "C25",
+        "C26",
+        "C31"
+      ]
+    },
+    {
+      "title": "Do not use one hydration marker alone",
+      "text": "One review advises comparing body mass with a morning baseline weight, plus the cues of thirst, how often the athlete urinates, and urine color. In 31 male high school football players, urine color and urine specific gravity did not reliably detect 2% or greater body mass loss, but few players reached that loss. Urine color did track urine specific gravity. Body mass recovered between practices, but urine color stayed darker into the next practice after the first outdoor practice and when practices were less than 24 hours apart. Body mass loss was greatest for practices less than 24 hours after the previous one, including a morning practice after an evening practice.",
+      "claimIds": [
+        "C10",
+        "C11",
+        "C12",
+        "C27",
+        "C28",
+        "C29",
+        "C30",
+        "C32"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Gut comfort and tolerance",
+      "text": "Record which pre-session foods, drinks and caffeine forms each athlete tolerates in training, so the plan rests on choices that already work.",
+      "claimIds": [
+        "C4",
+        "C6",
+        "C19"
+      ]
+    },
+    {
+      "label": "Hydration across consecutive sessions",
+      "text": "Set a baseline from morning weight after the first urine void over at least 3 days. Track body mass change together with thirst, how often the athlete urinates, and urine color, especially when sessions are less than 24 hours apart. Do not rely on urine color alone.",
+      "claimIds": [
+        "C10",
+        "C11",
+        "C12",
+        "C30",
+        "C32"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Starting sessions fasted or low in carbohydrate is a deliberate adaptation strategy. The authors cite early studies where overuse of such sessions impaired training intensity. Do not treat it as the default for a session where quality is the goal.",
+      "claimIds": [
+        "C14"
+      ]
+    },
+    {
+      "text": "Caffeine response varies between athletes, and side effects include gastrointestinal problems. Trial it in training, not before an important session.",
+      "claimIds": [
+        "C9",
+        "C19"
+      ]
+    },
+    {
+      "text": "Do not push large fluid volumes before the session. Starting hyperhydrated has not shown benefits, and fluid should be spaced over several hours.",
+      "claimIds": [
+        "C21",
+        "C31"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The carbohydrate guidance comes from narrative reviews. The 1 g per kg figure and the 1 to 4 g per kg pre-exercise meal come from a review on power athletes that cites earlier studies and guidelines. That meal window is 1 to 6 hours, longer than the window here.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C15"
+      ]
+    },
+    {
+      "text": "The field hydration findings come from 31 male high school football players in hot outdoor preseason practices, and only 11.5% of body mass loss values exceeded 2%. They may not transfer to collegiate athletes, female athletes, or cooler morning conditions.",
+      "claimIds": [
+        "C11",
+        "C12",
+        "C29"
+      ]
+    },
+    {
+      "text": "One review states that optimal hydration recommendations for power athletes are not yet available because research on them is limited.",
+      "claimIds": [
+        "C13"
+      ]
+    },
+    {
+      "text": "The mouth-rinse benefit comes from 1-hour time trials, and caffeine benefits in real team-sport matches are not reliably clear.",
+      "claimIds": [
+        "C16",
+        "C20"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Trials of small pre-session feeds (liquid or solid) given less than 45 minutes before high-intensity team-sport training in collegiate athletes would show which option protects session quality.",
+      "claimIds": [
+        "C3",
+        "C15"
+      ]
+    },
+    {
+      "text": "Studies of caffeine before early-morning collegiate team-sport training would show whether the benefits seen in trials with intake 5 to 60 minutes before testing carry over to real sessions.",
+      "claimIds": [
+        "C17",
+        "C20"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "One review lists urine color as a hydration cue alongside body mass change. A field study in male high school football players found that urine color tracked urine specific gravity but did not reliably detect 2% or greater body mass loss, though few players reached that loss. Use urine color together with body mass, not alone.",
+    "claimIds": [
+      "C10",
+      "C11",
+      "C28",
+      "C29"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1695",
+      "sourceFile": "Swifter higher stronger - What's on the menu.pdf",
+      "citation": "Burke LM, Hawley JA. Swifter, higher, stronger: What's on the menu? Science. 2018;362(6416):781-787.",
+      "year": 2018,
+      "doi": "10.1126/science.aau2093",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1967",
+      "sourceFile": "Nutritional considerations for the power athlete.pdf",
+      "citation": "Payne J, Welshans M, Seeland S, Nielsen M. Nutritional Considerations for the Power Athlete. Current Sports Medicine Reports. 2022;21(7):224-231.",
+      "year": 2022,
+      "doi": "10.1249/jsr.0000000000000975",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "98",
+      "sourceFile": "Caffeine and Sports Performance - The Conflict between Caffeine Intake to Enhance Performance and Avoiding Caffeine to Ensure Sleep Quality - 2025.pdf",
+      "citation": "Silva H, Del Coso J, Pickering C. Caffeine and Sports Performance: The Conflict between Caffeine Intake to Enhance Performance and Avoiding Caffeine to Ensure Sleep Quality. Sports Medicine. 2025;55:1579–1592. doi:10.1007/s40279-025-02245-y",
+      "year": 2025,
+      "doi": "10.1007/s40279-025-02245-y",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "233",
+      "sourceFile": "Football practices in hot environments impact subsequent days hydration.pdf",
+      "citation": "Ashley, C. D., Lopez, R. M., & Tritsch, A. J. (2023). Football practices in hot environments impact subsequent days' hydration. Journal of Strength and Conditioning Research. https://doi.org/10.1519/JSC.0000000000004600",
+      "year": 2023,
+      "doi": "10.1519/JSC.0000000000004600",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A narrative review (Burke and Hawley) states that for high-intensity or high-quality training sessions, high carbohydrate availability is recommended, with intake timed to match or exceed the muscle fuel requirements.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "high endogenous and exogenous CHO availability is recommended, with the timing and intake of CHO matching or exceeding the muscle fuel requirements to support training quality"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The same review notes that maximal hourly glycogen synthesis is about 5% of normal stores, so athletes need adequate time as well as enough carbohydrate to raise glycogen.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 1,
+          "excerpt": "maximal hourly synthesis rates are equivalent to ~5% of the size of normalized stores, athletes need to plan adequate time as well as sufficient CHO intake to increase"
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "A narrative review on power athletes (Payne et al.) says the timing of carbohydrate intake is important and cites studies where 1 g per kg body weight before exercise and 0.5 g per kg during a session increased total work capacity. The passage does not say how long before exercise.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Timing of this intake is important, and studies have indicated that 1 g·kg−1 BW prior to exercise and 0.5 g·kg−1 BW during a training session can increase total work capacity"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The power-athlete review advises using practice sessions to find which foods each athlete digests most easily, so there is confidence in food choices before competition.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 3,
+          "excerpt": "it is important to use practice sessions to determine which foods are the most easily digested by each individual athlete so there is confidence in food choices leading up to a competition"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "Burke and Hawley state that some training sessions should develop competition fluid and carbohydrate intake plans and train the gut to tolerate and deliver these nutrients.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 3,
+          "excerpt": "Some training sessions should develop competition fluid and CHO intake plans, incorporating practice of event-specific behaviors as well as training the gut function needed to tolerate and deliver these nutrients into the bloodstream."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "For specific events, Burke and Hawley suggest a personal plan that uses opportunities to take in fluid and carbohydrate before and during the event, and that balances gut comfort, fuel needs, a tolerable fluid deficit and thirst.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 6,
+          "excerpt": "it is reasonable to develop a bespoke plan for specific events that optimizes opportunities to consume fluid and CHO before and throughout the event to integrate gut comfort, fuel needs, a tolerable fluid deficit, and thirst management."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "A narrative review (Silva et al.) reports that the current caffeine recommendation is about 3 to 6 mg per kg, taken about 1 hour before exercise.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 1,
+          "excerpt": "The current recommendation for caffeine supplementation is ingesting ~ 3-6 mg/kg about 1 h before the onset of exercise."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The same review reasons that, because the caffeine half-life is relatively short, caffeine before a morning competition or training session can enhance performance without compromising nighttime sleep.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 5,
+          "excerpt": "consuming caffeine before a morning competition or training session can enhance performance without compromising nighttime sleep"
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "The same review notes that the performance response to caffeine and its effect on sleep can vary between individuals.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 1,
+          "excerpt": "the performance response to caffeine and the effect of this substance on sleep quality can vary interindividually"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "The power-athlete review, citing a position statement, says body mass change compared with euhydrated baseline values over 24 hours can help monitor hydration, in addition to the personal cues of thirst, void frequency and urine color.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Calculating body mass change compared to these euhydrated values over the course of 24 h can help monitor hydration status throughout the day in addition to the personal cues of thirst, void frequency, and urine color"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In 31 male high school football players across 7 hot outdoor preseason practices, sensitivity and specificity of urine color and urine specific gravity to detect body mass loss of 2% or more were not significant.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 1,
+          "excerpt": "Sensitivity and specificity for using Ucol or USG to determine BM changes was not significant."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "In the same study, the post-practice to next pre-practice difference in urine color was greater after the first outdoor practice and for practices less than 24 hours apart.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 6,
+          "excerpt": "The postpractice to prepractice differences were greater after the first outdoor practice (practice 2) and for practices with less than 24 hours between practices."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The power-athlete review states that optimal hydration recommendations for power athletes are not yet available because of limited research.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 5,
+          "excerpt": "Optimal hydration recommendations are not yet available for power athletes because of the limited research done on this population."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "Burke and Hawley describe starting training with low carbohydrate availability, including fasting overnight, as a strategy to augment adaptation. They cite early investigations that found no superior performance outcomes, which was attributed to overuse of such sessions and the resulting impairment of training intensity.",
+      "evidence": [
+        {
+          "libraryId": "1695",
+          "page": 4,
+          "excerpt": "commencing training with low exogenous CHO availability (fasting overnight and/or withholding CHO during a session)"
+        },
+        {
+          "libraryId": "1695",
+          "page": 4,
+          "excerpt": "Early investigations failed to detect superior performance outcomes; this was attributed to the overemphasis of such sessions within the training program and their resultant impairment of training intensity"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "The power-athlete review, citing earlier guidelines, states that pre-workout meals should be high in carbohydrate (1 to 4 g per kg), lower in protein, fat and fiber, and eaten 1 to 6 hours before competition.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "Preworkout meals should be high in carbohydrate (1 to 4 g·kg−1 BW), lower in protein, fat, and fiber. Preworkout meals should be consumed 1 to 6 h prior to competition"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The power-athlete review cites that when gut distress is common, rinsing the mouth with a sweet carbohydrate drink for about 12 seconds every 7 to 10 minutes increased 1-hour time trial performance.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "When GI distress is prevalent, even rinsing the mouth with a sweet carbohydrate"
+        },
+        {
+          "libraryId": "1967",
+          "page": 3,
+          "excerpt": "beverage for roughly 12 s every 7 to 10 min has proven to increase 1-h time trial performance because of its activation of brain regions that are associated with reward"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "Silva et al. report that in the caffeine trials they reviewed, doses of 2.1 to 6 mg per kg were typically taken 60 minutes or less before testing, with a range of 5 to 60 minutes.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 3,
+          "excerpt": "In trials, the amount of caffeine ingested varied from 2.1 mg/kg to 6 mg/kg and was typically ingested ≤ 60 min (ranging from 5 to 60 min) prior to physical tests or activities"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "Silva et al. report that the International Society of Sports Nutrition recommends 3 to 6 mg per kg of caffeine 60 minutes or less before the activity.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 3,
+          "excerpt": "the recommendations of the International Society of Sports Nutrition remained the same (ingestion of 3-6 mg/kg of caffeine ≤ 60 min prior to the activity)"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "Silva et al. state that caffeine may cause side effects including nervousness, irritability, diuresis, gastrointestinal problems and insomnia.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 2,
+          "excerpt": "caffeine consumption may elicit side effects, including nervousness, irritability, diuresis, gastrointestinal problems, and insomnia"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "Silva et al. report that earlier research has not shown reliably clear caffeine benefits in soccer, rugby, ice hockey and basketball matches, although one meta-analysis found greater running and sprint distances in team sports.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 3,
+          "excerpt": "previous research has not reported reliably clear performance benefits during soccer, rugby, ice hockey, and basketball matches or simulated matches"
+        },
+        {
+          "libraryId": "98",
+          "page": 3,
+          "excerpt": "one meta-analysis [21] identified caffeine benefits in team sport performances with players covering greater running and sprint distances"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "The power-athlete review advises spacing fluid intake over several hours before exercise to allow absorption and avoid hyponatremia and the need to void during the activity.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "When preparing for exercise, it is important to space out fluid intake over the course of several hours to enable fluid absorption and prevent hyponatremia and the need to void during the activity."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The power-athlete review cites that for exercise that is very intense or lasts 1 to 2 hours, 30 to 60 g of carbohydrate per hour provides adequate energy and prevents cognitive fatigue.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 2,
+          "excerpt": "for exercise that is very intense and/or lasting between 1 and 2 h, a carbohydrate intake of 30 to 60 g h−1 provides adequate energy, as well as prevents cognitive fatigue"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The power-athlete review states that the goal of a hydration strategy is to start exercise euhydrated and to lose no more than 2% of body mass by the end of exercise.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "The goal of a hydration strategy should be to begin the exercise session euhydrated and prevent a body mass loss of more than 2% by the end of the exercise period."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The power-athlete review, citing a position stand, states that about 5 to 7 mL per kg of fluid at least 4 hours before the task can achieve this.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Generally, consumption of ~5 to 7 mL kg−1 BW at least 4 h before the task can accomplish this"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The same review suggests adding about 3 to 5 mL per kg of fluid about 2 hours before exercise if urine is dark or absent.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "If dark urine or lack of urine is noticed prior to exercise, it may be beneficial for the individual to add another ~3 to 5 mL kg−1 BW fluid intake roughly 2 h prior to the event."
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "The same review states that water alone should be adequate for exercise lasting an hour or less, and that intense exercise longer than an hour may benefit from added carbohydrate or electrolytes.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "with exercise bouts lasting an hour or less, water alone should be adequate. Athletes participating in intense exercise lasting longer than an hour may benefit from adding carbohydrates and/or electrolytes to their rehydration fluids"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "In the high school football study, body mass did not differ significantly from after one practice to before the next, and the effect size was very small.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 5,
+          "excerpt": "In this study, the postpractice to next day’s prepractice difference in BM was not statistically different, and the effect size was very small, which suggests no practical difference as well."
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "In the same study, urine color showed good sensitivity and specificity for identifying urine specific gravity above 1.020.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 6,
+          "excerpt": "Our study provides evidence of good sensitivity and specificity for using Ucol to determine USG."
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "In the same study, only 11.5% of body mass loss values were greater than 2%, and the authors state it was not unexpected that urine measures could not detect that level.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 5,
+          "excerpt": "with only 11.5% of %BML values greater than 2% across all outdoor practice days"
+        },
+        {
+          "libraryId": "233",
+          "page": 6,
+          "excerpt": "This is not unexpected as our subjects did not experience that level of %BML."
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "In the same study, the greatest body mass loss came in practices held less than 24 hours after the previous one, such as a 2-a-day practice or a morning practice after an evening practice.",
+      "evidence": [
+        {
+          "libraryId": "233",
+          "page": 5,
+          "excerpt": "The practices with the greatest %BML were those after less than 24 hours between practices such as a 2-a-day practice or a morning practice after an evening practice."
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "The power-athlete review states that starting exercise hyperhydrated has not shown physiological or performance benefits and is generally not encouraged.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Beginning a workout hyperhydrated has not been shown to provide physiological or performance benefits and generally is not encouraged"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "The power-athlete review states that an athlete's euhydrated baseline weight can be set by weighing each morning after the first urine void for at least 3 days.",
+      "evidence": [
+        {
+          "libraryId": "1967",
+          "page": 4,
+          "excerpt": "Determining average euhydrated weight can be done by measuring weight in the morning after initial urine void over a period of at least 3 d."
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Silva et al. report that caffeine in gum form is absorbed faster than in capsule form.",
+      "evidence": [
+        {
+          "libraryId": "98",
+          "page": 3,
+          "excerpt": "providing caffeine supplementation in a gum format increases the rate of absorption when compared with a capsule format"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The session is a typical early-morning field or court practice that lasts about 1 to 2 hours, in non-extreme heat.",
+    "The athlete has no clinical nutrition condition and uses caffeine within normal limits."
+  ],
+  "coverageGaps": [
+    "No study of pre-exercise feeding in a window under 45 minutes before high-intensity team-sport training. The cited pre-exercise meal window is 1 to 6 hours.",
+    "No evidence on fueling for athletes with low morning appetite, or on liquid versus solid pre-session options. The closest evidence is a carbohydrate mouth rinse when gut distress is common, tested in 1-hour time trials.",
+    "No pre-session fueling or hydration data for collegiate team-sport athletes or female athletes before early-morning sessions.",
+    "No caffeine study in early-morning collegiate team-sport training sessions.",
+    "Professional judgment (not tested by the cited evidence): if low appetite persists, or intake or body weight concerns appear, refer the athlete to the sports dietitian or Athletic Medicine. This brief does not assess or treat clinical nutrition conditions."
+  ],
+  "leads": [],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "401",
+      "98",
+      "1695",
+      "1967",
+      "1932",
+      "32",
+      "305",
+      "134",
+      "1204",
+      "705",
+      "17",
+      "1270",
+      "860",
+      "233"
+    ],
+    "claimsProposed": 33,
+    "claimsRemoved": 0,
+    "notes": [
+      "Moved guardrails[1] to coverageGaps: it cites no claim."
+    ]
+  }
+}

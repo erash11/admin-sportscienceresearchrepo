@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SP01",
+  "requestId": "ATL-R-20261009-SP01",
+  "version": 1,
+  "createdAt": "2026-12-12T15:51:30.312Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "What training qualities and dose constraints should guide a low-volume strength-and-power session 48 hours before competition when the goal is to preserve readiness without creating unnecessary fatigue?",
+  "decisionContext": {
+    "population": "Healthy collegiate team-sport athletes",
+    "sport": "Strength-and-conditioning environment",
+    "phase": "Forty-eight hours before competition",
+    "outcome": "Retain a meaningful performance stimulus while limiting residual fatigue",
+    "constraints": "Thirty-minute session; existing sport practice; no athlete-specific medical restrictions"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "No source tests a strength-and-power session done 48 hours before competition, or measures readiness 48 hours after a low-volume session. The guidance comes from nearby evidence. The sources are one lab study of high-volume, maximal-intent sessions of about 45 minutes, one systematic review of same-day priming (1 to 12 hours), one narrative review of fatigue in team-sport training weeks, one single-session lab study of cluster sets, and one qualitative interview study of practitioners. In general they point the same way: low volume, high intent, and no training to failure. They do not set a dose for this timing.",
+    "dimensions": {
+      "sourceReview": "Each claim was checked against the full original text. The sources are one systematic review, one narrative review, two laboratory studies and one qualitative interview study. The narrative review cites the fatigue study, so the two do not count as independent support.",
+      "directness": "Low. The fatigue study deliberately used high volumes and measured recovery over 72 hours, but it did not measure a low-volume session. The priming review covers sessions 1 to 12 hours before testing and excludes studies that span a night. The other sources address within-session fatigue or general fatigue control, not this window.",
+      "consistency": "Fair. All sources favor low volume and limited within-set fatigue. They differ in part on the 48-hour window. One study found residual fatigue at 48 hours after high-volume work. The priming review mentions earlier work on priming across a 48-hour period, but it does not test that window.",
+      "transferability": "Moderate to low. The fatigue study used 10 male university or national-level athletes from intermittent and track sports, which is close to the target group. The priming review mixes team-sport athletes with strength athletes, endurance athletes, and untrained or recreationally trained adults. The cluster study used 26 resistance-trained men. The interviews were with 12 practitioners, mainly in soccer and rugby. Only one included study, inside the priming review, used female collegiate team-sport athletes."
+    }
+  },
+  "bottomLine": {
+    "text": "No source tests a session done 48 hours before competition. Nearby evidence suggests low volume, high intensity or intent, and sets that stop well short of failure or of large velocity loss. In one study, high-volume, maximal-intent sessions still reduced muscle function 48 hours later. In the priming review, heavy low-volume work improved strength and power 4 to 6 hours later. That is a different window from 48 hours.",
+    "claimIds": [
+      "C1",
+      "C3",
+      "C5",
+      "C7",
+      "C9",
+      "C10",
+      "C15"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option A: low-volume heavy or maximal-intent work",
+      "text": "Use a few heavy or maximal-intent sets with low total repetitions. Stop well short of failure. The priming review suggests about 3 sets of 3 to 4 repetitions above 80% 1RM, done 4 to 6 hours before competition. That dose was not tested 48 hours before competition. The fatigue study used a low-volume, high-intensity 'refresh' session to maintain qualities between trials, but the study did not measure the effects of that session.",
+      "claimIds": [
+        "C4",
+        "C5",
+        "C7",
+        "C15"
+      ]
+    },
+    {
+      "title": "Lighter-load explosive work may cost less recovery",
+      "text": "In the fatigue study, the jump-squat session caused less fatigue than heavy squats or maximal sprints. The authors suggest that light-load explosive work may need less recovery time. They also warn that comparisons between sessions must be interpreted with caution, because the sessions could not be equated.",
+      "claimIds": [
+        "C1",
+        "C18"
+      ]
+    },
+    {
+      "title": "Option B: isometric or micro-dosed strength work",
+      "text": "During congested periods, practitioners report isometric work, to give a resistance stimulus without the eccentric action, and micro-dosed strength work spread across the week. This comes from practitioner interviews. It is not a tested outcome. The interview study's authors warn that removing eccentric hamstring work entirely may be counterproductive, because detraining can occur within 1 to 4 weeks. Their concern is about weeks without eccentric loading.",
+      "claimIds": [
+        "C12",
+        "C20"
+      ]
+    },
+    {
+      "title": "Short sprint exposure is a practitioner report only",
+      "text": "One practitioner reported giving 1 to 2 sprint repetitions the day before a game, but only when the turnaround is short or the athlete has not sprinted for 14 days. This is one person's report about the day before a game. It is not about 48 hours, and it is not a tested outcome.",
+      "claimIds": [
+        "C21"
+      ]
+    },
+    {
+      "title": "Limit within-set fatigue in any option",
+      "text": "Do not train to failure. Stop sets at low velocity loss. The narrative review recommends about 10 to 20%. Cluster sets are another option: they spread rest inside the set. In one session with trained men, at the same load and volume, cluster sets reduced velocity loss and perceived fatigue during the session. The narrative review says that the effect of cluster methods on later sessions has not been described.",
+      "claimIds": [
+        "C10",
+        "C11",
+        "C15",
+        "C17"
+      ]
+    },
+    {
+      "title": "Keep the session well below high-volume protocols",
+      "text": "Professional judgment (not tested by the cited evidence): a 30-minute session leaves room for a short warm-up and a few work sets. Do not use the high-volume, roughly 45-minute sessions from the fatigue study as a model for this day.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C9"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Bar velocity during sets",
+      "text": "If you have velocity tracking, use velocity loss to end sets. The narrative review links low velocity-loss thresholds to less recovery time and stress over the next 24 to 48 hours.",
+      "claimIds": [
+        "C10"
+      ]
+    },
+    {
+      "label": "Effort-based stop if there is no velocity tracking",
+      "text": "The narrative review describes an alternative: a fixed load with a stop point based on effort, for example stop at RPE 7 or 3 repetitions in reserve. RPE means rating of perceived exertion. The review says that limited data lowers confidence in this method for field-sport athletes.",
+      "claimIds": [
+        "C22",
+        "C23"
+      ]
+    },
+    {
+      "label": "Nontraining load",
+      "text": "Take travel, sleep and nutrition into account. The narrative review names them as contributors to fatigue in training and competition.",
+      "claimIds": [
+        "C13"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Do not copy the 4 to 6 hour priming dose and expect the same effect at 48 hours. The priming review included only studies done 1 to 12 hours before testing, and it excluded studies that spanned a night. Its authors say that more research is needed.",
+      "claimIds": [
+        "C5",
+        "C8",
+        "C16"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The fatigue study used 10 male university or national-level athletes and deliberately high volumes of a single exercise in each session. Its authors say that its applicability to normal training, which uses lower volumes, is questionable. Its 48-hour fatigue result may overstate the fatigue from a low-volume session.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C24"
+      ]
+    },
+    {
+      "text": "The priming review's fatigue comparisons came from untrained, recreationally trained and strength-power athletes. The review says that it is not known whether team-sport athletes respond the same way. Its recovery windows are hours, not days.",
+      "claimIds": [
+        "C5",
+        "C6",
+        "C16"
+      ]
+    },
+    {
+      "text": "The cluster-set study was one session with 26 men. It measured only fatigue during the session and right after it. Two authors helped to develop the autoregulated cluster app. The practitioner evidence comes from 12 interviews about hamstring training, so it describes practice, not outcomes.",
+      "claimIds": [
+        "C11",
+        "C25",
+        "C12"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "A study that measures jump, sprint or strength 48 hours after a low-volume heavy or explosive session in trained team-sport athletes would directly answer this question.",
+      "claimIds": [
+        "C1",
+        "C5"
+      ]
+    },
+    {
+      "text": "More studies with female and collegiate team-sport athletes would show whether the same doses transfer. The only such study in the pack measured performance 6 hours after a session, not 48 hours.",
+      "claimIds": [
+        "C6",
+        "C19"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "The sources do not agree fully on the 48-hour window. In the fatigue study, high-volume maximal-intent sessions still reduced muscle function at 48 hours. The authors give partial support to at least 48 hours between maximal-intent sessions when peak performance is a priority. In its introduction, the priming review cites earlier work on resistance priming across a 48-hour period. But the review itself included only same-day studies of 1 to 12 hours, and no study that spanned a night. Volume may explain part of the difference: the fatigue study used high volumes, and the priming review favors low volumes. The pack does not settle this.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3",
+      "C6",
+      "C14",
+      "C16"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1339",
+      "sourceFile": "Neuromuscular Fatigue and Recovery after Heavy Resistance, Jump, and Sprint Training.pdf",
+      "citation": "Thomas K, Brownstein CG, Dent J, Parker P, Goodall S, Howatson G. Neuromuscular Fatigue and Recovery after Heavy Resistance, Jump, and Sprint Training. Medicine and Science in Sports and Exercise. 2018;50(12):2526-2535.",
+      "year": 2018,
+      "doi": "10.1249/MSS.0000000000001733",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1795",
+      "sourceFile": "The use of acute exercise interventions as game day priming strategies to improve physical performance and athlete readiness in team-sport athletes - A systematic review.pdf",
+      "citation": "Mason B, McKune A, Pumpa K, Ball N. The Use of Acute Exercise Interventions as Game Day Priming Strategies to Improve Physical Performance and Athlete Readiness in Team-Sport Athletes: A Systematic Review. Sports Med. 2020.",
+      "year": 2020,
+      "doi": "10.1007/s40279-020-01329-1",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1932",
+      "sourceFile": "Managing Fatigue in Team Sports - A Brief Review of Concurrent Training Effects Within the Microcycle.pdf",
+      "citation": "Grammenou M, Nulty CD. Managing Fatigue in Team Sports: A Brief Review of Concurrent Training Effects Within the Microcycle. Strength and Conditioning Journal. 2025;47(5):589-600.",
+      "year": 2025,
+      "doi": "10.1519/ssc.0000000000000903",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1414",
+      "sourceFile": "Personalized resistance training mitigates neuromuscular and perceived fatigue - The autoregulation cluster training method.pdf",
+      "citation": "Dello Iacono A, Hillan J, Watson K. Personalizing Resistance Training Mitigates Neuromuscular and Perceived Fatigue: The Autoregulation Cluster Training Method. International Journal of Sports Physiology and Performance. 2023. Ahead of print.",
+      "year": 2023,
+      "doi": "10.1123/ijspp.2022-0382",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "489",
+      "sourceFile": "Practices and perceptions in hamstring training for injury prevention and enhancement of athletic performance - A qualitative analysis.pdf",
+      "citation": "Ross S, Ripley NJ, Comfort P. Practices and perceptions in hamstring training for injury prevention and enhancement of athletic performance: A qualitative analysis. International Journal of Sports Science & Coaching. 2025:17479541251374792.",
+      "year": 2025,
+      "doi": "10.1177/17479541251374792",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In 10 male athletes who did high-volume, maximal-effort strength, jump or sprint sessions, self-reported fatigue resolved by 48 hours (jump) or 72 hours (strength and sprint). Voluntary force was about 6 to 8% lower at 48 hours, and twitch force was 5 to 6% lower. The reductions in muscle function persisted for 48 hours after all three sessions.",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 1,
+          "excerpt": "Each intervention elicited fatigue that resolved by 48 (JUMP) and 72 h (STR and SPR). Decrements in muscle function (reductions in the potentiated quadriceps twitch force) persisted for 48 h after all exercise."
+        },
+        {
+          "libraryId": "1339",
+          "page": 7,
+          "excerpt": "The capacity to produce voluntary force was impaired for 48 h after all training, with decrements in MVC force of 8%, 7%, and 6% on average for strength, jump, and sprint training."
+        },
+        {
+          "libraryId": "1339",
+          "page": 8,
+          "excerpt": "Similarly, twitch force was reduced compared with baseline for 48 h in all trials, indicating a prolonged decrement in muscle function, with values remaining depressed by 5%-6% on average at 48 h."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The authors say that their data give partial support to separating maximal-intent training sessions by at least 48 hours when peak performance is a priority, because most measures took 72 hours to fully recover.",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 8,
+          "excerpt": "The data also provide some support to the assertion that training sessions that emphasize maximal intent should be separated by at least 48 h if peak performance is a priority, as the majority of variables under study took 72 h to fully resolve."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In the same study, the authors deliberately used a high volume of a single exercise for each session, for example back squats at 80% 1RM. Each session lasted about 45 minutes. The authors say that the results may not apply to normal training, which uses lower volumes and more exercise variety.",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 9,
+          "excerpt": "we deliberately chose to study a high volume of exercise for each training stimulus and limited each to a single exercise"
+        },
+        {
+          "libraryId": "1339",
+          "page": 3,
+          "excerpt": "were similar in duration (approximately 45 min, including the standardized warm-up)"
+        },
+        {
+          "libraryId": "1339",
+          "page": 9,
+          "excerpt": "For these reasons, the applicability of the results to regular athletic development training, which typically involves lower volumes and higher variation of exercises within sessions, is questionable."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The same researchers used a low-volume, high-intensity 'refresh' session between trials to maintain the qualities under study. The study did not measure the effects of that session. The authors cite earlier research that strength can be maintained with low doses if intensity stays close to maximal.",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 4,
+          "excerpt": "This consisted of a low-volume, high-intensity stimulus for each physical quality in a single session"
+        },
+        {
+          "libraryId": "1339",
+          "page": 4,
+          "excerpt": "Previous research has demonstrated that strength qualities can be adequately maintained for prolonged periods using low doses provided the intensity of exercise remains close to maximal"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "A systematic review of exercise done 1 to 12 hours before testing looked at priming for team-sport athletes. It included healthy adults with mixed training backgrounds. In the review, heavy, low-volume resistance training raised strength and power after 4 to 6 hours of recovery. The gains were limited after shorter (1 to 3 hours) and longer (6 to 12 hours) recovery.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 1,
+          "excerpt": "Resistance training using heavy loads at low volumes increased strength and power measures following a 4-6 h recovery, with limited improvements observed following shorter (1-3 h) and longer (6-12 h) recovery periods."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "The same review says that high resistance-training volumes can increase fatigue and reduce neuromuscular function, which may offset priming effects. The studies behind this point used untrained, recreationally trained, or strength-and-power athletes. The review says that it is not known whether team-sport athletes would respond the same way.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 13,
+          "excerpt": "as high volumes can lead to increased fatigue and a reduction in neuromuscular function [49], which may offset any positive priming effects associated with prior RT"
+        },
+        {
+          "libraryId": "1795",
+          "page": 13,
+          "excerpt": "It is important to note that these studies were conducted with untrained [31] or recreationally trained participants [28], and those competing in strength and power sports (i.e. powerlifting, javelin, speed skating) [25]."
+        },
+        {
+          "libraryId": "1795",
+          "page": 13,
+          "excerpt": "Therefore, it is unknown if similar findings would be observed in team-sport athletes under the same conditions."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "The review found that moderate- to high-intensity, low-volume resistance training had the greatest effect on strength, power and speed. It suggests 3 sets of 3 to 4 repetitions above 80% 1RM, done 4 to 6 hours before competition. It warns that more repetitions decreased performance and extended recovery time.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 18,
+          "excerpt": "moderate- to high-intensity low-volume RT had the greatest effect on strength, power and speed performance"
+        },
+        {
+          "libraryId": "1795",
+          "page": 18,
+          "excerpt": "RT interventions of 3 sets of 3-4 repetitions using heavy loads (i.e. > 80% 1RM), performed 4-6 h prior to competition."
+        },
+        {
+          "libraryId": "1795",
+          "page": 18,
+          "excerpt": "Consideration must be given to overall volume when implementing RT priming strategies as increased repetitions led to decreased performance and required extended recovery times"
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The review authors say that more research is needed to find out how combinations of exercise type, intensity and recovery time change performance and readiness on competition day.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 18,
+          "excerpt": "From this review, it is evident that more research is needed to determine whether combinations of exercise modalities, intensities and recovery periods may lead to different performance and readiness responses for team-sport athletes on the day of competition."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "A narrative review for team-sport practitioners discusses resistance-training volume. It says that the practical goal is to avoid high volumes that may be unnecessary and may add to the fatigue that builds up over training and competition.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "in practice, the goal is simply to avoid those high training volumes that may be impractical or unnecessary and may indeed contribute to accumulated fatigue in the context of training and competing"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "The same narrative review cites earlier studies and recommends that sets end at a low velocity loss of about 10 to 20%. It says that this can still stimulate improvement while reducing recovery time and stress over the next 24 to 48 hours, compared with a higher threshold.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "a low VL (;10-20%) is recommended as a set completion threshold"
+        },
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "This approach can stimulate improvements while reducing recovery time and stress in the following 24-48 hours, compared with a higher velocity threshold."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "In 26 resistance-trained men who did squat and bench press at 75% 1RM, with volume and total rest matched, both cluster-set formats caused less velocity loss than traditional sets. The two formats were fixed rest redistribution (IRR) and autoregulated clusters (ACT). ACT reduced velocity loss more than IRR. Perceived fatigue followed the same pattern. The study measured perceived fatigue within 5 minutes after each exercise in a single session.",
+      "evidence": [
+        {
+          "libraryId": "1414",
+          "page": 1,
+          "excerpt": "Twenty-six resistance-trained men completed 3 sessions including the back-squat and bench-press exercises matched for load (75% of 1-repetition maximum), volume (24 repetitions), and total rest (240 s)."
+        },
+        {
+          "libraryId": "1414",
+          "page": 1,
+          "excerpt": "IRR and ACT induced less velocity loss than TRA (b = −2.09, P < .001). ACT also mitigated velocity loss more than IRR"
+        },
+        {
+          "libraryId": "1414",
+          "page": 1,
+          "excerpt": "Perceived fatigue responses mirrored the pattern observed for the velocity loss outputs"
+        },
+        {
+          "libraryId": "1414",
+          "page": 3,
+          "excerpt": "Subjects were asked to report their ROF within 5 minutes upon completion of each exercise."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "Twelve practitioners were interviewed about hamstring training. Seven of them described using isometric training during fixture congestion, to give a resistance stimulus without the eccentric action. One described spreading micro-doses of strength work across a training camp instead of loading it all at once.",
+      "evidence": [
+        {
+          "libraryId": "489",
+          "page": 7,
+          "excerpt": "Practitioners (n = 7) discussed the use of isometric training during these periods as a means of providing a resistance training stimulus without the associated eccentric action"
+        },
+        {
+          "libraryId": "489",
+          "page": 7,
+          "excerpt": "I typically use micro doses for our strength work throughout the [training] camp, rather than loading it all in one go"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The team-sport narrative review notes that nontraining variables such as travel, sleep and nutrition contribute to fatigue in training and competition.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 1,
+          "excerpt": "In addition, nontraining variables such as travel, sleep, and nutrition play a role in the fatigue experienced while training and competing."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In its introduction, the priming review cites an earlier review of resistance priming that looked at neuromuscular performance across a 48-hour period. This is cited background. It is not a finding of the priming review.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 2,
+          "excerpt": "These studies are further supported by a recent review investigating RT priming as a strategy for improving neuromuscular performance across a 48-h period [4]."
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "The narrative review cites earlier work that training to failure increases recovery time. It says that training that keeps intensity high but avoids failure likely gives enough strength gain, and makes problems in later sessions less likely when training and competition are congested.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 4,
+          "excerpt": "resistance exercise performed to failure seems to increase recovery time because of greater muscle damage and neuromuscular fatigue compared with nonfailure training"
+        },
+        {
+          "libraryId": "1932",
+          "page": 4,
+          "excerpt": "avoiding failure while keeping training intensity high is likely to yield sufficient strength gains (36), which should reduce the likelihood of compromising subsequent training sessions, especially when training and competition periods are congested"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The priming review excluded studies whose 1 to 12 hour window spanned a night, to remove the recovery effect of sleep. Thus it gives no data on multi-day windows such as 48 hours.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 4,
+          "excerpt": "Studies that fell within 1-12 h yet spanned overnight were excluded to negate the recovery effects of sleep [19]."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The narrative review says that rest-pause and cluster methods seem to reduce fatigue inside the set. It adds that their effect on later training sessions has not yet been described.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 4,
+          "excerpt": "Although the within-set fatigue seems to be reduced by these methods, the impact that such strategies may have on subsequent training sessions is yet to be described in the literature (60)."
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The fatigue-study authors suggest that training to accelerate relatively light loads, such as jump squats, may need less recovery than heavy squats or maximal sprints. They warn that comparisons between their sessions must be interpreted with caution, because the sessions could not be equated.",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 8,
+          "excerpt": "training methods that emphasize the ability to generate impulse to accelerate relatively light loads might require less recovery time than heavy-resistance or maximal sprint training"
+        },
+        {
+          "libraryId": "1339",
+          "page": 8,
+          "excerpt": "Equating the training stimulus between trials is an impossible endeavor, and therefore any between-trial comparisons should be interpreted with caution."
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "One study included in the priming review used collegiate women basketball players. It found that vertical jump, anaerobic power and shooting accuracy did not change 6 hours after strength training.",
+      "evidence": [
+        {
+          "libraryId": "1795",
+          "page": 20,
+          "excerpt": "Vertical jump, anaerobic power, and shooting accuracy are not altered 6 hours after strength training in collegiate women basketball players"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "The interview-study authors argue that fully removing the Nordic hamstring exercise during fixture congestion may be counterproductive, unless the athlete gets another eccentric stimulus. They cite research that detraining can occur within 1 to 4 weeks after eccentric training stops.",
+      "evidence": [
+        {
+          "libraryId": "489",
+          "page": 8,
+          "excerpt": "may be counterproductive, unless the athlete is exposed to an alternative eccentrically biased resistance training stimulus during this time period"
+        },
+        {
+          "libraryId": "489",
+          "page": 8,
+          "excerpt": "de-training can occur within one-to-four weeks of the removal of the eccentric training stimulus"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "One soccer practitioner reported giving a very small dose of 1 to 2 sprint repetitions the day before a game. They do this only when the turnaround between games is short or the athlete has not sprinted for 14 days.",
+      "evidence": [
+        {
+          "libraryId": "489",
+          "page": 5,
+          "excerpt": "exposing them to a very small dose of probably 1-2 repetitions the day before the game"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "As an alternative to velocity tracking, the narrative review describes a stop based on effort. The load is fixed, and the set ends at a target effort, for example 2 to 4 sets of 5 at 85% 1RM that stop at RPE 7 or 3 repetitions in reserve.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "prescribing a fixed load with an autoregulated number of sets alongside a suggested repetition range and proximity to failure, such as 2-4 sets of 5 repetitions at 85% 1RM, which terminates at RPE 7 or RIR 3"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The narrative review says that there is little data on effort-based stops for field-sport athletes, and that this limits confidence in recommending them.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "This scarcity of data limits the confidence in recommending these methods despite emerging evidence of their long-term benefits within RT (35)."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The participants in the fatigue study competed at university or national level, in intermittent sports (6) or track and field (4).",
+      "evidence": [
+        {
+          "libraryId": "1339",
+          "page": 2,
+          "excerpt": "were currently competing in intermittent (n = 6) or track and field (n = 4) sports at university or national standard"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "The cluster-set study included only men, and two of its authors are on the team that developed the autoregulated cluster training app. The authors declare this as a conflict of interest.",
+      "evidence": [
+        {
+          "libraryId": "1414",
+          "page": 7,
+          "excerpt": "First, we only included male subjects, who performed 2 exercises."
+        },
+        {
+          "libraryId": "1414",
+          "page": 8,
+          "excerpt": "as they are part of the team that conceptualized and developed the ACT mobile app"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "Athletes are resistance-trained and familiar with the planned exercises.",
+    "Sport practice on the same day and the next day is normal in volume and not unusually demanding.",
+    "Velocity tracking may or may not be available. The options do not depend on it."
+  ],
+  "coverageGaps": [
+    "No source measures performance or fatigue about 48 hours after a low-volume strength or power session. The fatigue study's low-volume 'refresh' session was not measured.",
+    "No dose-response data relates resistance-session volume to residual fatigue at 48 hours in collegiate team-sport athletes.",
+    "Only one study in the pack used female collegiate team-sport athletes, and it measured performance 6 hours after the session, not 48 hours.",
+    "Professional judgment (not tested by the cited evidence): this brief informs session design for healthy athletes. It does not replace individual decisions by coaching and medical staff."
+  ],
+  "leads": [
+    {
+      "libraryId": "654",
+      "citation": "Madruga-Parera, M., Dos'Santos, T., Bishop, C., Turner, A., Blanco, D., Beltran-Garrido, V., Moreno-Pérez, V., & Romero-Rodríguez, D. (2021). Assessing inter-limb asymmetries in soccer players: Magnitude, direction and association with performance. Journal of Human Kinetics, 79, 41–53. https://doi.org/10.2478/hukin-2021-0081",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    },
+    {
+      "libraryId": "630",
+      "citation": "Arede, J., Zhou, R., Singh, H., & Schöllhorn, W. I. (2025). Applying differential learning during rehabilitation after anterior cruciate ligament injury: A basketball single-case study. Healthcare, 13(24), 3247. https://doi.org/10.3390/healthcare13243247",
+      "note": "Possible lead found by keyword match; not checked for relevance, and its original text was not accessible, so it supports no claim."
+    }
+  ],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "489",
+      "542",
+      "1795",
+      "1932",
+      "474",
+      "1339",
+      "1414",
+      "536",
+      "1202",
+      "879",
+      "60",
+      "1793",
+      "98",
+      "371"
+    ],
+    "claimsProposed": 25,
+    "claimsRemoved": 0,
+    "notes": [
+      "Moved guardrails[1] to coverageGaps: it cites no claim."
+    ]
+  }
+}

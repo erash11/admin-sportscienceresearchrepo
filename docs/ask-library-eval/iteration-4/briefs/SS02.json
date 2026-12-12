@@ -1,0 +1,644 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SS02",
+  "requestId": "ATL-R-20261009-SS02",
+  "version": 1,
+  "createdAt": "2026-12-12T15:50:01.312Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "How should sports science staff interpret a week in which external load is elevated, athlete-reported wellness worsens, but a standardized neuromuscular test remains stable?",
+  "decisionContext": {
+    "population": "Collegiate team-sport athletes",
+    "sport": "In-season training and competition monitoring",
+    "phase": "Review of the current seven-day microcycle",
+    "outcome": "Decide what follow-up is warranted before changing group or individual training exposure",
+    "constraints": "Measures have different error and timing; individual baselines vary; no single measure is designated as the gold standard"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Several sources address parts of the question, but none tests a week where load rises, wellness worsens and a neuromuscular test stays stable. The advice to combine measures comes from a narrative review, a practitioner framework and author discussion, not from outcome tests. The sources disagree on how much wellness responds to load. Most samples are professional male athletes, not collegiate athletes.",
+    "dimensions": {
+      "sourceReview": "One narrative review, one practitioner framework report, several observational cohort studies, one principal-component analysis, one exploratory within-player comparison of pre-injury and control periods, and one methods article on missing data.",
+      "directness": "Indirect. The sources address each measure and how to combine measures. None tests a decision rule for this exact pattern of mixed signals.",
+      "consistency": "The sources agree that no single measure should decide. They differ on how much wellness responds to changes in load or schedule. One youth soccer study found that soreness and neuromuscular decline peaked on different days.",
+      "transferability": "Limited. The samples are professional male soccer, Australian football and rugby sevens players, plus one group of under-19 male soccer players. The only collegiate sample is a missing-data methods article on sleep wearables in American football. No female athletes were studied."
+    }
+  },
+  "bottomLine": {
+    "text": "The evidence is limited and indirect. A stable neuromuscular test does not, by itself, show that an athlete is coping with the week. A review of Australian football monitoring says these tests give limited information on their own, and that the sensitivity of jump tests to training load is unknown. Worsening wellness is a separate signal. Practitioners commonly use it to prompt a closer look at other monitoring data, but the validity of most wellness questionnaires is not established.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3",
+      "C10",
+      "C20"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: check data completeness first",
+      "text": "In collegiate American football wearable data, missing entries were not completely random, and response rates fell across the season. The author says dashboard summaries are biased when data are not missing completely at random. Professional judgment (not tested by the cited evidence): before reading a drop in team wellness, check whether it comes from which athletes did or did not respond.",
+      "claimIds": [
+        "C12",
+        "C25"
+      ]
+    },
+    {
+      "title": "Option: compare each athlete to their own usual range",
+      "text": "In practice, wellness responses are often compared to each athlete's own normal response. A hamstring injury study suggests the same individual-baseline approach for training load, but it did not test this approach. Professional judgment (not tested by the cited evidence): apply an individual baseline to the neuromuscular test as well.",
+      "claimIds": [
+        "C21"
+      ]
+    },
+    {
+      "title": "Option: read soreness apart from general wellness",
+      "text": "In professional Australian football, soreness did not group with fatigue, sleep, stress and motivation. In under-19 soccer players, soreness peaked on a different day from the largest drops in jump and hamstring results.",
+      "claimIds": [
+        "C10",
+        "C23"
+      ]
+    },
+    {
+      "title": "Option: review the whole week, not one session",
+      "text": "In under-19 soccer players, the acceleration and deceleration count of each session did not correlate with the drop in jump or hamstring results across that session. The authors suggest, without testing it, that the cumulative effect and timing of hard sessions may matter more.",
+      "claimIds": [
+        "C4",
+        "C5"
+      ]
+    },
+    {
+      "title": "Option: ask about stressors outside training",
+      "text": "The youth soccer authors name academic and psychosocial demands as possible factors, but they did not measure them. In rugby sevens players, heart rate variability fell more around an international tournament with disrupted travel, although match load was not clearly different. Professional judgment (not tested by the cited evidence): stressors outside training are likely relevant for collegiate athletes during the season.",
+      "claimIds": [
+        "C5",
+        "C29"
+      ]
+    },
+    {
+      "title": "Option: confirm the test conditions",
+      "text": "A practitioner framework says jump tests need maximal effort, precise scheduling and athlete buy-in. Professional judgment (not tested by the cited evidence): confirm that this week's stable result came from a test done under the usual conditions.",
+      "claimIds": [
+        "C27"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Wellness and soreness",
+      "text": "Wellness ratings are widely used to prompt further checks, but most questionnaires lack validity evidence. Soreness behaved as a separate item in one Australian football analysis. The soccer study authors cite earlier work that found morning wellness ratings more sensitive to daily load changes than heart-rate indices.",
+      "claimIds": [
+        "C9",
+        "C10",
+        "C20"
+      ]
+    },
+    {
+      "label": "Neuromuscular test",
+      "text": "A review says a change in the test can prompt a look at the other data. A stable result does not clear an athlete, because the test's sensitivity to training load is unknown. A practitioner framework notes that jump tests need maximal effort and precise scheduling.",
+      "claimIds": [
+        "C2",
+        "C3",
+        "C27"
+      ]
+    },
+    {
+      "label": "External load",
+      "text": "Read an elevated week together with its known limits. GPS gives only indirect estimates of neuromuscular load. Load also varied from week to week for the same session type, even when the planned session content stayed the same.",
+      "claimIds": [
+        "C13",
+        "C14"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "No single measure decides readiness. The value of many monitoring measures for detecting meaningful changes in injury risk or match performance is unknown.",
+      "claimIds": [
+        "C1"
+      ]
+    },
+    {
+      "text": "Do not read a stable neuromuscular test as proof that the athlete is not fatigued.",
+      "claimIds": [
+        "C1",
+        "C2"
+      ]
+    },
+    {
+      "text": "Professional judgment (not tested by the cited evidence): this brief informs follow-up and does not diagnose. If an athlete reports pain, injury or illness, decisions about that athlete's exposure stay with the treating athletic medicine clinicians. The review says training load decisions rely on collaboration between coaches and scientists.",
+      "claimIds": [
+        "C28"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "Most studies are in professional male soccer, Australian football and rugby sevens players, plus 39 under-19 male soccer players. The only collegiate data come from a missing-data methods article on sleep wearables in American football. No female athletes were studied.",
+      "claimIds": [
+        "C4",
+        "C6",
+        "C8",
+        "C10",
+        "C12"
+      ]
+    },
+    {
+      "text": "The advice to combine measures comes from a narrative review, a practitioner framework and author discussion. It was not tested against outcomes.",
+      "claimIds": [
+        "C1",
+        "C3",
+        "C7",
+        "C26",
+        "C28"
+      ]
+    },
+    {
+      "text": "The youth soccer study lasted two weeks, and its authors call the sample modest. The rugby sevens study had 10 players, one pair of tournaments and no standardized performance testing.",
+      "claimIds": [
+        "C4",
+        "C6"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Studies that measure how sensitive a neuromuscular test is to changes in training load could change how much weight a stable result should carry.",
+      "claimIds": [
+        "C2"
+      ]
+    },
+    {
+      "text": "Collegiate studies that test how to act on weeks with mixed load, wellness and neuromuscular signals could change this guidance.",
+      "claimIds": [
+        "C28"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "The sources disagree on how much wellness responds to load. The Australian football review cites earlier work linking poorer wellness to higher training load, but also says wellness may give only an acute picture of readiness. In rugby sevens players, self-reported recovery measures declined after both tournaments. In professional soccer players, microcycle length changed external load but not perceived wellness, and those authors say results may vary with team level and training method. Separately, in under-19 soccer players, soreness peaked on a different day from the largest neuromuscular drops.",
+    "claimIds": [
+      "C22",
+      "C6",
+      "C8",
+      "C23"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1906",
+      "sourceFile": "Training monitoring in professional Australian football - theoretical basis and recommendations for coaches and scientists.pdf",
+      "citation": "Ryan S, Kempton T, Impellizzeri FM, Coutts AJ. Training monitoring in professional Australian football: theoretical basis and recommendations for coaches and scientists. Science and Medicine in Football. 2020;4(1):52-58.",
+      "year": 2020,
+      "doi": "10.1080/24733938.2019.1641212",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1661",
+      "sourceFile": "The Impact of Weekly Acceleration and Deceleration Loads on Neuromuscular Performance in Soccer - A Session-to-Session Analysis.pdf",
+      "citation": "Tan B, Hu A, Zheng Y. The Impact of Weekly Acceleration and Deceleration Loads on Neuromuscular Performance in Soccer: A Session-to-Session Analysis. Journal of Sports Science and Medicine. 2025;24:851-860.",
+      "year": 2025,
+      "doi": "10.52082/jssm.2025.851",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "719",
+      "sourceFile": "Effects of consecutive domestic and international tournaments on heart rate variability in an elite rugby sevens team.pdf",
+      "citation": "Effects of consecutive domestic and international tournaments on heart rate variability in an elite rugby sevens team. Journal of Science and Medicine in Sport. 2019;22(5):616-621.",
+      "year": 2019,
+      "doi": "10.1016/j.jsams.2018.11.022",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "718",
+      "sourceFile": "Effect of the length of the microcycle on the daily external load, fatigue, sleep quality, stress, and muscle soreness of professional soccer players - A full-season study.pdf",
+      "citation": "Effect of the length of the microcycle on the daily external load, fatigue, sleep quality, stress, and muscle soreness of professional soccer players: A full-season study. Sports Health. 2022;15(5):695-699.",
+      "year": 2022,
+      "doi": "10.1177/19417381221131531",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "133",
+      "sourceFile": "Data Reduction Approaches to Athlete Monitoring in Professional Australian Football.pdf",
+      "citation": "Ryan S, Kempton T, Coutts AJ. Data Reduction Approaches to Athlete Monitoring in Professional Australian Football. International Journal of Sports Physiology and Performance. 2020;(Ahead of Print). DOI: 10.1123/ijspp.2020-0083",
+      "year": 2020,
+      "doi": "10.1123/ijspp.2020-0083",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "251",
+      "sourceFile": "Hamstring injury risk in male professional football - Do external training loads play a role.pdf",
+      "citation": "Nilsson T, Fransson D, Borjesson M, Lundblad M, Ivarsson A. Hamstring injury risk in male professional football: do external training loads play a role? BMJ Open Sport & Exercise Medicine. 2025;11:e002649.",
+      "year": 2025,
+      "doi": "10.1136/bmjsem-2025-002649",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "393",
+      "sourceFile": "Missing data in sport science - A didactic example using wearables in American football.pdf",
+      "citation": "Tenan MS. Missing Data in Sport Science: A Didactic Example Using Wearables in American Football. Sports Med. 2023.",
+      "year": 2023,
+      "doi": "10.1007/s40279-023-01829-w",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "132",
+      "sourceFile": "Data everyhwere, insight nowhere - A practical quadrant-based model for monitoring training load vs response in elite football.pdf",
+      "citation": "Buchheit M, Hader K. Data everywhere, insight nowhere: a practical quadrant-based model for monitoring training load vs. response in elite football. Sport Performance & Science Reports. 2025;258(May):v1.",
+      "year": 2025,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "909",
+      "sourceFile": "Between microcycle variaiblity of external soccer training loads through the evaluation of a contemporary periodization training model CUPs.pdf",
+      "citation": "Owen A, Weston M, Clancy C. Between-microcycle variability of external soccer training loads through the evaluation of a contemporary periodisation training model 'CUPs'. International Journal of Sports Science & Coaching. 2024.",
+      "year": 2024,
+      "doi": "10.1177/17479541241251424",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A narrative review of monitoring in professional Australian football says neuromuscular screening tests give limited information on their own for predicting training readiness and injury risk. The review advises caution when interpreting their results. It also says the value of many monitoring measures for detecting meaningful changes in injury risk and match performance is unknown.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "Current evidence shows that neuromuscular screening tests provide practitioners with limited information to predict the training readiness and injury risk status of their athletes in isolation, hence we suggest caution when interpreting results from these tests."
+        },
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "the utility of many of the monitoring measures described in this review in detecting meaningful changes in injury risk and match performance remains unknown."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "The same review says adductor strength and jump (CMJ) performance fall after competition matches. Their sensitivity to changes in training load is unknown, so the authors say to use them together with other measures when judging readiness to train.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "While adductor strength and CMJ performance are reduced following competition matches, their sensitivity to changes in training load are unknown, hence they should be used in conjunction with other measures when assessing a player’s readiness to train."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The review says that in practice, changes in regularly given fitness and fatigue tests can prompt a closer look at other monitoring data when judging an individual player's readiness to train.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "changes in these and similar measures administered regularly (i.e., each week between matches) can prompt further examination of other monitoring data when assessing an individual player’s readiness to train"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "In 39 male under-19 soccer players followed for two weeks, jump (CMJ) and hamstring strength were lower after training than before it on every training day. The acceleration and deceleration counts of each session did not significantly correlate with these before-to-after changes. The authors say the sample was modest and the monitoring period was only two weeks.",
+      "evidence": [
+        {
+          "libraryId": "1661",
+          "page": 1,
+          "excerpt": "Significant post-training reductions in CMJ (all days p < 0.001) and HS (all days p < 0.001) were observed"
+        },
+        {
+          "libraryId": "1661",
+          "page": 1,
+          "excerpt": "However, no statistically significant correlations were found between daily acceleration/deceleration counts and changes in CMJ or HS performance."
+        },
+        {
+          "libraryId": "1661",
+          "page": 8,
+          "excerpt": "First, the sample size was modest and restricted to competitive under-19 male players."
+        },
+        {
+          "libraryId": "1661",
+          "page": 8,
+          "excerpt": "Third, the monitoring period was limited to two consecutive weeks"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The authors of that under-19 study suggest, without testing it, that the cumulative effect and timing of high-intensity training may matter more for neuromuscular decline. They also name other factors they did not measure that may predict it better, such as total distance, high-intensity running, and academic or psychosocial stressors.",
+      "evidence": [
+        {
+          "libraryId": "1661",
+          "page": 1,
+          "excerpt": "Instead, the cumulative effect and timing of high-intensity training may play a more substantial role in contributing to fatigue and neuromuscular decline."
+        },
+        {
+          "libraryId": "1661",
+          "page": 8,
+          "excerpt": "other factors such as total distance covered, high-intensity running, or even nontraining stressors (e.g., academic or psychosocial demands) may play a more predictive role."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "In 10 Olympic-level rugby sevens players, several self-reported recovery measures declined after both a domestic and an international tournament. Heart rate variability, a heart-based measure and not a neuromuscular test, declined only around the international tournament, and not all of these declines were statistically significant (p = 0.02 to 0.07). The authors note a small sample, only one pair of tournaments, and no standardized performance testing.",
+      "evidence": [
+        {
+          "libraryId": "719",
+          "page": 1,
+          "excerpt": "Decrements in various ASRM were observed in response to both tournaments"
+        },
+        {
+          "libraryId": "719",
+          "page": 1,
+          "excerpt": "whereas decrements in LnRMSSD were only observed in response to the international tournament"
+        },
+        {
+          "libraryId": "719",
+          "page": 5,
+          "excerpt": "This study was limited by the small sample of elite players and inclusion of only one pair of consecutive tournaments."
+        },
+        {
+          "libraryId": "719",
+          "page": 5,
+          "excerpt": "lack of standardized performance testing and other physiological indicators of stress and impaired recovery"
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "In their introduction, the rugby sevens authors state, citing earlier work, that using both objective markers, such as heart rate variability, and subjective markers likely gives a more complete picture of individual responses.",
+      "evidence": [
+        {
+          "libraryId": "719",
+          "page": 2,
+          "excerpt": "it is likely that inclusion of both objective (e.g., HRV) and subjective markers enable a more complete evaluation of individual responses."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "Over a full season in one professional Spanish second-division soccer team, microcycle length changed external load but had no significant effect on perceived wellness. The authors caution that results may vary with team level and training method.",
+      "evidence": [
+        {
+          "libraryId": "718",
+          "page": 1,
+          "excerpt": "The length of the microcycle had a significant effect on volume- and intensity-related external load variables, but no significant effect on perceived wellness was observed."
+        },
+        {
+          "libraryId": "718",
+          "page": 4,
+          "excerpt": "although the length of the microcycle had no significant effect on perceived wellness in this study, caution is needed, because data may vary according to multiple factors (eg, team level and training methodology)."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "In their introduction, the soccer study authors cite earlier research that found morning wellness ratings, such as fatigue and soreness, more sensitive than heart-rate indices to daily changes in load. They state that this implies coaches should routinely measure both external load and perceived wellness.",
+      "evidence": [
+        {
+          "libraryId": "718",
+          "page": 2,
+          "excerpt": "Morning measures of perceived wellness (eg, fatigue and muscle soreness ratings) were more sensitive than heart-rate-derived indices to daily fluctuations in load"
+        },
+        {
+          "libraryId": "718",
+          "page": 2,
+          "excerpt": "This implies that strength and conditioning coaches should routinely measure both external load and perceived wellness."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In 45 professional Australian footballers over one season, a principal-component analysis of daily monitoring data found separate components for external load, perceived wellness and internal load. Perceived soreness did not group with the other wellness items, and the authors call it a distinct element of wellness.",
+      "evidence": [
+        {
+          "libraryId": "133",
+          "page": 1,
+          "excerpt": "The Daily PCA identiﬁed components representing external load, perceived wellness, and internal load."
+        },
+        {
+          "libraryId": "133",
+          "page": 1,
+          "excerpt": "Perceived soreness represents a distinct element of a player’s perception of wellness."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "A methods article using collegiate American football sleep wearable data says dashboard summaries are biased when data are not missing completely at random.",
+      "evidence": [
+        {
+          "libraryId": "393",
+          "page": 1,
+          "excerpt": "Whether data are aggregated on a dashboard as simple histograms and averages or with higher-level analytics, violating the ‘missing completely at random’ assumption results in a biased dashboard."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "A practitioner framework for elite football says GPS data give only indirect estimates of changes in neuromuscular load.",
+      "evidence": [
+        {
+          "libraryId": "132",
+          "page": 8,
+          "excerpt": "GPS-derived data provide only indirect estimates of changes in neuromuscular load and lack a true physiological anchor."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In 37 professional soccer players over an 8-week mesocycle, external load varied between weeks for the same session type, even though the planned training stimulus stayed the same.",
+      "evidence": [
+        {
+          "libraryId": "909",
+          "page": 1,
+          "excerpt": "Our data show that despite training sessions having a consistency of planned training stimulus across an 8week mesocycle, external load varied between microcycles."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "The Australian football review says wellness responses are widely used in professional clubs to prompt further investigation of readiness to train. It also says validity evidence is lacking for most of these questionnaires.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "Perceptual wellness responses are widely used in professional AF club settings to prompt further investigation of player readiness for training"
+        },
+        {
+          "libraryId": "1906",
+          "page": 4,
+          "excerpt": "However, evidence of validity for most of these questionnaires is lacking"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "The review describes the common practice of comparing each player's wellness responses to that player's own normal response.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 3,
+          "excerpt": "These responses are often compared to an individual’s normal response (z-score)"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The review cites earlier Australian football research that linked poorer wellness to higher training load. It also says, based on another cited study, that common wellness measures may give only an acute picture of training readiness and little insight into match readiness.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 4,
+          "excerpt": "research in professional AF has shown perceived wellness responses to be associated with changes in training load, with poorer perceptions of wellness associated with higher training load"
+        },
+        {
+          "libraryId": "1906",
+          "page": 4,
+          "excerpt": "commonly used measures of wellness may only provide an acute assessment of training readiness and limited insight into a player’s readiness to perform in a match."
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "In the under-19 soccer study, muscle soreness ratings peaked on a different day from the largest drops in jump and hamstring results.",
+      "evidence": [
+        {
+          "libraryId": "1661",
+          "page": 8,
+          "excerpt": "In contrast, DOMS ratings peaked earlier, on MD-3, indicating that subjective perceptions of muscle soreness did not align perfectly with the timing of the greatest objective neuromuscular impairments."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The hamstring injury study found no systematic group-level difference in training load before injury and large variation between players. The authors suggest adding wellness, fatigue and context such as travel and recovery time to load data.",
+      "evidence": [
+        {
+          "libraryId": "251",
+          "page": 6,
+          "excerpt": "No systematic differences in TL were found at the group level and considerable interindividual variation was observed"
+        },
+        {
+          "libraryId": "251",
+          "page": 6,
+          "excerpt": "incorporating subjective data (eg, perceived exertion, wellness scores, fatigue measurements) and contextual information (eg, recent match exposure, travel, recovery time) allows for a more comprehensive and responsive load management strategy"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "In the collegiate American football wearable data, the missing entries were likely not completely random, and response rates fell across the season.",
+      "evidence": [
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "Little’s test indicated that the data likely violated the MCAR assumption (p < 0.001)."
+        },
+        {
+          "libraryId": "393",
+          "page": 3,
+          "excerpt": "Response rate significantly decreased across time (Fig. 1)."
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "The practitioner framework recommends a minimum setup for training responses that includes force plate jump and isometric tests and subjective questionnaires such as perceived recovery and muscle soreness, alongside heart rate during submaximal tests.",
+      "evidence": [
+        {
+          "libraryId": "132",
+          "page": 11,
+          "excerpt": "The recommended minimum setup to capture training responses includes any system with HR sensors for submaximal tests (metabolic adaptations), force plates for jumps and isometric tests (neuromuscular responses and adaptations), and subjective training effects questionnaires (e.g., perceived recovery and muscle soreness)."
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "The practitioner framework rates jump tests as valid for short-term fatigue and long-term adaptation, but notes that they need maximal effort, precise scheduling and athlete buy-in.",
+      "evidence": [
+        {
+          "libraryId": "132",
+          "page": 9,
+          "excerpt": "Valid for both short-term fatigue and long-term adaptation; requires, however, max effort, precise scheduling, and relates to players’ buy-in."
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "The Australian football review says that training load decisions still rely on collaboration between coaches and scientists, supported by monitoring of player readiness.",
+      "evidence": [
+        {
+          "libraryId": "1906",
+          "page": 5,
+          "excerpt": "Therefore, accurate training load delivery continues to be reliant on the collaboration of coaches and scientists, supported by objective monitoring measures of player readiness."
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "In the rugby sevens study, match load was not clearly different between the two tournaments. The authors suggest that factors separate from competition, such as disrupted travel, may explain the larger heart rate variability response to the international tournament.",
+      "evidence": [
+        {
+          "libraryId": "719",
+          "page": 1,
+          "excerpt": "No clear differences in internal or external match-load parameters were observed between tournaments"
+        },
+        {
+          "libraryId": "719",
+          "page": 1,
+          "excerpt": "Thus, factors separate from competition alone may impact players’ cardiac-autonomic response to an international tournament."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "Elevated external load means higher than the team's usual week, as measured by GPS or a similar tracking system.",
+    "The standardized neuromuscular test is a jump or isometric strength test, such as a CMJ.",
+    "Wellness is measured with a self-report questionnaire that includes items such as fatigue, sleep, stress and soreness."
+  ],
+  "coverageGaps": [
+    "No study of female team-sport athletes in the evidence pack. The only collegiate sample is a missing-data methods article on sleep wearables.",
+    "No study tests how to act on a week where load rises, wellness worsens and a neuromuscular test stays stable. One youth soccer study found that soreness and neuromuscular decline peaked on different days.",
+    "No validated individual thresholds for combining wellness, load and neuromuscular test results into one decision."
+  ],
+  "leads": [],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "718",
+      "431",
+      "719",
+      "520",
+      "393",
+      "909",
+      "236",
+      "423",
+      "1906",
+      "132",
+      "133",
+      "1661",
+      "89",
+      "251"
+    ],
+    "claimsProposed": 24,
+    "claimsRemoved": 1,
+    "notes": [
+      "Removed unverifiable excerpt for C11 (library 251, page 6).",
+      "Removed claim C11: 1 of 2 excerpts could not be verified.",
+      "Dropped unverified claim references from actions[1]."
+    ]
+  }
+}

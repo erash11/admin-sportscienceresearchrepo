@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SP02",
+  "requestId": "ATL-R-20261009-SP02",
+  "version": 1,
+  "createdAt": "2026-12-12T15:50:12.893Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "How should high-minute, low-minute, and returning athletes receive different strength, speed, and conditioning exposures during a short turnaround between competitions?",
+  "decisionContext": {
+    "population": "Collegiate roster with different recent competition exposures",
+    "sport": "Team sport",
+    "phase": "Seventy-two to ninety-six hours between competitions",
+    "outcome": "Preserve readiness while addressing underexposure and continued progression by subgroup",
+    "constraints": "One full-team field session; limited weight-room access; returning athletes remain under medical and rehabilitation plans"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "No source in the pack tests different strength, speed or conditioning doses for high-minute, low-minute and returning athletes in a 72 to 96 hour turnaround. The relevant evidence is observational, from a survey, or from a single case report. Most of it comes from elite, professional or reserve-squad soccer, so it is indirect for a collegiate team-sport roster.",
+    "dimensions": {
+      "sourceReview": "Each claim is checked against the original source text. The designs are a retrospective observational study in elite soccer, a one-team GPS cohort in a Spanish reserve squad, a practitioner survey, a one-team NCAA Division II American football GPS study, a single ACL case report, and an expert-interview plus media-based injury data study.",
+      "directness": "Low to moderate. One source looks at the timing of near-maximal speed exposures within turnarounds of 3 to 8 days, and its authors suggest that in 3 to 5 day turnarounds these exposures may only concern substitutes. One source describes a separate next-day session for players with less than 60 match minutes. No source tests subgroup programming over a 72 to 96 hour turnaround.",
+      "consistency": "The sources do not conflict, but they answer different questions. This means they cannot confirm each other.",
+      "transferability": "Limited. The populations are mostly elite or professional male soccer players, a Spanish reserve squad with a mean age of 20, and one Division II American football team. The match-minutes load study analyzed only weeks with six days between matches, not 72 to 96 hour turnarounds. The return-to-play injury findings pertain only to elite players who sustained a subsequent injury."
+    }
+  },
+  "bottomLine": {
+    "text": "In one soccer reserve squad, players with more match minutes collected more weekly load, and the weekly high-speed and sprint load was double for full-match players compared with non-playing players. In elite soccer, near-maximal speed exposures were rare in short turnarounds. An exposure above 95% of maximal speed two days before a match was associated with no match hamstring injuries, but this is association, not cause. The authors suggest that in 3 to 5 day turnarounds these exposures may only concern substitutes. For returning athletes, a case report describes partial team sessions, and one study found that early return combined with high football exposure seemed to be a high-risk combination. No source tests how to dose each subgroup in a 72 to 96 hour window.",
+    "claimIds": [
+      "C1",
+      "C2",
+      "C3",
+      "C9",
+      "C10",
+      "C14",
+      "C23"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Option: add a high-speed top-up for low-minute athletes",
+      "text": "In one soccer reserve squad, players with 60 or fewer match minutes had a compensatory session the day after the match, and players above 60 minutes had a recovery session. The authors found that this compensatory session did not seem to give enough high-speed and sprint overload. They suggest that the sessions on the day before the match, match day and the day after could be used to compensate for missed match stimulus. One option is a short high-speed and sprint top-up for low-minute athletes in the full-team field session. In one Division II football team, non-starters already had more hard running than starters, so check each athlete's high-speed load before adding more. No source tests a top-up dose or shows that top-ups improve outcomes.",
+      "claimIds": [
+        "C3",
+        "C15",
+        "C16",
+        "C17",
+        "C18",
+        "C23"
+      ]
+    },
+    {
+      "title": "Option: near-maximal speed two days out, mainly for low-minute athletes",
+      "text": "In elite soccer, there were no match hamstring injuries when exposures above 95% of maximal speed occurred two days before the match. Short turnarounds rarely included such exposures. The authors suggest that in 3 to 5 day turnarounds these exposures may only concern substitutes, and that in a 3-day turnaround the day two days out is the day after the previous match. One option is to give a small near-maximal speed exposure about two days out to low-minute athletes who are ready for it. This is observational evidence from elite soccer only.",
+      "claimIds": [
+        "C1",
+        "C2",
+        "C14"
+      ]
+    },
+    {
+      "title": "Option: reduce load or rotate for high-minute athletes",
+      "text": "Most surveyed soccer practitioners reduce training loads and intensities for up to 48 hours after extra-time matches, and training mostly goes back to normal at 72 hours. Some reduce loads for players who completed the full game, and some rotate the squad. One option is to keep high-minute athletes on reduced volume in the shared field session early in the window. These are reported practices after extra-time matches, not tested methods.",
+      "claimIds": [
+        "C5",
+        "C6",
+        "C19"
+      ]
+    },
+    {
+      "title": "Option: partial sessions and limited exposure for returning athletes",
+      "text": "One case report describes how a returning player joined team sessions through partial training sessions, complemented by tailored gym, high-intensity interval, pitch or recovery work, while the staff managed that player's load. In that case, the staff used hamstring strength benchmarks to decide running speeds. In elite football, early return with high football exposure seemed to be a high-risk combination, and the authors suggest that, if this is replicable, match playing time after an early return should be limited to the strict minimum. Any option for returning athletes must stay inside their medical and rehabilitation plan.",
+      "claimIds": [
+        "C9",
+        "C10",
+        "C20",
+        "C22"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Weekly load by subgroup",
+      "text": "Track weekly high-speed, sprint and total distance for each subgroup. Match minutes produced large load gaps in the soccer reserve-squad cohort.",
+      "claimIds": [
+        "C3",
+        "C4",
+        "C23"
+      ]
+    },
+    {
+      "label": "Fatigue markers before return to full training",
+      "text": "Most surveyed practitioners used fatigue markers to decide when players return to training after extra-time matches. Professional judgment (not tested by the cited evidence): fatigue markers can also help to decide which high-minute athletes get reduced exposure.",
+      "claimIds": [
+        "C12"
+      ]
+    },
+    {
+      "label": "Near-maximal speed exposure log",
+      "text": "Record whether each athlete reached near-maximal speed during the turnaround, and on which day. In elite soccer, most short turnarounds did not include these exposures.",
+      "claimIds": [
+        "C1",
+        "C2"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "Treating clinicians and the rehabilitation staff make all progression and clearance decisions for returning athletes. This brief does not clear any athlete. The case report emphasizes continuous collaboration within the multidisciplinary team.",
+      "claimIds": [
+        "C9",
+        "C11"
+      ]
+    },
+    {
+      "text": "Do not treat the timing of near-maximal speed or the risk of early return as proven causes. Both source teams state that their data do not show causal relationships, and the return-to-play findings pertain only to elite players who sustained a subsequent injury.",
+      "claimIds": [
+        "C1",
+        "C10",
+        "C21"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The match-minutes load study is one Spanish reserve squad, and it analyzed only weeks with six days between matches. Its findings may not transfer to 72 to 96 hour turnarounds or to collegiate athletes.",
+      "claimIds": [
+        "C3",
+        "C4"
+      ]
+    },
+    {
+      "text": "The Division II American football team had six full days between games, and the study included only athletes who played in at least 60% of games. In that team, starters and non-starters did not differ significantly in duration, distance or 2D and 3D load, and non-starters had more hard running.",
+      "claimIds": [
+        "C7",
+        "C13",
+        "C18"
+      ]
+    },
+    {
+      "text": "The practitioner survey is about extra-time matches in soccer, not short turnarounds. It reports beliefs and practices, not effects.",
+      "claimIds": [
+        "C5",
+        "C6",
+        "C19"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "A study that tests subgroup top-up or reduced-load programs during short turnarounds in collegiate team sports could support a recommended direction.",
+      "claimIds": [
+        "C8",
+        "C16"
+      ]
+    },
+    {
+      "text": "Replication of the finding on near-maximal speed two days before a match, and of the finding on early return with high exposure, in other samples including collegiate athletes could make them stronger or weaker.",
+      "claimIds": [
+        "C1",
+        "C20"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "One elite soccer study associates near-maximal speed exposure two days before a match with no match hamstring injuries. Another study found that early return with high football exposure seemed to be a high-risk combination. For a returning athlete, a speed exposure and a limit on exposure pull in different directions, and no source resolves this. For high-minute and low-minute athletes, the speed study authors partly resolve it by suggesting that in short turnarounds the speed exposure may only concern substitutes.",
+    "claimIds": [
+      "C1",
+      "C10",
+      "C14",
+      "C20"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "212",
+      "sourceFile": "Exposures to near to maximal speed running bouts during different turnarounds in elite football - Association with match hamstring injuries.pdf",
+      "citation": "Buchheit M, Settembre M, Hader K, McHugh D. Exposures to near-to-maximal speed running bouts during different turnarounds in elite football: association with match hamstring injuries. Biology of Sport. 2023;40(4):1057–1067.",
+      "year": 2023,
+      "doi": "10.5114/biolsport.2023.125595",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "473",
+      "sourceFile": "Accumulative weekly load in a professional soccer team - With special reference to match playing time and game position.pdf",
+      "citation": "Casamichana D, Martín-García A, Gómez Díaz A, et al. Accumulative weekly load in a professional football team: With special reference to match playing time and game position. Biology of Sport. 2022;39(1):115-124.",
+      "year": 2022,
+      "doi": "10.5114/biolsport.2021.102924",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1549",
+      "sourceFile": "Recovery following the extra-time period in soccer - Practioner perspecties and applied practices.pdf",
+      "citation": "Field A, Corr LD, Thompson CJ et al. Recovery following the extra-time period of soccer: practitioner perspectives and applied practices. Biol Sport. 2022;39(1):171-179.",
+      "year": 2022,
+      "doi": "10.5114/biolsport.2022.104066",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1369",
+      "sourceFile": "Periodization for success—In-season external training loads relative to competition load in American football.pdf",
+      "citation": "Johnson QR, Yang Y, Cabarkapa D, Sealey D, Stock S, Gleason D, et al. Periodization for success: in-season external training loads relative to competition load in American football. Front Sports Act Living. 2025;7:1662240.",
+      "year": 2025,
+      "doi": "10.3389/fspor.2025.1662240",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "396",
+      "sourceFile": "Monitoring the reconditioning of the injured football player with field-based measures - A case study following ACL reconstruction.pdf",
+      "citation": "Buchheit M, Sandua M, Gray A, Hader K, Monnot D, Volante J, Delafosse F. Monitoring the reconditioning of the injured football player with field-based measures: A case study following ACL reconstruction. Aspetar Sports Medicine Journal. 2023:374-381.",
+      "year": 2023,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "280",
+      "sourceFile": "How to mitigate injury risk after return-to-play in elite football - Expert judgement meets data analytics.pdf",
+      "citation": "Hecksteden, A., Berger, J., Mazzolari, R., Zhang, G., Meyer, T., Brink, M., Lemmink, K., Fritz, J., Keller, N., & Hauser, T. (2026). How to mitigate injury risk after return-to-play in elite football? Expert judgement meets data analytics. Science and Medicine in Football. Advance online publication.",
+      "year": 2026,
+      "doi": "10.1080/24733938.2026.2642654",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "In retrospective data from elite European soccer teams, there were no match hamstring injuries when exposures above 95% of maximal sprinting speed occurred two days before the match. Injuries still happened with no exposure or with exposure three or more days before the match. The authors state that the observational design does not allow causal conclusions.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "irrespective of the turnaround length, there were no match hamstring injuries when > 95% MSS exposures occurred at D-2, while in contrast, injuries still happened when players were not exposed at all, or when these exposures occurred at D-3 and/or earlier within the turnaround."
+        },
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "While the present observational study design precludes the examination of causal relationships"
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "In the same elite soccer data, shorter turnarounds had fewer near-maximal speed exposures. For example, 18% of 3-day turnarounds included runs above 85% of maximal speed, compared with 72% of 7-day turnarounds.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "The longer the length of the turnarounds and the lower the speed thresholds, the greater the number (and proportion) of near-to-MSS exposures (e.g., 18%, 45% and 72% of turnarounds with > 85% runs for 3, 5 and 7-turnarounds, respectively)."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "In 24 outfield players from the reserve squad of a Spanish La Liga club, players with more match playing time had higher accumulated weekly load for most variables. This was most clear for total distance and high metabolic load distance.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 1,
+          "excerpt": "players (as a whole o per demarcation) with more match playing time had a higher accumulative weekly load for most of the variables, but particularly at TD and HMLD"
+        },
+        {
+          "libraryId": "473",
+          "page": 1,
+          "excerpt": "Twenty-four professional outfield football players were monitored by GPS devices during training sessions and official matches and the accumulative weekly load were calculated"
+        },
+        {
+          "libraryId": "473",
+          "page": 2,
+          "excerpt": "Players belonged to a reserve squad of a Spanish"
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The soccer reserve-squad load study analyzed only training weeks with six days between successive matches.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 2,
+          "excerpt": "Due to variations in the number of days between matches [12-14], the present study only analysed training weeks where players had six"
+        },
+        {
+          "libraryId": "473",
+          "page": 2,
+          "excerpt": "days between successive matches and the training week composed"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "In a survey of 72 soccer practitioners, 88% believed that extra time delays recovery, and 82% said that practices should be adapted after extra-time matches compared with a typical 90-minute match.",
+      "evidence": [
+        {
+          "libraryId": "1549",
+          "page": 1,
+          "excerpt": "Sixty-three (88%) practitioners believed that ET delays the time-course of recovery, with 82% highlighting that practices should be adapted following ET compared with a typical 90-min match."
+        },
+        {
+          "libraryId": "1549",
+          "page": 1,
+          "excerpt": "A total of 72 practitioners from across different levels of soccer and several countries completed a bespoke online survey."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "In the same survey, some practitioners said that adapting training at 24 to 48 hours after extra-time matches depended on match completion, for example reducing loads on players who completed the full game. Some cited squad rotation as a reason not to change their practice after extra-time matches.",
+      "evidence": [
+        {
+          "libraryId": "1549",
+          "page": 6,
+          "excerpt": "reduce loads on players who completed the full game”) as well as"
+        },
+        {
+          "libraryId": "1549",
+          "page": 6,
+          "excerpt": "‘squad rotation’ (e.g., “most competitions with extra-time we would rotate the squad in order to compensate for the next game”) were highlighted as key reasons for no change to practice."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "In one NCAA Division II American football team, no significant differences were observed for total duration, total distance, 2D load or 3D load between starters and non-starters.",
+      "evidence": [
+        {
+          "libraryId": "1369",
+          "page": 5,
+          "excerpt": "No significant differences were observed for measures of total duration, total distance, 2D load, or 3D load between starters and non-starters (p > 0.05)."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "The authors of the Division II study suggest that observing differences between starters and non-starters may help practitioners see how training loads may need to be programmed by playing time and developmental goals. They suggest this as future work and did not test it.",
+      "evidence": [
+        {
+          "libraryId": "1369",
+          "page": 10,
+          "excerpt": "may give practitioners better insight into how training loads may need to be programmed for different individuals depending on active playing time and developmental goals."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "In a single case report of an elite soccer player after ACL reconstruction, during the last return-to-train and return-to-competition phases the player was brought into team sessions progressively through partial training sessions, complemented by tailored gym, high-intensity interval, pitch, or recovery and treatment work, while the staff continued to manage the player's own load.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "This includes progressively introducing the player into team sessions while still managing his own load - this often refers to “partial training sessions” (e.g., the player takes only part in some but not all drills of the session"
+        },
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "that are either complemented by a tailored gym, HIIT, pitch work, or recovery and treatment"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In media-based injury data from players in top European football leagues, the higher injury risk after early return-to-play appeared to be partly accounted for by higher football exposure after return. Early return combined with high football exposure seemed to be a high-risk combination. The authors state that their quantitative results do not show a causal relationship.",
+      "evidence": [
+        {
+          "libraryId": "280",
+          "page": 11,
+          "excerpt": "This finding suggests that the higher risk after early return is at least in part accounted for by higher football exposure post-RTP. Our quantitative results do not provide evidence of a causal relationship."
+        },
+        {
+          "libraryId": "280",
+          "page": 11,
+          "excerpt": "combination of early return with high football exposure post-RTP seems to be a high-risk constellation."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "The ACL case report authors emphasize continuous and parallel collaboration within the multidisciplinary team during the late conditioning phases of return to sport.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "we need to emphasize the continuous and parallel collaboration that is always required within the multidisciplinary team."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "In the soccer practitioner survey, 72% let players return to training based on fatigue markers after the extra-time period. Responses varied about whether practitioners condition players to prepare for extra time.",
+      "evidence": [
+        {
+          "libraryId": "1549",
+          "page": 1,
+          "excerpt": "Mixed responses were received in relation to whether practitioners condition players in preparation for ET, though 72% allowed players to return to training based on fatigue markers following this additional 30-min period."
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The Division II American football team played one game each week, with six full days between games.",
+      "evidence": [
+        {
+          "libraryId": "1369",
+          "page": 3,
+          "excerpt": "A typical week included three days of practice, one walkthrough (i.e., training session with limited physical contact), and one game with six full days between the games."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "The elite soccer speed study authors suggest that during congested periods, players' training focuses on recovery, and that exposures two days before the match may only concern substitutes in 3 to 5 day turnarounds. In a 3-day turnaround, the day two days before the match is the day after the previous match. This is the authors' interpretation, not a tested result.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 8,
+          "excerpt": "matches, the emphasis is put on recovery, and practitioners likely"
+        },
+        {
+          "libraryId": "212",
+          "page": 9,
+          "excerpt": "they may only concern subs for 3- to 5-d"
+        },
+        {
+          "libraryId": "212",
+          "page": 9,
+          "excerpt": "D-2 practice is then straightforward when that day is either a D+1 (3-d"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "In the soccer reserve squad, the day after the match, players with more than 60 minutes had a recovery session, and players with less than 60 minutes had a compensatory session that tried to replicate match loading.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 8,
+          "excerpt": "a MD+1R session for players completing >60 min to aid recovery,"
+        },
+        {
+          "libraryId": "473",
+          "page": 8,
+          "excerpt": "as opposed to MD+1C that is for players completing <60 min and"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The soccer reserve-squad authors conclude from their results that the compensatory session did not seem to give enough overload to develop high-speed running and sprint capabilities.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 8,
+          "excerpt": "that this session does not seem to provide sufficient overload to"
+        },
+        {
+          "libraryId": "473",
+          "page": 8,
+          "excerpt": "develop HSR and SPR capabilities as these external load variables"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The soccer reserve-squad authors suggest that the sessions on the day before the match, match day and the day after the match could be the most appropriate to compensate for missed competitive stimulus. This is a suggestion, not a tested result.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 9,
+          "excerpt": "the MD-1, MD and MD+1 sessions could be the most appropriate"
+        },
+        {
+          "libraryId": "473",
+          "page": 9,
+          "excerpt": "sessions to try to compensate for the absence of competitive stimulus"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "In the Division II American football team, which included only athletes who played in at least 60% of conference games, non-starters had significantly higher hard running distance and hard running efforts than starters.",
+      "evidence": [
+        {
+          "libraryId": "1369",
+          "page": 5,
+          "excerpt": "However, non-starters had significantly higher measures of hard running distance (283.9 ± 191.0, 235.7 ± 178.1) and hard running efforts (13.8 ± 8.9, 12.1 ± 9.1) when compared to starters (p < 0.01)."
+        },
+        {
+          "libraryId": "1369",
+          "page": 3,
+          "excerpt": "only included individual observations if athletes participated in at least 60% of the 11 conference games"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In the soccer practitioner survey, 68% reduced training loads and intensities for up to 48 hours after extra-time matches, and training mostly went back to normal at 72 hours.",
+      "evidence": [
+        {
+          "libraryId": "1549",
+          "page": 1,
+          "excerpt": "Forty-nine practitioners (68%) reduce training loads and intensities for up to 48 hr post ET matches, though training mostly recommences as ‘normal’ at 72 hr."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "The return-to-play study authors suggest that, if the early-return and high-exposure finding is replicable, match playing time after an early return should be limited to the strict minimum.",
+      "evidence": [
+        {
+          "libraryId": "280",
+          "page": 14,
+          "excerpt": "The latter - if replicable - entails two important messages: (1) If an early return must be attempted match playing time should be limited to the strict minimum."
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "The return-to-play study authors state that their findings are likely context specific and pertain only to elite players who sustained a subsequent injury.",
+      "evidence": [
+        {
+          "libraryId": "280",
+          "page": 2,
+          "excerpt": "these findings are likely context specific and pertain only to elite players who sustained a subsequent injury."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "In the ACL case report, which used a hamstring graft, the staff used isometric and eccentric hamstring strength benchmarks to guide running speeds, for example more than 70% isometric strength to run faster than 15 km/h.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "we used isometric and eccentric benchmarks to guide the run-based metabolic conditioning programming (e.g., >70% isometric strength to run >15 km/h"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "In the soccer reserve squad, weekly high-speed running and sprint accumulation was double for players with 90 match minutes compared with players with 0 minutes.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 8,
+          "excerpt": "weekly accumulation was double for the 90-min vs the 0-min group."
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "We assume that the next competition is at the end of the 72 to 96 hour window. This matches a 3 to 4 day turnaround in the elite soccer speed study, so two days before competition falls inside the window.",
+    "We assume that 'returning athletes' means athletes who are back from injury and are on an active medical or rehabilitation plan."
+  ],
+  "coverageGaps": [
+    "No study that tests different strength, speed or conditioning doses for high-minute, low-minute and returning athletes within a 72 to 96 hour turnaround.",
+    "No evidence on how to dose strength training with limited weight-room access during short turnarounds.",
+    "No collegiate or female-athlete data on near-maximal speed timing or subgroup top-up programming in short turnarounds.",
+    "Professional judgment (not tested by the cited evidence): with limited weight-room access, decide the strength priorities for each subgroup with the coaching and medical staff. The pack has no evidence on strength dosing in short turnarounds."
+  ],
+  "leads": [],
+  "drafter": {
+    "version": "1.2.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "212",
+      "308",
+      "1549",
+      "473",
+      "427",
+      "1198",
+      "396",
+      "424",
+      "280",
+      "305",
+      "1060",
+      "542",
+      "1369",
+      "322"
+    ],
+    "claimsProposed": 23,
+    "claimsRemoved": 0,
+    "notes": [
+      "Corrected page for C20 excerpt from 13 to 14.",
+      "Moved guardrails[2] to coverageGaps: it cites no claim."
+    ]
+  }
+}
