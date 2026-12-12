@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-142-rehabilitation-return-to-sport",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Rehabilitation & Return to Sport queue positions 4-4. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 4,
+      "sourceFile": "Return to match running performance after a hamstring injury in elite football - A single-centre retrospective cohort study.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 6,
+        "extractedCharacters": 27711,
+        "doi": "10.1136/bmjsem-2021-001240",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Cohort Study",
+      "primaryDomain": "Rehabilitation & Return to Sport",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Performance",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Youth / Adolescent",
+        "Male Athletes",
+        "Injured Athletes"
+      ],
+      "evidenceSummary": "Retrospective single-centre cohort of 18 acute hamstring injuries (each with at least 7 days' absence) in 15 male players from the first team (10 injuries), U21 (4) and U19 (4) of one Dutch professional club, 2017 to 2020. Within two matches of return to play, 15 of 18 injuries (83%) reached the lower bound of the individual 95% CI for pre-injury maximal velocity (median 2 matches, IQR 1 to 2), and 9 (50%) did so in the first match. In the first match, pre-injury per-minute total distance was reached in all 18 injuries, sprint distance in 17 (94%) and high-intensity distance in 16 (89%).",
+      "limitations": "There is no control group and no a priori sample size (a convenience sample), and two players contributed five of the 18 injuries, so injuries are not independent. The return criterion (lower bound of a 95% CI from the last five matches) may be too lenient to detect smaller deficits, and the data mix a 45 Hz local positioning system with 10 Hz GPS.",
+      "synthesisCaution": "The Conclusion says total, high-intensity and sprint distance returned to pre-injury levels in the first match, but high-intensity distance reached this in only 89% of injuries, and the 83% figure is per injury, not per player.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.methods + evidenceSummary: distances not described as relative -> per minute played ('All distance variables are related to the total minutes of playing time during the match and expressed in m/min'); tracking described as three systems",
+            "paper.practicalImplications + paper.athleteDev: 'last five full matches' -> last five matches with at least 45 min ('a minimum of 45 min was played')",
+            "paper.practicalImplications: 'not a squad average, because the paper uses individual baselines' contradicted the authors -> they suggest team-average normalization ('Possibly relating an individual's performance to the team average would reduce the match-to-match variability')",
+            "paper.limitations: merged to 3 sentences (house style), content unchanged"
+          ],
+          "residualConcerns": "Return-to-play paper; practical advice was corrected where it contradicted the authors.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2039",
+        "synthesisBatch": "pilot-synthesis-batch-142",
+        "publishedOn": "2026-12-11"
+      }
+    }
+  ]
+}

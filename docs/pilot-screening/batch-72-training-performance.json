@@ -569,24 +569,6 @@
       }
     },
     {
-      "originalQueueOrder": 66,
-      "sourceFile": "Muscle activation differences during eccentric hamstring exercises.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch: the text is a different article. Its title is 'Muscle performance but not biomechanics associate with second knee injury in a matched cohort of athletes who passed functional return-to-sport criteria after ACL reconstruction' (Knee Surgery, Sports Traumatology, Arthroscopy, 2025, DOI 10.1002/ksa.70245). It contains no eccentric hamstring exercise or muscle activation content. The catalogued filename may belong to a different paper; the text may be eligible under its own filename.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [
-            "exclusionReason: text title quoted as 'associated' -> 'associate' as printed ('Muscle performance but not biomechanics associate with second knee injury'). Identity mismatch confirmed: the text is a case-control study of 11 reinjured athletes after ACLR with matched controls; 'eccentric' and 'Nordic' do not occur, and hamstring appears only as isokinetic strength testing and graft type."
-          ],
-          "residualConcerns": "The correct PDF for 'Muscle activation differences during eccentric hamstring exercises' needs to be located. The ACLR second-injury paper on disk (DOI 10.1002/ksa.70245) may be worth cataloguing under its own title.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 69,
       "sourceFile": "Muscle forces and fascicle behavior during three hamstring exercises.pdf",
       "decision": "INCLUDE",

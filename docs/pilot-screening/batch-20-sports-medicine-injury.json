@@ -330,22 +330,6 @@
       }
     },
     {
-      "originalQueueOrder": 20,
-      "sourceFile": "Return to match running performance after a hamstring injury in elite football - A single-centre retrospective cohort study.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch. The text is Calisti et al., 'Return-To-Sport Assessments After Anterior Cruciate Ligament Injury: Which Jump-Landing Test Is Sensitive to an ACL-Injury History Under Fatigued or NonFatigued Conditions?' (European Journal of Sport Science, 2025; DOI 10.1002/ejsc.12317). It is about ACL injury and jump-landing tests in 43 students, not the hamstring injury and match running performance study named in the filename.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 21,
       "sourceFile": "Sprint running mechanics are associated with hamstring strain injury - A 6-month prospective cohort study of 126 elite male footballers.pdf",
       "decision": "INCLUDE",

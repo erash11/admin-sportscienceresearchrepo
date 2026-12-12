@@ -876,24 +876,6 @@
       }
     },
     {
-      "originalQueueOrder": 92,
-      "sourceFile": "Higher cardiovascular risk factor burden associated with cumulative concussion history and age-related differences.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) source identity mismatch: the filename names a study of cardiovascular risk factor burden, cumulative concussion history and age, but the extracted text is a different article: Ekstrand J, Hagglund M, Walden M, et al. 'Higher level of communication between the medical staff and the performance staff is associated with a lower hamstring injury burden: a substudy on 14 teams from the UEFA Elite Club Injury Study', BMJ Open Sport & Exercise Medicine 2025;11:e002182 (DOI 10.1136/bmjsem-2024-002182). It is a questionnaire plus injury-surveillance substudy of 14 male professional football teams (2019/2020 to 2022/2023) and contains no mention of concussion or cardiovascular risk factors.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [
-            "exclusionReason: added authors and study description of the article actually in the file"
-          ],
-          "residualConcerns": "The text in the file (Ekstrand et al. 2025 hamstring communication substudy) could be catalogued separately under its own filename; the concussion and cardiovascular risk article named by the filename needs to be sourced.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 94,
       "sourceFile": "Higher vs. Lower Intensity Strength Training Taper- Effects on Neuromuscular Performance.pdf",
       "decision": "INCLUDE",

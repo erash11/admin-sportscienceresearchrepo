@@ -771,24 +771,6 @@
           "spotCheckPriority": "normal"
         }
       }
-    },
-    {
-      "originalQueueOrder": 95,
-      "sourceFile": "Dynamic loading assessment at the fifth metatarsal in elite athletes with a history of Jones fracture.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch: the file contains 'Dynamic Visual Acuity, Vestibulo-Ocular Reflex, and Visual Field in National Football League (NFL) Officiating: Physiology and Visualization Engineering for 3D Virtual On-Field Training' (Ong J, Carrabba NV, Waisberg E, et al. Vision 2024;8:35; doi 10.3390/vision8020035), a 13-page MDPI 'Communication' that reviews a neuro-ophthalmic curriculum for NFL game officials, describes converting 2D NFL gameplay data into 3D virtual reality environments for officiating training, and reviews the physiology of dynamic visual acuity, the vestibulo-ocular reflex and visual field. It is not a study of fifth metatarsal dynamic loading after Jones fracture; a full-text search found no occurrence of metatarsal, Jones, fifth or loading. The correct metatarsal PDF should be located and queued separately.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [
-            "exclusionReason: expanded to describe what the file actually contains (article type, authors, journal, DOI, content) and to recommend sourcing the correct PDF"
-          ],
-          "residualConcerns": "The named metatarsal/Jones fracture paper is missing from the corpus; the file under this name holds the NFL officiating vision paper, which might itself be worth cataloguing under its own name.",
-          "spotCheckPriority": "normal"
-        }
-      }
     }
   ]
 }

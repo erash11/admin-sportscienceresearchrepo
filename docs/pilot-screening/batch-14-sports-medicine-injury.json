@@ -50,12 +50,6 @@
       }
     },
     {
-      "originalQueueOrder": 14,
-      "sourceFile": "Clinical outcome following concussion among college athletes with a history of prior concussion - A systematic review.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "The PDF is a 2025 American Heart Association/American College of Cardiology scientific statement on competitive athletes with cardiovascular abnormalities (DOI 10.1016/j.jacc.2024.12.025), not the queued systematic review of concussion outcomes. Source identity fails closed."
-    },
-    {
       "originalQueueOrder": 15,
       "sourceFile": "A systematic review of the relationship between workload and injury risk of professional male soccer players.pdf",
       "decision": "INCLUDE",
@@ -215,12 +209,6 @@
         "synthesisBatch": "pilot-synthesis-batch-14",
         "publishedOn": "2026-08-01"
       }
-    },
-    {
-      "originalQueueOrder": 19,
-      "sourceFile": "Short-term change on physical capacities of football players within few days before ACL-injury - A retrospective case-control study.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "The PDF is a randomized trial of high-load versus low-load shoulder strengthening in patients with hypermobility spectrum disorder (DOI 10.1136/bjsports-2021-105223), not the queued retrospective ACL-injury case-control study. Source identity fails closed."
     },
     {
       "originalQueueOrder": 20,

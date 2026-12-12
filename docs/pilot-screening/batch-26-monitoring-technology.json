@@ -358,22 +358,6 @@
       }
     },
     {
-      "originalQueueOrder": 92,
-      "sourceFile": "Concurrent Validity and Reliability of Sprinting Force–Velocity Profile Assessed With GPS Devices in Elite Athletes.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) Source identity mismatch. The filename names 'Concurrent Validity and Reliability of Sprinting Force-Velocity Profile Assessed With GPS Devices in Elite Athletes' (Clavel et al., IJSPP 2022), but the text is a different article: 'Concurrent Agreement and Test-Retest Reliability of a Global-Positioning-System Device for Measuring Maximal Horizontal Deceleration Ability in Elite Youth Academy Soccer Players' (Jones et al., IJSPP 2025, ahead of print). The named Clavel et al. paper appears only as reference 2 in the text.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "The text is Jones et al., IJSPP 2025 (doi 10.1123/ijspp.2024-0212), a GPS deceleration agreement study; the operator may want to locate the correct Clavel et al. PDF or catalogue this one under its real title.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 94,
       "sourceFile": "Concurrent validity and test-retest reliability of VALD ForceDecks strength, balance, and movement assessment tests.pdf",
       "decision": "INCLUDE",

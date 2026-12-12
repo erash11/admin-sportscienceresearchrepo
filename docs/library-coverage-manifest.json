@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-10-29T22:14:01.702Z",
+  "generatedAt": "2026-12-11T20:22:55.296Z",
   "sourceOfTruth": "papers.json + SourcePapers/",
   "counts": {
-    "publishedRows": 1992,
-    "uniqueIds": 1992,
-    "localSourceRows": 1876,
-    "externalOrInternalRows": 116,
+    "publishedRows": 2012,
+    "uniqueIds": 2012,
+    "localSourceRows": 1888,
+    "externalOrInternalRows": 124,
     "sourcePdfFiles": 2181,
-    "distinctLocalSourceFilesRepresented": 1876,
-    "unrepresentedSourcePdfFiles": 305,
+    "distinctLocalSourceFilesRepresented": 1888,
+    "unrepresentedSourcePdfFiles": 293,
     "repeatedLocalReferenceGroups": 0,
     "unresolvedLocalReferences": 0,
     "missingRequiredFields": 0,
     "schemaMismatches": 0,
-    "nextUnusedId": "2025",
+    "nextUnusedId": "2045",
     "uniqueSourcePdfContents": 2151,
     "duplicateSourceContentGroups": 30,
-    "distinctSourceContentsRepresented": 1872,
-    "unrepresentedUniqueSourceContents": 279
+    "distinctSourceContentsRepresented": 1884,
+    "unrepresentedUniqueSourceContents": 267
   },
   "qualityGates": {
     "duplicateIds": "PASS",
@@ -496,6 +496,38 @@
       {
         "id": "1998",
         "driveUrl": "https://doi.org/10.53520/rsp2026.105179"
+      },
+      {
+        "id": "2025",
+        "driveUrl": "https://doi.org/10.1123/ijspp.2023-0066"
+      },
+      {
+        "id": "2026",
+        "driveUrl": "https://doi.org/10.1123/ijspp.2018-0874"
+      },
+      {
+        "id": "2027",
+        "driveUrl": "https://doi.org/10.1055/a-1019-7774"
+      },
+      {
+        "id": "2028",
+        "driveUrl": "https://doi.org/10.1177/03635465241280975"
+      },
+      {
+        "id": "2029",
+        "driveUrl": "https://doi.org/10.1136/bjsports-2017-097646"
+      },
+      {
+        "id": "2030",
+        "driveUrl": "https://doi.org/10.1123/ijspp.2015-0743"
+      },
+      {
+        "id": "2031",
+        "driveUrl": "https://doi.org/10.1249/MSS.0000000000003427"
+      },
+      {
+        "id": "2032",
+        "driveUrl": "https://doi.org/10.1123/ijsnem.2024-0167"
       }
     ],
     "duplicateSourceContentGroups": [

@@ -486,22 +486,6 @@
       }
     },
     {
-      "originalQueueOrder": 43,
-      "sourceFile": "Tackle and ball carrier demands of rugby league - A seven-year league-wide study including over 1,000,000 tackle events.pdf",
-      "decision": "EXCLUDE",
-      "exclusionReason": "(a) source identity mismatch: the filename names a seven-year league-wide study of tackle and ball carrier demands with over 1,000,000 tackle events, but the text is 'Tackle Risk Factors for Head Injury Assessments (HIAs) in Sub-Elite Rugby League and Recommendations for Prevention' (Lang et al., Sports Medicine - Open, 2024; 10:43), a single-season study of 131 HIAs and 2,088 control tackles from the 2019 Queensland Cup.",
-      "workflow": {
-        "draftedBy": "claude-haiku-5-5",
-        "verifiedBy": "claude-opus-5-5 claim audit",
-        "verification": {
-          "status": "VERIFIED",
-          "changes": [],
-          "residualConcerns": "The Lang et al. HIA paper (doi 10.1186/s40798-024-00696-7) is eligible in its own right if catalogued under its correct filename; the filename's seven-year study text is not in this file.",
-          "spotCheckPriority": "normal"
-        }
-      }
-    },
-    {
       "originalQueueOrder": 48,
       "sourceFile": "Tackling rugby safety through a collective approach.pdf",
       "decision": "EXCLUDE",

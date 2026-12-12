@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "batchId": "batch-140-training-performance",
+  "screenedOn": "2026-12-11",
+  "screeningScope": "Full-text source, eligibility, taxonomy, and synthesis-readiness review of Training & Performance queue positions 6-14. Drafted by Claude Haiku 5.5 and claim-audited against source text by Claude Opus 5.5 (docs/haiku-calibration/).",
+  "decisionDefinitions": {
+    "INCLUDE": "Eligible for evidence extraction and synthesis after full-text review.",
+    "EXCLUDE": "Not eligible; exclusion reason required.",
+    "DEGRADED": "A required source or verification element was unavailable."
+  },
+  "records": [
+    {
+      "originalQueueOrder": 6,
+      "sourceFile": "Athlete mental health and wellbeing during the transition into elite sport - Strategies to prepare the system.pdf",
+      "decision": "EXCLUDE",
+      "exclusionReason": "(b) Opinion piece: labeled 'CURRENT OPINION', and the body argues the authors' own framework ('We propose', 'We argue', 'it is recommended') with citations as support rather than summarizing what studies found. It reports no original data and no structured review of evidence; the author contributions only say 'VP searched the relevant literature'.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "exclusionReason: removed the borderline flag after reading the full text; article type printed as 'CURRENT OPINION', the body is framework recommendations ('Here we advocate for a framework'), not a synthesis of study findings, so (b) applies rather than narrative review",
+            "confidence: medium -> high"
+          ],
+          "residualConcerns": "",
+          "spotCheckPriority": "normal"
+        }
+      }
+    },
+    {
+      "originalQueueOrder": 10,
+      "sourceFile": "Muscle activation differences during eccentric hamstring exercises.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 6,
+        "extractedCharacters": 27268,
+        "doi": "10.1177/1941738120938649",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Laboratory / Experimental Study",
+      "primaryDomain": "Training & Performance",
+      "domains": [
+        "Training & Performance",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Rehabilitation"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational"
+      ],
+      "evidenceSummary": "This single-group repeated-measures laboratory study (labeled cross-sectional by the authors) recorded surface EMG from the biceps femoris, semitendinosus and semimembranosus in 31 healthy young adults (18 men, 13 women; mean age 22.5 years) during four eccentric hamstring exercises. The Nordic hamstring exercise (NHE) produced higher activation than the other exercises (P<0.001), with means of 103.6% MVIC for biceps femoris, 107.0% for semitendinosus and 85.1% for semimembranosus, while stiff-leg deadlift gave the lowest values. During the NHE, semimembranosus activation was lower than biceps femoris (P=0.04) and semitendinosus (P=0.001), and no significant differences between muscles were found for the other three exercises.",
+      "limitations": "Surface EMG amplitude measures muscle activation in one session of three repetitions, not strength, hypertrophy or injury outcomes, and the participants were not athletes. The study has no sample-size estimate, the five-second tempo was set by metronome without a defined time, and only four exercises were compared.",
+      "synthesisCaution": "Staff could read higher NHE activation as proof that it builds more hamstring strength or prevents injury better, and read similar activation across muscles as proof that the other exercises prevent imbalance; neither strength nor injury was measured.",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "paper.methods: 'no recent hamstring strain' -> no history of hamstring strain ('Exclusion criteria included a history of hamstring strain, previous anterior cruciate ligament or lower back injury, and cardiovascular or musculoskeletal disorders')"
+          ],
+          "residualConcerns": "",
+          "spotCheckPriority": "normal"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2033",
+        "synthesisBatch": "pilot-synthesis-batch-140",
+        "publishedOn": "2026-12-11"
+      }
+    },
+    {
+      "originalQueueOrder": 14,
+      "sourceFile": "Tackle and ball carrier demands of rugby league - A seven-year league-wide study including over 1,000,000 tackle events.pdf",
+      "decision": "INCLUDE",
+      "sourceVerification": {
+        "status": "PASS",
+        "pages": 17,
+        "extractedCharacters": 38016,
+        "doi": "10.1016/j.jsams.2022.07.002",
+        "doiVerification": "DOI printed in the local PDF text."
+      },
+      "studyDesign": "Cohort Study",
+      "primaryDomain": "Training & Performance",
+      "domains": [
+        "Training & Performance",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Rugby"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes"
+      ],
+      "evidenceSummary": "This retrospective observational study used Opta match-event data from 864 male Super League players in 1,176 matches from 2014 to 2020 (1,173,014 tackle events) to describe peak tackle, ball carry and tackler-involvement counts over 1 to 40 minutes and whole matches. Peak 1-minute counts were roughly 2 to 3.4 tackle events, and whole-match tackle events were highest for props (51.5 per match). Within-player, between-match and between-season variability was under 10% CV at every epoch, while between-position variability was large, and 2020 post-restart matches had more tackle events and tackler involvements than other seasons.",
+      "limitations": "Only one league and seven seasons were analysed, and the study does not report injuries, collision intensity or the type of tackle. The authors speculate that the 2020 rule changes caused the increase, but the design cannot test that cause.",
+      "synthesisCaution": "Staff could treat the discussion's estimate that head-injury-assessment risk rose from 1.5 to 1.7 per match as a finding, but the authors call it speculation, and the tackler-involvement counts it uses (964 and 1,068 per match) do not match Table 3 (664 and 750).",
+      "workflow": {
+        "draftedBy": "claude-haiku-5-5",
+        "verifiedBy": "claude-opus-5-5 claim audit",
+        "verification": {
+          "status": "CORRECTED",
+          "changes": [
+            "studyDesign: 'Other' -> 'Cohort Study' ('This study used a retrospective observational design' over seven seasons with repeated player-match observations; library precedent codes multi-season match-demand studies as Cohort Study)",
+            "synthesisCaution: said the discussion's whole-match ranges do not match Table 1 -> they do (forwards '32 to 39 tackles and 6 to 15 ball carries' match Table 1 tackler involvements 31.5 to 38.7 and carries 6.1 to 14.5); the real conflicts are props '18.5 (16.9 - 20.1)' (the Wings row) and the HIA sentence ('964 tackler involvements per match' and '1068 tackler involvements per match' vs Table 3 tackler involvements 664 and 750)",
+            "paper.limitations: rewrote the discussion-vs-table sentence to name both conflicts",
+            "evidenceSummary, paper.findings: 'mostly/generally under 10% CV' -> under 10% at every epoch (Table 2 maxima: within-player 5.65, between-match 8.44, between-season 3.03)",
+            "paper.tldr, paper.practicalImplications: 'one tackle' -> one tackle event ('peak 1-min analysis reveals an exposure at a substantially greater rate of every 17 to 29 seconds' refers to tackle events)",
+            "paper.rtp: removed the unsupported suggestion to plan graded tackle exposure for returning players; the paper has no return-to-play content"
+          ],
+          "residualConcerns": "If the cited rate of 1.6 HIAs per 1000 tackler involvements is applied to Table 3 (664 and 750 per match), the estimate would be about 1.1 to 1.2 per match, not 1.5 to 1.7; this recomputation is the auditor's, not the paper's. Text is the accepted manuscript; volume and pages are not printed. Study design (Cohort vs Cross-sectional) is a judgment call.",
+          "spotCheckPriority": "high"
+        }
+      },
+      "publication": {
+        "status": "PUBLISHED",
+        "paperId": "2034",
+        "synthesisBatch": "pilot-synthesis-batch-140",
+        "publishedOn": "2026-12-11"
+      }
+    }
+  ]
+}
