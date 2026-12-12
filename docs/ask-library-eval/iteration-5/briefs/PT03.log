@@ -1,0 +1,19 @@
+PASS brief structure docs/ask-library-eval/iteration-5/briefs/PT03.json
+PASS source-excerpt audit (36 excerpts checked)
+Tier: Limited; claims kept 20/22; sources 6
+  NOTE: Realigned C2 excerpt to exact source text.
+  NOTE: Removed unverifiable excerpt for C9 (library 705, page 8).
+  NOTE: Removed claim C9: 1 of 3 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C23 (library 212, page 9).
+  NOTE: Removed unverifiable excerpt for C23 (library 212, page 9).
+  NOTE: Removed claim C23: no verified original-source excerpt.
+  NOTE: Removed bottomLine: it rested on a claim that failed verification.
+  NOTE: bottomLine was rebuilt after verification.
+  NOTE: Removed limitations[0]: it rested on a claim that failed verification.
+  NOTE: Removed limitations[1]: it rested on a claim that failed verification.
+  NOTE: Removed whatCouldChange[0]: it rested on a claim that failed verification.
+  NOTE: Removed actions[1]: it rested on a claim that failed verification.
+  NOTE: Removed actions[2]: it rested on a claim that failed verification.
+  NOTE: Removed actions[3]: it rested on a claim that failed verification.
+  NOTE: Removed monitoring[1]: it rested on a claim that failed verification.
+A named human claim auditor must confirm interpretation fidelity before delivery.

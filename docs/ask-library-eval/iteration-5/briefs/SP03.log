@@ -1,0 +1,30 @@
+PASS brief structure docs/ask-library-eval/iteration-5/briefs/SP03.json
+PASS source-excerpt audit (46 excerpts checked)
+Tier: Limited; claims kept 26/32; sources 12
+  NOTE: Realigned C5 excerpt to exact source text.
+  NOTE: Removed unverifiable excerpt for C7 (library 212, page 9).
+  NOTE: Removed claim C7: 1 of 3 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C11 (library 1864, page 2).
+  NOTE: Removed claim C11: 1 of 2 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C13 (library 473, page 2).
+  NOTE: Removed claim C13: 1 of 2 excerpts could not be verified.
+  NOTE: Removed unverifiable excerpt for C24 (library 212, page 9).
+  NOTE: Removed claim C24: no verified original-source excerpt.
+  NOTE: Removed unverifiable excerpt for C25 (library 212, page 9).
+  NOTE: Removed claim C25: no verified original-source excerpt.
+  NOTE: Corrected page for C26 excerpt from 7 to 8.
+  NOTE: Removed unverifiable excerpt for C27 (library 473, page 8).
+  NOTE: Removed unverifiable excerpt for C27 (library 473, page 8).
+  NOTE: Removed claim C27: no verified original-source excerpt.
+  NOTE: Removed evidenceTension: it rested on a claim that failed verification.
+  NOTE: Removed bottomLine: it rested on a claim that failed verification.
+  NOTE: bottomLine was rebuilt after verification.
+  NOTE: Removed limitations[0]: it rested on a claim that failed verification.
+  NOTE: Removed limitations[2]: it rested on a claim that failed verification.
+  NOTE: Removed whatCouldChange[1]: it rested on a claim that failed verification.
+  NOTE: Removed actions[0]: it rested on a claim that failed verification.
+  NOTE: Removed actions[1]: it rested on a claim that failed verification.
+  NOTE: Removed actions[2]: it rested on a claim that failed verification.
+  NOTE: Removed monitoring[0]: it rested on a claim that failed verification.
+  NOTE: Removed guardrails[1]: none of its supporting claims survived verification.
+A named human claim auditor must confirm interpretation fidelity before delivery.
