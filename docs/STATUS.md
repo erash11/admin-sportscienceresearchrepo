@@ -99,6 +99,7 @@ Read this first. Update it before ending every session.
   9 legacy DOI collisions). Latest handoff: `docs/handoffs/2026-10-10-cloud-batches-88-95.md`.
 
 ## Next
+- 2026-12-12: look-back pass started (BUILD-PROCESS.md). Memo `docs/MEMO.md` (Who-for line OPEN on the Desk), must-pass `docs/MUST-PASS.md`: 3 pass, 3 fail (2-minute brief, Mac pilot path, real pilot), 3 not checked. Fix order: name staff, Mac pilot path, shorter Operational View, then run the 2-week concierge pilot.
 - Eric: open `docs/pilot-screening/batches-123-130-review.md` and check the seven DOIs that lack an identity record (Q05 1939, Q09 1974, Q41 1934, Q42 1946, Q44 1947, Q47 1968, Q48 1948). Also check 1981's arXiv DOI (not printed in its PDF) and 1998's Kruskal-Wallis vs F mismatch.
 - More papers (batch 140, first ID **2025**): Europe PMC search, download from the PMC open-data bucket
   (Current state, 2026-10-29), then `python3 scripts/haiku-batch/prepare.py <workdir> --files <list.txt>`.
