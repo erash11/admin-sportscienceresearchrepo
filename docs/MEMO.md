@@ -7,7 +7,7 @@ Eric on the Decision Desk.
 | Line | What goes in |
 |---|---|
 | What it is | A public, audited library of sport-science papers (live site), plus Ask the Library: a staff member asks a practical question and gets a short, source-checked Decision Brief from that library only. |
-| Who it is for | **OPEN.** The first named staff member who will ask real questions. The contract asks for 3 staff from 2+ disciplines; Eric is the pilot lead (answered 2026-10-31). |
+| Who it is for | 3 staff named across 3 disciplines (list private: `pilot-data/ask-library/private/participants.md`, git-ignored), answered 2026-12-12. Eric is the pilot lead. |
 | What it is NOT | Not a chatbot. No web search. No athlete names or medical records. No diagnosis, treatment or clearance calls. Not Baylor policy. Not a staff-performance measure. (`docs/ask-the-library-product-contract.md`, V1 non-goals.) |
 | Done looks like | A staff member sends a real question and, within a day, reads a brief in about two minutes that a human checked against the papers, and uses it in a real decision. Pilot bar: 9 questions, 7+ useful, 2+ would use again, 1+ informs a decision, 0 open critical failures. |
 | Smallest proof | Concierge pilot (ADR 0010): Eric takes the question, runs `npm run pilot:draft` on the Mac, checks the claims, sends the brief. No app, no sign-in. Time box: 2 weeks, 3 staff, 9 questions. |
