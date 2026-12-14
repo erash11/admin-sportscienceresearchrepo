@@ -189,6 +189,20 @@ test("audits claim excerpts through the source-text adapter", async () => {
   assert.equal(result.excerptsChecked, 1);
 });
 
+test("an excerpt must sit inside one extraction when the adapter returns several", async () => {
+  const papers = [{ id: "448", citation: brief.sources[0].citation, driveUrl: "https://example.test/SourcePapers/fixture.pdf" }];
+  const whole = await auditDecisionBrief(brief, {
+    papers,
+    readSourcePage: async () => ["Other layout text.", "Fixture congestion had no impact on total distance covered."],
+  });
+  assert.equal(whole.valid, true);
+  const split = await auditDecisionBrief(brief, {
+    papers,
+    readSourcePage: async () => ["Layout ends with Fixture congestion had no", "impact on total distance covered. Raw text."],
+  });
+  assert.equal(split.valid, false);
+});
+
 test("audits a Zotero-backed source through injected source adapters", async () => {
   const zoteroBrief = {
     ...brief,

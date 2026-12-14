@@ -8,7 +8,7 @@
 
 import { CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
 
-export const DRAFTER_VERSION = "1.3.0";
+export const DRAFTER_VERSION = "1.4.0";
 
 const STOPWORDS = new Set(
   ("a about above after again against all am an and any are as at be because been before being below between both but by "
@@ -309,7 +309,16 @@ export function normalizeForMatch(value) {
 // Locate an excerpt on a page. Returns the exact page span (whitespace-collapsed) when the
 // excerpt matches either directly or after ignoring punctuation, hyphenation and spacing, so
 // the stored excerpt is always real source text that the audit will find.
+// pageText may be a list of extractions of one page: each is checked alone, so no match can
+// span the join between two extractions.
 export function locateExcerpt(pageText, excerpt) {
+  if (Array.isArray(pageText)) {
+    for (const text of pageText) {
+      const found = locateExcerpt(text, excerpt);
+      if (found) return found;
+    }
+    return null;
+  }
   const page = String(pageText ?? "").normalize("NFKC").replace(/\s+/g, " ");
   const target = normalizeForMatch(excerpt);
   if (!target || target.split(" ").length < 5) return null;
@@ -404,9 +413,10 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const keptIds = new Set(keptClaims.map((claim) => claim.id));
   let tier = CONFIDENCE_TIERS.includes(draftClean.evidenceConfidence?.tier) ? draftClean.evidenceConfidence.tier : "Limited";
   const removedClaims = statementList(draftClean.claims).length - keptClaims.length;
-  // A Coverage Gap caused by verification (the draft proposed claims, none survived; any draft tier): every
-  // decision-bearing statement is dropped, since the draft wrote it from evidence that is gone.
-  const gapByVerification = !keptClaims.length && statementList(draftClean.claims).length > 0;
+  // A Coverage Gap the draft did not write itself (it proposed claims and none survived, at any draft
+  // tier; or it claimed a non-gap tier with no claims at all): every decision-bearing statement is
+  // dropped, since the draft wrote it for evidence that is not there.
+  const gapByVerification = !keptClaims.length && (statementList(draftClean.claims).length > 0 || tier !== "Coverage Gap");
   if (!keptClaims.length) {
     if (tier !== "Coverage Gap") notes.push(`No verified claims remained; tier changed from ${tier} to Coverage Gap.`);
     tier = "Coverage Gap";
@@ -414,7 +424,7 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   // When verification removed claims, the draft's tier, tension and rationale may rest on what is
   // gone, and directness cannot be rechecked without a model. Fail closed: Higher or Moderate drops
   // to Limited (options only, ADR 0006).
-  const downgraded = removedClaims > 0 && (tier === "Higher" || tier === "Moderate");
+  let downgraded = removedClaims > 0 && (tier === "Higher" || tier === "Moderate");
   if (downgraded) {
     notes.push(`${removedClaims} claim(s) failed verification; tier lowered from ${tier} to Limited.`);
     tier = "Limited";
@@ -422,13 +432,18 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const isGap = tier === "Coverage Gap";
 
   const unsupportedGapNotes = [];
-  const fixStatement = (statement, label, { keepTitle = false } = {}) => {
+  const fixStatement = (statement, label, { keepTitle = false, moveToGaps = true } = {}) => {
     if (!statement || typeof statement !== "object") return null;
     const text = String(statement.text ?? "").trim();
     if (text.length < 5) return null;
     const ids = (Array.isArray(statement.claimIds) ? statement.claimIds : []).map(String);
     const kept = ids.filter((id) => keptIds.has(id));
     if (!ids.length && isGap) return { ...(keepTitle ? pick(statement) : {}), text, claimIds: [] };
+    if (!ids.length && !moveToGaps) {
+      // A rejected recommendation is advice, not a gap note, so it is dropped outright.
+      notes.push(`Removed ${label}: it cites no claim.`);
+      return null;
+    }
     if (!ids.length) {
       unsupportedGapNotes.push(text);
       notes.push(`Moved ${label} to coverageGaps: it cites no claim.`);
@@ -458,38 +473,52 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
     notes.push("Evidence Tension present; tier lowered from Higher to Moderate.");
   }
   let recommendedDirection = null;
+  let directionLost = false;
   if (tier === "Higher" || tier === "Moderate") {
-    recommendedDirection = fixStatement(draftClean.recommendedDirection, "recommendedDirection");
+    recommendedDirection = fixStatement(draftClean.recommendedDirection, "recommendedDirection", { moveToGaps: false });
     if (!recommendedDirection) {
       notes.push(`Recommended Direction lost its support; tier lowered from ${tier} to Limited.`);
       tier = "Limited";
+      // The draft's course and rationale were written for a preferred direction that is gone.
+      directionLost = true;
     }
   } else if (draftClean.recommendedDirection) {
     notes.push("Recommended Direction removed because the tier does not permit one.");
   }
 
+  if (directionLost) downgraded = true;
   let bottomLine = downgraded || gapByVerification ? null : fixStatement(draftClean.bottomLine, "bottomLine");
   if (!bottomLine) {
     bottomLine = keptClaims.length
       ? { text: "The library holds only partial evidence for this question; see the claims and limitations before acting.", claimIds: keptClaims.map((claim) => claim.id) }
-      : { text: "The Evidence Library does not contain source-verified evidence that addresses this question.", claimIds: [] };
+      : gapByVerification
+        ? { text: "No claim in this draft was source-verified, so this brief cannot answer the question. The library may still hold evidence that the draft did not quote correctly.", claimIds: [] }
+        : { text: "The Evidence Library does not contain source-verified evidence that addresses this question.", claimIds: [] };
     notes.push("bottomLine was rebuilt after verification.");
   }
 
-  const limitations = fixList(draftClean.limitations, "limitations");
-  const whatCouldChange = fixList(draftClean.whatCouldChange, "whatCouldChange");
+  // In a verification-made Coverage Gap, the draft's own uncited limitations, what-could-change and
+  // gap notes were written for evidence that is not there and could carry advice: only fixed text remains.
+  if (gapByVerification && statementList(draftClean.limitations).length + statementList(draftClean.whatCouldChange).length + (Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps.length : 0)) {
+    notes.push("Removed the draft's limitations, whatCouldChange and coverageGaps: no claim survived verification.");
+  }
+  const limitations = gapByVerification
+    ? [{ text: "No claim in this draft was source-verified; this says nothing about evidence the draft did not quote correctly or did not find.", claimIds: [] }]
+    : fixList(draftClean.limitations, "limitations");
+  const whatCouldChange = gapByVerification ? [] : fixList(draftClean.whatCouldChange, "whatCouldChange");
   // After a downgrade or a verification-made Coverage Gap, the draft's actions, monitoring and
   // guardrails were written as a course for evidence that is gone: they are dropped, not reworded.
   const dropCourse = downgraded || gapByVerification;
   if (dropCourse && statementList(draftClean.actions).length + statementList(draftClean.monitoring).length + statementList(draftClean.guardrails).length) {
-    notes.push("Removed the draft's actions, monitoring and guardrails: they were written for evidence that failed verification.");
+    notes.push("Removed the draft's actions, monitoring and guardrails: they were written for evidence or a direction that failed verification.");
   }
   const actions = dropCourse ? [] : fixList(draftClean.actions, "actions");
   const monitoring = dropCourse ? [] : fixList(draftClean.monitoring, "monitoring");
   const guardrails = dropCourse ? [] : fixList(draftClean.guardrails, "guardrails");
   const coverageGaps = [...new Set([
-    ...(Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps : []).map(String).filter(Boolean),
-    ...unsupportedGapNotes,
+    ...(gapByVerification ? ["This draft produced no source-verified evidence for this question; a new draft or a manual library search may still find some."] : []),
+    ...(gapByVerification ? [] : Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps : []).map(String).filter(Boolean),
+    ...(gapByVerification ? [] : unsupportedGapNotes),
   ])];
   if (isGap) {
     for (const gap of coverageGaps) {
@@ -512,7 +541,9 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
 
   const draftRationale = String(draftClean.evidenceConfidence?.rationale ?? "").trim();
   const rationale = gapByVerification
-    ? "Coverage Gap: no claim in the draft survived source verification, so the library cannot answer this question yet."
+    ? "Coverage Gap: no claim in this draft was source-verified, so this brief cannot answer the question. It is not a finding that the library lacks evidence."
+    : directionLost
+    ? "Lowered to Limited: the draft's recommended direction had no verified support, so its confidence reasoning no longer holds. The claims support options, not a preferred course."
     : downgraded
     ? `Lowered to Limited: ${removedClaims} claim(s) failed source verification, so the draft's confidence reasoning no longer holds. The remaining claims support options, not a preferred course.`
     : removedClaims > 0 && draftRationale
@@ -531,7 +562,7 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
     evidenceConfidence: {
       tier,
       rationale: rationale.length >= 20 ? rationale : "Confidence reflects the amount, directness and consistency of source-verified evidence found in the library.",
-      dimensions: removedClaims > 0 ? {} : draftClean.evidenceConfidence?.dimensions ?? {},
+      dimensions: removedClaims > 0 || downgraded || gapByVerification ? {} : draftClean.evidenceConfidence?.dimensions ?? {},
     },
     bottomLine,
     recommendedDirection,

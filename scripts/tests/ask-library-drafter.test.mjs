@@ -9,6 +9,12 @@ import {
   tokenize,
 } from "../../ask-library/drafter.mjs";
 
+test("locateExcerpt never matches across the join of two extractions", () => {
+  const excerpt = "fixture congestion had no impact on total distance covered in players";
+  assert.equal(locateExcerpt(["Layout text ends: fixture congestion had no impact", "on total distance covered in players. Raw text."], excerpt), null);
+  assert.ok(locateExcerpt(["Unrelated layout text here.", "Raw: fixture congestion had no impact on total distance covered in players."], excerpt));
+});
+
 const BASE = "https://raw.githubusercontent.com/erash11/SportScienceResearchRepo/master/SourcePapers/";
 const papers = [
   { id: "10", year: 2021, citation: "Smith A. Fixture congestion and match running. Sports Med. 2021;1:1-2.", doi: "10.1/a", driveUrl: `${BASE}${encodeURIComponent("congestion.pdf")}`, tldr: "Fixture congestion did not reduce total distance.", abstract: "", findings: "", practicalImplications: "", athleteDev: "", rtp: "" },
@@ -130,6 +136,34 @@ test("a Coverage Gap made by verification drops uncited draft actions and the ol
   const fromGap = await finalizeDraft({ draft: gapDraft, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST9", createdAt: "2026-10-09T00:00:00.000Z" });
   assert.equal(fromGap.brief.actions.length, 0);
   assert.doesNotMatch(fromGap.brief.bottomLine.text, /Increase training load/);
+});
+
+test("a non-gap draft with no claims becomes a Coverage Gap without its uncited advice", async () => {
+  const empty = draft({ claims: [], evidenceConfidence: { tier: "Higher", rationale: "Several consistent direct sources support this approach.", dimensions: { directness: "direct" } }, bottomLine: { text: "Increase training load this week.", claimIds: [] }, actions: [{ title: "Load", text: "Increase training load.", claimIds: [] }], limitations: [{ text: "Double the sprint volume.", claimIds: [] }], whatCouldChange: [{ text: "Add a second sprint day.", claimIds: [] }], coverageGaps: ["Skip recovery sessions."] });
+  const { brief, validation } = await finalizeDraft({ draft: empty, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TESTA", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(validation.valid, true, validation.errors.join("; "));
+  assert.equal(brief.evidenceConfidence.tier, "Coverage Gap");
+  assert.equal(brief.actions.length, 0);
+  assert.doesNotMatch(brief.bottomLine.text, /Increase training load/);
+  assert.doesNotMatch(brief.evidenceConfidence.rationale, /Several consistent direct sources/);
+  assert.deepEqual(brief.evidenceConfidence.dimensions, {});
+  assert.doesNotMatch(JSON.stringify(brief), /sprint volume|second sprint day|Skip recovery/);
+});
+
+test("losing the recommended direction drops the course and the old rationale", async () => {
+  const noDirection = draft({ claims: [draft().claims[0]], evidenceConfidence: { tier: "Higher", rationale: "Two independent direct sources agree.", dimensions: { directness: "direct" } }, recommendedDirection: { text: "Use the congested-week plan.", claimIds: ["C9"] }, bottomLine: { text: "Use the congested-week plan now.", claimIds: ["C1"] }, actions: [{ title: "Recover", text: "Prioritize recovery between matches.", claimIds: ["C1"] }] });
+  const { brief, validation } = await finalizeDraft({ draft: noDirection, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TESTB", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(validation.valid, true, validation.errors.join("; "));
+  assert.equal(brief.evidenceConfidence.tier, "Limited");
+  assert.equal(brief.recommendedDirection, null);
+  assert.equal(brief.actions.length, 0);
+  assert.match(brief.evidenceConfidence.rationale, /^Lowered to Limited: the draft's recommended direction/);
+  assert.deepEqual(brief.evidenceConfidence.dimensions, {});
+  assert.doesNotMatch(brief.bottomLine.text, /congested-week plan/);
+  const uncited = draft({ claims: [draft().claims[0]], evidenceConfidence: { tier: "Moderate", rationale: "Two independent direct sources agree.", dimensions: {} }, recommendedDirection: { text: "Increase training load now.", claimIds: [] } });
+  const second = await finalizeDraft({ draft: uncited, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TESTC", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.equal(second.validation.valid, true, second.validation.errors.join("; "));
+  assert.doesNotMatch(JSON.stringify(second.brief), /Increase training load now/);
 });
 
 test("finalizeDraft removes every copy of a duplicated claim ID and the statements citing it", async () => {

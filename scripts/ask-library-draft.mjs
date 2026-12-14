@@ -45,11 +45,13 @@ function sourcePath(sourceFile) {
 }
 
 const pageCache = new Map();
-// mode "layout" matches the audit's historical extraction; "raw" keeps reading order on two-column pages.
+// mode "layout" matches the audit's historical extraction; "default" is pdftotext's own order;
+// "raw" (-raw) keeps content-stream order, the only one that keeps some two-column sentences whole.
+const MODE_FLAGS = { layout: ["-layout"], default: [], raw: ["-raw"] };
 function extractPage(sourceFile, page, mode) {
   const key = `${sourceFile}#${page}#${mode}`;
   if (!pageCache.has(key)) {
-    const args = ["-f", String(page), "-l", String(page), ...(mode === "layout" ? ["-layout"] : []), sourcePath(sourceFile), "-"];
+    const args = ["-f", String(page), "-l", String(page), ...MODE_FLAGS[mode], sourcePath(sourceFile), "-"];
     const result = spawnSync("pdftotext", args, { encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 });
     if (result.error?.code === "ENOENT") throw new Error("pdftotext is not installed or is not on PATH.");
     pageCache.set(key, result.status === 0 ? result.stdout : "");
@@ -57,9 +59,13 @@ function extractPage(sourceFile, page, mode) {
   return pageCache.get(key);
 }
 
-// Verification text: both extractions, so an excerpt quoted in reading order or in layout order is found.
+// Verification text: all three extractions, kept apart so an excerpt must sit inside one of them.
+// shortcut: a match is checked against text order, not word positions, so a quote could in theory join
+// two unrelated regions inside one extraction (layout and default share this); the named human claim
+// auditor is the backstop. Upgrade to position-aware checks (pdftotext -bbox) if one is ever seen.
+// Keep in step with readPdfPage in scripts/ask-library-pilot.mjs, or the source audit rejects it.
 function readPage(sourceFile, page) {
-  return `${extractPage(sourceFile, page, "layout")}\n\f\n${extractPage(sourceFile, page, "raw")}`;
+  return ["layout", "default", "raw"].map((mode) => extractPage(sourceFile, page, mode));
 }
 
 const countCache = new Map();
@@ -73,7 +79,7 @@ function pageCount(sourceFile) {
 
 function allPages(sourceFile) {
   const total = pageCount(sourceFile);
-  return Array.from({ length: total }, (_, i) => extractPage(sourceFile, i + 1, "raw"));
+  return Array.from({ length: total }, (_, i) => extractPage(sourceFile, i + 1, "default"));
 }
 
 function compose(prompt, model) {

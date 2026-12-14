@@ -554,7 +554,9 @@ export async function auditDecisionBrief(
       try {
         const pageText = await readSourcePage(source.sourceFile, evidence.page);
         excerptsChecked += 1;
-        if (!normalizeExcerpt(pageText).includes(normalizeExcerpt(evidence.excerpt))) {
+        // A list holds several extractions of one page; the excerpt must sit wholly inside one of them.
+        const texts = Array.isArray(pageText) ? pageText : [pageText];
+        if (!texts.some((text) => normalizeExcerpt(text).includes(normalizeExcerpt(evidence.excerpt)))) {
           errors.push(
             `Claim ${claim.id} excerpt was not found on page ${evidence.page} of source ${evidence.libraryId}.`,
           );

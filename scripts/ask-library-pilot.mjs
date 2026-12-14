@@ -47,11 +47,11 @@ function resolveSourceFile(sourceFile) {
   return resolved;
 }
 
-function extractPdfPage(sourcePath, page, layout) {
+function extractPdfPage(sourcePath, page, flags) {
   const result = spawnSync(
     "pdftotext",
-    ["-f", String(page), "-l", String(page), ...(layout ? ["-layout"] : []), sourcePath, "-"],
-    { encoding: "utf8", windowsHide: true },
+    ["-f", String(page), "-l", String(page), ...flags, sourcePath, "-"],
+    { encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024 },
   );
 
   if (result.error?.code === "ENOENT") {
@@ -63,11 +63,26 @@ function extractPdfPage(sourcePath, page, layout) {
   return result.stdout;
 }
 
-// Both the layout and the reading-order extraction count as the page's original text: layout mode
-// interleaves the columns of two-column articles, so a verbatim sentence may exist only in reading order.
+// The layout, default and raw (-raw, content-stream order) extractions all count as the page's original
+// text: layout mode interleaves the columns of two-column articles, and default mode can still split a
+// sentence that only -raw keeps whole. Keep in step with readPage in scripts/ask-library-draft.mjs.
 function readPdfPage(sourceFile, page) {
   const sourcePath = resolveSourceFile(sourceFile);
-  return `${extractPdfPage(sourcePath, page, true)}\n\f\n${extractPdfPage(sourcePath, page, false)}`;
+  // Same policy as the drafter: a failed extraction counts as empty text (no excerpt can match it);
+  // the page fails only when every extraction fails. A missing pdftotext still stops the run.
+  const texts = [];
+  let firstError = null;
+  for (const flags of [["-layout"], [], ["-raw"]]) {
+    try {
+      texts.push(extractPdfPage(sourcePath, page, flags));
+    } catch (error) {
+      if (/not installed/.test(error.message)) throw error;
+      firstError ??= error;
+      texts.push("");
+    }
+  }
+  if (texts.every((text) => !text) && firstError) throw firstError;
+  return texts;
 }
 
 function loadZoteroPublications() {
