@@ -55,7 +55,7 @@ Read this first. Update it before ending every session.
 - Pilot the Mac bridge on 10 papers (decision audit 2026-10-31); Eric sets the bridge's Zotero key once, then the batch and Paper Brief steps run on the 10.
 
 ## Open questions
-- Rerun all 12 Ask the Library stress questions under drafter 1.4.0? It costs ~20 big Opus calls plus ~700k audit tokens, and would turn MUST-PASS row 3 from PARTIAL to a full result. Claude's pick: not yet; do it once, after the shorter Operational View, right before the staff pilot.
+- ANSWERED 2026-12-14 (Eric, Decision Desk): not yet. Rerun all 12 once, after the shorter Operational View, right before the staff pilot. Was: Rerun all 12 Ask the Library stress questions under drafter 1.4.0? It costs ~20 big Opus calls plus ~700k audit tokens, and would turn MUST-PASS row 3 from PARTIAL to a full result. Claude's pick: not yet; do it once, after the shorter Operational View, right before the staff pilot.
 - ANSWERED 2026-10-13 (Eric): option 1. The 72 accepted DOIs went through the batch pipeline (batch 123-130, staged).
 - ANSWERED 2026-10-31: New sources: Mac bridge or park Zotero? Mac bridge, pilot on 10 papers first (Eric sets the bridge's Zotero key once).
 - RESOLVED 2026-11-02: DOI `10.26603/ijspt20200326` resolves and matches "Criteria-based return to sprinting progression" (see `docs/pilot-screening/wrong-pdf-fetch-2026-11-02.md`).
