@@ -1,0 +1,238 @@
+{
+  "questionId": "SP03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Verbatim from the review's abstract (p1); training and non-training variables listed as stated."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p4: follows the sentence on repeated all-out efforts up to MSS; 48-72 h recovery 'in a similar manner to heavy (>80% 1RM) resistance exercise (100)'. Correctly labeled as cited."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "Abstract gives 36 team-seasons, 627 players, 96 match hamstring injuries (conclusion says 620 players, a source inconsistency). Causal caveat (p1) and false-positive caution (p10) are quoted accurately."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p5: attributed to Cuthbert et al. (22) as a suggestion; claim keeps it as a cited suggestion."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "p5: Androulakis-Korakakis analysis and 'may... be useful for practitioners to default to' when volumes 'are deemed very high'; hedging preserved in the claim."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Abstract (p1): 23 players, 28 microcycles, central days > post and pre-match days for HSR/VHSR/SPR; p8 practical application matches the recommendation."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "p8 limitations sentence quoted accurately."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "p2 introduction, cited to Buchheit 2018, Castillo 2019, Guridi 2021, Marin & Castellano 2023; claim correctly says 'citing earlier work'."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p3 design, p6 result for MD+1 of 3T-6D.P1, p8 practical application 'If the conditions allow it...'; all accurate."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Abstract (p1) and methods (p3): 24 outfield players from 'a reserve squad of a Spanish La Liga club'; 'most of the variables' preserved."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "p7 limitations quoted accurately."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p8 conclusion; 21 players, Iranian Premier League, full season confirmed in abstract. Claim attributes it to the authors' conclusion, which is correct (the study measured monotony/strain, not high-intensity deficits directly)."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "p12, cited to [47]; claim says 'citing earlier work'."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p12 'typically refrain' and p4 instruction to answer for players with more involvement; 'generally avoided' matches."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p12 conclusions: training WCS did not meet MD demands; 1-10 min drills on MD-4 or MD-3 'may be useful'. Sample (23, LaLiga123) confirmed."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p13, cited to [61] and [28]; accurately framed as a methodological disagreement."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Abstract: 16 articles, 5 pooled, total distance only consistent variable, no impact (p=0.134)."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p2 introduction, cited to [4]; claim says the review cites a players' survey."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "p8, cited to (29) and (32,40); accurately hedged."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p5 commentary bullet list of suggestions; accurate."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "p11 closing sentence of the athletics consensus; accurate, though its population (track and field) is indirect for team sport."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p5 workload-monitoring bullet; accurate."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Abstract p1 and p3 on multiple ACWR methods each with limitations; accurate."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "p3 'important (but not unique) criterion' and p8 multidisciplinary collaboration; accurate."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p7: MD-2 least demanding, 'justified by the peculiarity of the planning proposal used by the team', unlike tactical periodization or structured microcycle."
+    },
+    {
+      "claimId": "C26",
+      "rating": "minor",
+      "note": "p14 supports both points; it omits that 'Only high speeds (20-24 km/h) in partial game situations showed greater variability' on MD-2, a small qualifier that does not change the decision."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "p10, conditional 'If D-2 was to be the most appropriate day' preserved."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "p3 quoted accurately."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "p3 off-season example, 'may be warranted' / 'may not be warranted'; accurate."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "p3 benchmarks quoted accurately; context is ACL reconstruction with hamstring graft, single case."
+    },
+    {
+      "claimId": "C31",
+      "rating": "supported",
+      "note": "p5: RPE-stop example and 'Current research primarily focuses on recreational and powerlifting trainees... This scarcity of data limits the confidence'; accurate."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "p7, cited to (85) and expert-opinion statement; accurate."
+    },
+    {
+      "claimId": "C33",
+      "rating": "supported",
+      "note": "p6 quoted accurately with its 'pragmatic approach' condition."
+    },
+    {
+      "claimId": "C34",
+      "rating": "supported",
+      "note": "p8; methods confirm the MD+1 compensatory group was players with <60 min (including 0 min). The 20-30% figure carries a citation [11] in the source, but the sentence frames it as the present results."
+    },
+    {
+      "claimId": "C35",
+      "rating": "supported",
+      "note": "p5: 'This difference is because the competition TL was not included in the present work.'"
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "The title 'Keep strength exposure small and spread out' reads as a directive, but the review only reports a cited suggestion that lower spread volumes 'may minimize interference' and that a minimum dose 'may... be useful' when volumes are very high. The body keeps the hedge; the titles of actions[2] and actions[4] are imperative in the same way."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "'names this minimum dose as a default' is slightly firmer than the source's 'may, therefore, be useful for practitioners to default to during periods when accumulated training volumes are deemed very high'. It also calls the Androulakis-Korakakis source a 'meta-analysis'; p5 and C5 say 'analysis'."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "The WCS drill suggestion (C15) sits under the near-maximal speed timing options, but WCS in that study covers distance, HSR and other metrics, not specifically near-maximal sprinting."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "minor",
+      "note": "The tension pairs different constructs: 269 counts running volume above fixed thresholds (>21/>24/>27 km/h), while 212 counts exposures >95% of individual MSS. A low-volume MD-2 and a brief near-maximal exposure on D-2 are not necessarily exclusive. actions[1] frames them as competing options for the same reason. This is minor because the brief does not pick one."
+    },
+    {
+      "location": "monitoring[0]",
+      "severity": "minor",
+      "note": "'Track ... grouped by match minutes, and include match load' is a reasonable inference from C10/C35 but is an unlabeled directive; no cited source prescribes this tracking scheme."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "'a planned workload spike only when readiness to train is high' is a bit firmer than the source's 'may be warranted' / 'may not be warranted'."
+    },
+    {
+      "location": "monitoring[2]",
+      "severity": "minor",
+      "note": "'pick one calculation method and use it every time' is not stated by the source, which only says each method has limits; the advice is reasonable but unlabeled as professional judgment."
+    },
+    {
+      "location": "limitations[0]",
+      "severity": "minor",
+      "note": "The sample list leaves out the 80-player La Liga first-division squad in the starter/non-starter study (1864) and the 23 LaLiga123 players (495); the overall point about professional male soccer still holds."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: evidence is observational, survey, narrative review and single-case, almost all professional male soccer, with unresolved tension on MD-2 speed timing and no validated progress/hold/adjust criteria. recommendedDirection is null and the actions are framed as options, with outside advice labeled as professional judgment.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "Gives a usable week skeleton (recovery, acquisition, taper), concrete starter/non-starter handling, and an honest two-option framing of near-maximal speed timing with the causal caveat. It is clear that no validated individual criteria exist and keeps restricted athletes under the medical plan. The actions are long and dense for a two-minute read, and transfer from professional soccer to a collegiate travel week is low.",
+  "suggestedDrafterFixes": [
+    "Phrase action titles at Limited tier as options or questions (for example 'Option: smaller, spread strength doses') so that titles keep the source's hedging.",
+    "When restating a source's 'may be warranted / may be useful', keep the modal verb; do not turn it into 'only when' or 'as a default'.",
+    "Label any procedural advice that is not in the cited text (for example 'use one ACWR method consistently') as professional judgment.",
+    "Place each claim under the action it actually addresses; do not use metric-general findings (WCS) as evidence for a specific quality (near-maximal speed).",
+    "When a limitation lists study samples, list every cited cohort or say 'for example'.",
+    "When contrasting two findings as competing options, check that they measure the same construct (fixed-threshold volume versus percentage of individual maximal speed) and say so if they do not."
+  ]
+}

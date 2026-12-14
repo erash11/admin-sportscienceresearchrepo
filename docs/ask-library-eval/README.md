@@ -15,6 +15,7 @@ Goal D: run `npm run pilot:draft` on all 12 questions in `docs/ask-library-pilot
 | 3 (void) | v1.2 with a layout-only verifier | not audited | | | Two-column PDFs broke verification; see `iteration-3-void/README.md`. |
 | **3** | **v1.2: full-text critic pass, verification against layout and reading-order text** | **12/12** | **0** | **12/12 (100%)** | All briefs scored 4/5. 358 claims: 345 supported, 13 minor, none overstated or unsupported. |
 | 4 (2026-12-12) | v1.2 unchanged, rerun on the 2,012-paper library (`run-iteration.sh`) | 12/12 | 3 (2 briefs: PT03, SP03) | 12/12 (100%) | 333 claims: 323 supported, 10 minor, none overstated or unsupported. All 3 critical failures are the same bug: when the gate removes a claim (both times paper 212, Buchheit 2023, excerpts not matched), the sentences built on it stay in the brief untraced. The text was accurate against the PDF, but untraceable. Fix: drop or rewrite every statement that rested on a removed claim. |
+| 5 (2026-12-14) | v1.4.0: fail closed after a removed claim; verifier reads true `pdftotext -raw` text. PT03 and SP03 only, re-finalized from the saved iteration-4-era Opus drafts (no new model calls) | 2/2 | **0** | 2/2 | 58 claims kept of 58 (was 51 of 58 under v1.3.0). Audit: PT03 0 critical, 5 minor; SP03 0 critical, 9 minor; both scored 4/5. The other 10 questions were not rerun. See `iteration-5/README.md`. |
 
 Both targets are met at iteration 3. Library: the 946-record state on the batch PR branches (`ATL_LIBRARY_ROOT`), so some cited records go live only when PRs #9-#11 merge.
 

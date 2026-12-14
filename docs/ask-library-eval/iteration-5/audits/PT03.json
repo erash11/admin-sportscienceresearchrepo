@@ -1,0 +1,47 @@
+{
+  "questionId": "PT03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {"claimId": "C1", "rating": "supported", "note": "Abstract p1 states verbatim: 'This panel recommends rehabilitation progress based on capacity and symptoms, with pain thresholds dependent on activity, except pain-free criteria supported for sprinting (85.5%).'"},
+    {"claimId": "C2", "rating": "supported", "note": "p12 states the RTS decision is shared and the clinician's role 'may be to provide information regarding risk rather than strict criteria', with reference 192; 'citing earlier work' is accurate."},
+    {"claimId": "C3", "rating": "supported", "note": "p6 table: unrestricted training session criterion 93.3% agreement; 'There was less agreement on the dosage of full sprinting'; p12: 'completion of full unrestricted training sessions was crucial (LOA 93.3%), as well as pain-free sprinting (96.7%), with volume, speed and intensity at (and preferably beyond) competition levels.' Claim matches."},
+    {"claimId": "C4", "rating": "supported", "note": "p12 'clinicians also recommended using historical training and match play GPS baseline data as a benchmark (LOA 83.3%)'; p6 statement on previous GPS metrics guiding dosage reached 83.3% agreement."},
+    {"claimId": "C5", "rating": "supported", "note": "p4 table statement reached 96.8% agreement: 'The whole rehabilitation process should be agreed within the MDT and have athlete engagement.'"},
+    {"claimId": "C6", "rating": "supported", "note": "p12 verbatim, LOA 98.6% and 86.7%."},
+    {"claimId": "C7", "rating": "supported", "note": "p12: 'in HSI, some athletes may present with few symptoms until sprinting, or SSC activity and athletes may feel ready to RTS but are still at risk of reinjury.' Claim keeps the hamstring scope."},
+    {"claimId": "C9", "rating": "supported", "note": "Askling p1 methods: 18 elite sprinters, first-time acute strains (8 female, 10 male per methods); p9 text matches both excerpts."},
+    {"claimId": "C10", "rating": "supported", "note": "Picinini abstract p1 gives the training (TD 106%, HID 104%, PS 88%, ACC 110%, DEC 48%) and match (44/51/82/63/26%) percentages for 100 male amateur and professional players; p8 conclusion matches. The comparison values are literature-reported team training and match demands, not the players' own baselines, but the claim does not say otherwise."},
+    {"claimId": "C11", "rating": "supported", "note": "Buchheit case study p4: 'often difficult to overload mechanical work/min at the session level (even with healthy players during team training)' and 'nothing replaces competition' for cutting, decelerating, ball interactions."},
+    {"claimId": "C12", "rating": "supported", "note": "p8 take-home points match: IMU analytics 'can be used to guide phase progression and day-to-day programming'; continuous MDT collaboration in late performance-staff-led phases."},
+    {"claimId": "C13", "rating": "supported", "note": "p3: hamstring graft case, '>70% isometric strength to run >15 km/h', '>90% to run >20 km/h', '>90% eccentric strength to reach speeds close to max and maximal change of direction intensities'. Claim correctly flags that the reference for the percentages is not stated."},
+    {"claimId": "C14", "rating": "minor", "note": "Abstract p1 and discussion p9 match, including 'Despite the overlap of the CIs' and 'precludes the examination of causal relationships'. The source does not describe the 620 players as 'healthy'; they are squad players in regular training, so the label is an inference, not a source statement."},
+    {"claimId": "C15", "rating": "supported", "note": "Shah abstract: 58 professional male players over one and a half seasons, weekly NordBord testing; 7-8 efforts >90% vs 0-2 (0.11%, p = 0.03) and 5-6 (0.12%, p = 0.03). Claim correctly says strength, not injury, was measured. It omits that >95% efforts showed no relationship, which does not change the claim."},
+    {"claimId": "C16", "rating": "minor", "note": "Abstract p1 matches; methods confirm a reserve squad of a La Liga club (24 outfield players). 'Healthy' is inferred from exclusion of players not completing a full microcycle, not stated by the authors."},
+    {"claimId": "C18", "rating": "supported", "note": "Jorge abstract: eight male athletes; rocker, PMfast, PMslow and NHE compared with treadmill running at 75% of individual maximal sprint velocity; 'every exercise showed less hamstring elongation stress than during high-speed running'; p2: all exercises peaked at short hamstring length."},
+    {"claimId": "C20", "rating": "supported", "note": "p6 table: 'RTS should be a multidisciplinary process that involves all stakeholders ideally.' 98.3% agreement."},
+    {"claimId": "C21", "rating": "supported", "note": "Picinini p8: 'DEC: 48% of training and 26% of match play), indicating that players are under-prepared for the DEC demands' and 'Only some metrics were restored ... highlighting the need for further training (eg, modified training) before full integration ... and before RTC.'"},
+    {"claimId": "C22", "rating": "supported", "note": "p3 describes return-to-train as 'progressively introducing the player into team sessions while still managing his own load' via 'partial training sessions' complemented by tailored gym, HIIT, pitch work or recovery."},
+    {"claimId": "C23", "rating": "supported", "note": "p4: surveyed elite practitioners reported the phase duration 'inversely correlated with the duration of absence', with adapted training 'for several weeks at minimum for injuries as long as that of an ACL' (ref 16). Claim attributes it correctly to a cited survey."},
+    {"claimId": "C24", "rating": "supported", "note": "p6: asymmetry 'associated with reported right knee pain and required the player to stop running for a few days'; continues on p7: 'and while running on a softer pitch, both the pain and the asymmetry disappeared.'"},
+    {"claimId": "C25", "rating": "supported", "note": "p5 table statement, 83.9% agreement, includes the 24-hour pain pattern and is limited to 'certain HSI'; the claim keeps 'some hamstring injuries'."},
+    {"claimId": "C26", "rating": "supported", "note": "p9: D-2 exposures 'may concern the entire squad for long turnarounds (i.e., 6- to 8-d), they may only concern subs for 3- to 5-d turnarounds'; p10: 'Future replication studies are required to confirm the present findings on different samples.'"}
+  ],
+  "statementIssues": [
+    {"location": "bottomLine", "severity": "minor", "note": "The closing 'So more modified team exposure is still needed before full participation' turns a group finding from ACL on-field rehab (a stage before team training) into a firm conclusion for this athlete, whose injury is unknown and who is already in modified participation. 'May still be needed' would match the evidence."},
+    {"location": "actions[2]", "severity": "minor", "note": "The progress/hold/regress rules are labeled professional judgment, which is acceptable. But they are written as imperatives at Limited tier, and they use athlete confidence as a progress signal without repeating C7's caution that athletes may feel ready yet remain at reinjury risk. That caution appears only under monitoring."},
+    {"location": "guardrails[2]", "severity": "minor", "note": "'Gym hamstring exercises do not replace running at speed' generalizes from four specific exercises in eight men. It rests on elongation stress alone, although the abstract reports that the rocker and PMfast had hamstring activity comparable to or above the treadmill run. The second sentence narrows the claim correctly."}
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: there is one expert consensus, ACL case material, and observational load and strength studies, all indirect for a collegiate athlete with an unspecified lower-extremity injury, with no test of a 7-10 day plan or of hold/regress rules. recommendedDirection is correctly null, and the actions are framed as options or labeled professional judgment.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 4,
+  "usefulnessNote": "A PT or performance coach gets clear structure in two minutes: benchmark exposure to the athlete's own GPS baseline, use modified or partial team sessions, decide in advance which signals mean progress or hold, and name who owns each call. The brief is honest that the sprint-dose and timing evidence is observational and not about returning athletes. The heavy reliance on hamstring and ACL soccer sources is disclosed but limits transfer to other injuries.",
+  "suggestedDrafterFixes": [
+    "Do not attach population descriptors (for example 'healthy') that the source does not state; use the source's own description of the sample.",
+    "When a bottom line draws an inference for the requester's athlete from a group finding, hedge it ('may') and name the population gap in the same sentence.",
+    "When an option uses a signal that another claim cautions against (for example self-reported readiness), put the caution next to the option, not only in monitoring.",
+    "Keep a guardrail's headline scoped to the tested interventions rather than a whole category (for example 'the four tested exercises' rather than 'gym hamstring exercises')."
+  ]
+}
