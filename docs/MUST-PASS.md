@@ -11,6 +11,6 @@ A row passes only when its check proves it.
 | 4 | Give a Coverage Gap, not model knowledge, when the library has too little | a stress question with no library coverage | A brief with a direction and no library source | **NOT CHECKED** (gate is in code; no test question aims at it) |
 | 5 | Be readable in about two minutes: bottom line, tier and actions first | time one brief; count claims in the first view | First view needs more than 2 minutes | **FAIL** (briefs have 22-39 claims; eval "known limitations") |
 | 6 | Refuse athlete names or medical details in the question | a request with a fake athlete name | Brief built with the name kept | **NOT CHECKED** |
-| 7 | Run the pilot from the Mac | `npm run pilot:start` | Pilot steps need Windows | **FAIL** (`pilot:start` is a PowerShell script; the Windows laptop is retired). `pilot:check` passes |
+| 7 | Run the pilot from the Mac | `npm run pilot:start` | Pilot steps need Windows | **PASS** 2026-12-14: `pilot:start` is now a Node script; `START-ASK-THE-LIBRARY.command` started the prototype on the Mac (page served at localhost:5173). Was FAIL (PowerShell only) |
 | 8 | Prove value with real staff | pilot scorecard (`npm run pilot:score`) | Below the contract bar (7 of 9 useful, 2 reuse, 1 decision) | **FAIL**: pilot not run (no staff named) |
 | 9 | Label a brief built on an old or partial library | brief header shows the library date | A brief that looks current when it is not | **NOT CHECKED** |

@@ -60,9 +60,9 @@ Private pilot material belongs under `pilot-data/ask-library/private/`, which Gi
 
 ### 1. Capture the request
 
-Start the approved local experience by double-clicking `START-ASK-THE-LIBRARY.cmd` in the repository root. The command-line equivalent is:
+Start the approved local experience by double-clicking `START-ASK-THE-LIBRARY.command` (Mac) or `START-ASK-THE-LIBRARY.cmd` (Windows) in the repository root. The command-line equivalent, on either system, is:
 
-```powershell
+```bash
 npm run pilot:start
 ```
 

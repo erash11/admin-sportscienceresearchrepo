@@ -335,3 +335,11 @@ test("evaluates the confirmed pilot expansion gates", () => {
   assert.equal(result.expansionWarranted, true);
   assert.equal(result.gates.every((gate) => gate.pass), true);
 });
+
+test("resolveZoteroBridge accepts a command on PATH and warns on a path that cannot run", async () => {
+  const { resolveZoteroBridge } = await import("../zotero-bridge-path.mjs");
+  assert.equal(resolveZoteroBridge({ ZOTERO_BRIDGE_COMMAND: "node" }).warning, "");
+  const folder = resolveZoteroBridge({ ZOTERO_BRIDGE_COMMAND: process.cwd() });
+  assert.equal(folder.command, process.cwd());
+  assert.match(folder.warning, /not a runnable file/);
+});

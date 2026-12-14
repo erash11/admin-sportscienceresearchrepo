@@ -9,6 +9,7 @@ import {
   validateBriefRequest,
   validateDecisionBrief,
 } from "../ask-library/pilot-core.mjs";
+import { resolveZoteroBridge } from "./zotero-bridge-path.mjs";
 import {
   assertZoteroSourceIdentity,
   parseZoteroSourceLocator,
@@ -115,10 +116,11 @@ function resolveLibrarySource(paper, source) {
 
 function readZoteroPage(sourceLocator, page) {
   const expected = parseZoteroSourceLocator(sourceLocator);
-  const command = process.env.ZOTERO_BRIDGE_COMMAND;
+  // Same lookup as the launcher, so a separate audit run finds the bridge on its own.
+  const { command } = resolveZoteroBridge();
   if (!command) {
     throw new Error(
-      "ZOTERO_BRIDGE_COMMAND must point to zotero-bridge.exe "
+      "ZOTERO_BRIDGE_COMMAND must point to zotero-bridge "
       + "to audit Zotero-backed sources.",
     );
   }

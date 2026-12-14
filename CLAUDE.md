@@ -162,7 +162,7 @@ Run `npm run audit` for publication, taxonomy, full-text-screening, synthesis, a
 
 ## Ask the Library Pilot
 
-The isolated concierge-pilot interface starts by double-clicking `START-ASK-THE-LIBRARY.cmd` or running `npm run pilot:start`; it is not part of the public GitHub Pages build. **Open practice answer** always opens the canned congested-week example. It does not process the question entered on the main page. For a real pilot question, use **Save question for Codex**, which creates a de-identified `ATL-R-*.json` request packet.
+The isolated concierge-pilot interface starts by double-clicking `START-ASK-THE-LIBRARY.command` (Mac) or `START-ASK-THE-LIBRARY.cmd` (Windows), or running `npm run pilot:start` (Node, both systems); it is not part of the public GitHub Pages build. **Open practice answer** always opens the canned congested-week example. It does not process the question entered on the main page. For a real pilot question, use **Save question for Codex**, which creates a de-identified `ATL-R-*.json` request packet.
 
 When a pilot request is attached to a Codex task or supplied by exact local path:
 

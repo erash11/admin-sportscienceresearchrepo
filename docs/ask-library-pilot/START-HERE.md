@@ -31,7 +31,8 @@ That is the participant's entire job.
 Double-click this file:
 
 ```text
-<repo-root>\START-ASK-THE-LIBRARY.cmd
+<repo-root>/START-ASK-THE-LIBRARY.command   (Mac)
+<repo-root>\START-ASK-THE-LIBRARY.cmd       (Windows)
 ```
 
 Keep the PowerShell window open. The prototype opens in the browser. You do **not** restart it for every question.
