@@ -14,6 +14,7 @@ Read this first. Update it before ending every session.
 | Drive outputs | `~/Library/CloudStorage/GoogleDrive-eric.rash11@gmail.com/My Drive/00_Primary_Storage_Drive/01_PROJECTS/_STALLED/2023-09-12_SportScienceResearchRepo` (Windows: `G:\My Drive\00_Primary_Storage_Drive\01_PROJECTS\_STALLED\2023-09-12_SportScienceResearchRepo`) |
 
 ## Current state
+- 2026-12-14 (Mac): Ask the Library drafter 1.4.0 (`6cfee80`): verifier now reads true `pdftotext -raw` text, fail-closed gaps closed (agy + Codex). Iteration-5 PT03/SP03: 0 critical, 58/58 claims verified. Pilot starts on the Mac (`a93c4e6`, double-click `START-ASK-THE-LIBRARY.command`). MUST-PASS: rows 1, 2, 7 PASS; 3 PARTIAL; 5, 8 FAIL. Handoff: `docs/handoffs/2026-12-14-ask-library-raw-text-and-mac-launcher.md`.
 - 2026-12-11 (Mac): 2 more wrong PDFs replaced from open-access copies (HAL hal-03881332, PMC8167351), downloaded in Eric's Chrome; 16 of 24 done. The other 8 are paywalled: Eric saves them with Zotero through the Baylor proxy into collection `SSR paywalled 2026-12`; they enter by the Zotero candidate workflow, never into the public `SourcePapers/`. Details: `docs/pilot-screening/wrong-pdf-fetch-2026-11-02.md` (Update 2026-12-11). Re-queue the 2 new files with `prepare.py --files`.
   Later 12-11: Eric saved 7 of 8 in Zotero collection `SSR paywalled 2026-12` (key 8ZZ93V8W). PDFs checked (DOI on page 1-3): IA2XZBDI cartilage, DS79YGCH doping, LDH4M497 ACWR, 8X4L42YD integrated support, ITKJCWJK single-leg power, YW9PFDL3 PINES. Missing: MSSE 10.1249/mss.0000000000003427 (QZZ33PF6 has only an HTML snapshot) and 10.1123/ijspp.2023-0066 (not saved). Each paper also has an empty duplicate record. Next: Eric adds the 6 to `SecondBrain Queue`, then bridge `prepare` + Paper Brief + `publication-candidate` + `candidate:check`; Eric reviews before `candidate:stage`. Move the 8 wrong `SourcePapers/` files only after that (grep papers.json/manifest/screening first).
   Later still 12-11: Eric re-saved MSSE (QZZ33PF6, now has a PDF, but its Zotero title is truncated and has no date or authors, so `publication-candidate` will fail until he fixes the record) and saved ijspp.2023-0066 as KI36FP88; only those 2 are in `SecondBrain Queue`, the other 6 are not yet. KI36FP88 proved end to end: Paper Brief saved (SecondBrain `james-2024-the-relationship-between-isometric-...md`), candidate `~/Library/Application Support/zotero-research-bridge/publication-candidates/zotero-KI36FP88-v9868.json`, `candidate:check` valid. Review card on the Decision Desk: `2026-12-11-ssr-james2024-review` (stage as ID 2025 on approval).
@@ -21,76 +22,6 @@ Read this first. Update it before ending every session.
   Then 12-11: 6 more candidates pass `candidate:check` (XPA5GCX3 Coyne 2019, DS79YGCH Nunes 2020, IA2XZBDI Kunze 2025, 8X4L42YD Sporer 2018, ITKJCWJK Gonzalo-Skok 2017, DPBUATQE Sanchez 2024 = the fixed MSSE record); briefs in SecondBrain, candidates in `~/Library/Application Support/zotero-research-bridge/publication-candidates/`. Desk cards `2026-12-11-ssr-*-review` (orders 2-7) wait for Eric; stage approved ones in order from ID 2026. PINES (YW9PFDL3) brief saved but export blocked: the Zotero record has no date or authors (real: 2025, IJSNEM 35(1):76-83); synthesis draft at /private/tmp/claude-501/briefs/YW9PFDL3-synthesis.json (temp; redo if lost).
   DONE 12-11 (Eric approved all 6 on the Desk): published IDs 2026 Coyne, 2027 Nunes, 2028 Kunze, 2029 Sporer, 2030 Gonzalo-Skok, 2031 Sanchez. 114 Zotero publications; audits pass. Next unused ID: **2032**. PINES: Eric fixed the record (new key G9UU8CRJ); approved on the Desk and published as **ID 2032**. All 24 wrong PDFs are resolved (16 OA replacements, 8 via Zotero; the 8 wrong files stay in `SourcePapers/` because screening records name them). Next unused ID: **2033**.
   - 2026-12-11: batch 140-145 MERGED 2026-12-12 (PR #32, Eric approved in chat; IDs 2033-2044 live): re-screen of the 14 replaced wrong PDFs. Haiku 5.5 draft + Opus 5.5 audit: 12 INCLUDE (IDs 2033-2044), 1 EXCLUDE (opinion piece), 1 DEGRADED (no DOI printed). Old mismatch records removed from batches 03-99. `needs_eric.py` now skips files in `docs/wrong-pdf-resolved.json`; wrong-PDF list is 0. Eric's calls: `docs/pilot-screening/batches-140-145-review.md`. Next unused ID: **2045**.
-- 2026-11-04: startup only: the wrong-PDF open question marked ANSWERED (Decision Desk 2026-11-02-ssr-pdfs). No project work.
-- 2026-11-02 (Mac): wrong-PDF fetch, 14 of 24 replaced in `SourcePapers/` (old files in `SourcePapers/_wrong_2026-11-02/`); 10 need Eric. Details: `docs/pilot-screening/wrong-pdf-fetch-2026-11-02.md`.
-- 2026-10-31: decision audit recorded Eric's answers under `## Open questions` (`8711725`). Row stays archived: only the answers were written, no project work.
-- 2026-10-30 (Mac): open questions tidied by the startup audit (duplicate DOI line removed; Batch 99 gate item starts with RESOLVED so `/startup` hides it). No paper work today.
-- 2026-10-29 (Mac): PR #31 MERGED (`b2b939a`, Eric's go-ahead; 2020 creatine kept INCLUDE). Batch 133-139: 24 new open-access
-  papers from a Europe PMC search (OA, 2025-09 to 2026-10, SR/MA/RCT/guideline): IDs 2001-2024, all INCLUDE.
-  Haiku 5.5 draft, Opus 5.5 claim audit (22 CORRECTED, 1 VERIFIED, 1 DECISION_CHANGED: creatine/kidney paper
-  EXCLUDE (c) -> INCLUDE). 18 spot checks, 5 scope calls in `docs/pilot-screening/batches-133-139-review.md`.
-  Concussion review 10.1136/bjsports-2025-109915 confirmed new (cites Eliason 2023 as its ref 13).
-  `papers.json` = 1,992 rows, max ID 2024, 0 staged candidates. `npm run audit` passes. Next unused ID: **2025**.
-  **Download route that works:** the public PMC open-data bucket, plain HTTPS, no bot check:
-  `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=<PMCID>.` lists files; take
-  `<PMCID>.<ver>/<PMCID>.<ver>.pdf` (not `*_ESM.pdf` or `Data_Sheet_*.PDF`, which are supplements). Replaces the
-  Chrome download steps. Europe PMC `?pdf=render` and PMC pages still 403 to curl. The "new PDFs" a closeout
-  session saw at 16:43 were these 24 downloads (commit f6b7328). Handoff: `docs/handoffs/2026-10-29-batch-133-139-open-access.md`.
-- 2026-10-25 (Mac): PR #30 MERGED. Zotero candidates 1995-1998 applied (published 2026-10-25, Eric's go-ahead),
-  then batch 131-132: ID 1999 (Chen 2025, concussion prevention meta-analysis, Sports Medicine & Injury) and ID 2000
-  (Zhu 2026, hamstring strain rehab meta-analysis, Rehabilitation & Return to Sport). Two open-access PDFs found by web
-  search added to `SourcePapers/`. Haiku 5.5 draft, Opus 5.5 claim audit (both CORRECTED). Flags in
-  `docs/pilot-screening/batches-131-132-review.md`. `papers.json` = 1,968 rows, max ID 2000, 0 staged candidates.
-  `npm run audit` passes. Next unused ID: **2001**. NEY6YYVZ (1998) was applied with its Kruskal-Wallis vs
-  F-statistic brief mismatch still unchecked against the PDF.
-- 2026-10-25 (Mac): Untracked `node_modules/` (2,254 files, already in `.gitignore` but committed in
-  aebf01d) and `.claude/settings.local.json` (local paths; now ignored). Files stay on disk. CI runs `npm ci`,
-  so the deploy does not need them. The drafter-eval `.log` briefs stay tracked on purpose. Local
-  `npm run build` fails with "Permission denied" on `node_modules/.bin/vite` (Windows-era copy, no exec
-  bit); fix with `npm ci` locally when needed.
-- 2026-10-13 (Mac): Library candidate step for three Zotero papers. Paper Briefs saved through the bridge:
-  IHXYT82G (Stahl 2020), VVSYTGU4 (Staton 2026), H54I3EL2 (Macadam 2017). Briefs now carry the "Why it was
-  promoted" text (drafter's reading, Eric to adjust). Candidates rebuilt and pass `candidate:check`. STAGED 2026-10-13 by Eric Rash
-  (`docs/zotero-synthesis/zotero-publication-*.json`): IHXYT82G = 1995, VVSYTGU4 = 1996, H54I3EL2 = 1997. NOT applied
-  to `papers.json`; `candidate:apply` and merge are still open. NEY6YYVZ = 1998 (staged 2026-10-13). Next unused ID after staging: **1999**.
-  NEY6YYVZ (Mokha 2026, American Football joint power) is 1998, staged. Its brief has an unresolved Kruskal-Wallis
-  vs F-statistic mismatch; check the PDF before merge. Zotero DOI and date were added by Eric. Five papers already in the library (IDs 667, 487, 584, 577, 585) were not re-added.
-  SLIXJHBF (WKP858A4) PDF is still missing on this Mac.
-- 2026-10-13 (Mac): PR #29 (batch 123-130) MERGED to master, merge commit `1c914e2`. `papers.json` = 1,962 rows, max ID 1994. Codex review approved on round 3. Staged, NOT applied: candidates 1995 (Stahl 2020), 1996 (Staton 2026), 1997 (Macadam 2017), 1998 (Mokha 2026). Next unused ID: **1999**. `npm run audit` passes on master.
-- 2026-10-13 (Mac): Batch 123-130 history (branch `batch-123-staged`, now merged). Re-screen of the 72 DOI
-  candidates from 2026-10-12 (Eric chose option 1). Result: 68 INCLUDE (IDs 1927-1994), 3 DEGRADED, 1 EXCLUDE.
-  Pipeline: Haiku 5.5 draft, Opus 5.5 claim audit (all 72 audited; 67 CORRECTED, 3 DECISION_CHANGED, 2 VERIFIED).
-  `npm run audit` passes. Published rows 1,894 -> 1,962. Next unused ID: **1995**.
-  Crossref check of the 68 INCLUDE DOIs: 58 match on author and journal; 3 DOI problems (IDs 1942, 1976, 1981);
-  3 citations missing a journal name (1939, 1946, 1974); rest are abbreviations. Eric must check before merge, in
-  `docs/pilot-screening/batches-123-130-review.md`. Paper IDs:
-  - DOI problems: 1942 (Q25, other journal's printing), 1976 (Q02, OSF preprint DOI), 1981 (Q31, arXiv vs journal). FIXED 2026-10-13 (Codex review R2): 1942 to the CSMR DOI, 1976 to the JOSPT DOI (year 2021), 1981 to the arXiv v1 DOI.
-  - Codex review of PR #29 (cross-provider, 3 rounds, 2026-10-13): R1 and R2 fixed, R3 (1976 year text) fixed. Round 3 verdict APPROVED for the reviewed scope. Approval is not merge: merging still publishes records and is Eric's decision.
-  - Codex review R1 fixed 2026-10-13: `scripts/haiku-batch/validate.py` accepts a Crossref-sourced DOI only with a recorded identity check (title, author, journal, same DOI). Batch 123 cache: 10 external DOIs still lack the check (Q02 and Q25 now corrected in the repo; Q31 is an arXiv DOI not printed in its PDF; Q05, Q09, Q41, Q42, Q44, Q47, Q48 need a reviewer check).
-  - Printed DOI used instead of accepted one: 1951 (Q60, correction-notice DOI).
-  - Decision changes: 1956 (Q11, EXCLUDE to INCLUDE, practitioner survey) and 1971 (Q29, EXCLUDE to INCLUDE, concussion review).
-  - Borderline: 1958 (Q16, labelled "special communication").
-  - DEGRADED: Q20 (wrong DOI cleared), Q35 and Q45 (DOI blank; Crossref suggests 10.1249/jsr.0000000000000418 for Q45, unconfirmed).
-  - Handoff (addendum text, DOI failure patterns, Zotero findings): `docs/handoffs/2026-10-13-batch-123-external-doi.md`.
-- 2026-10-12 (Mac): DEGRADED DOI lookup (Crossref). 72 DOIs accepted in `docs/doi-lookup/2026-10-12-accepted-dois.json`
-  (doi.org confirmed 61; 11 publisher 403 or 202 kept). 1 unconfirmed (network error). 6 CHECK_BY_HAND and 11 NO_MATCH
-  listed in `docs/doi-lookup/2026-10-12-degraded-doi-candidates.json`. Screening decisions NOT changed. Accepted DOIs
-  still need a new screening and synthesis pass before publishing.
-- 2026-10-12 (Mac): Backlog is EMPTY. `python3 scripts/haiku-batch/backlog.py` reports 0 unscreened PDFs
-  (2,155 PDFs on disk, 1,732 screening decisions, 1,894 papers.json rows, max ID 1926). The "82 left" note
-  below is stale: those 82 were batch 115-121, now merged. Next unused ID: **1927**.
-- 2026-10-11 (Mac): Batch 122 MERGED (PR #28). Q22 is ID 1926. Next unused ID: **1927**.
-  Previously staged: Q22 promoted from DEGRADED to INCLUDE
-  (ID 1926, injury history and CMJ, Monitoring & Technology). Old DEGRADED entry removed from batch-13. The other 22
-  files in the 23-paper set were duplicates of published or screened papers and were not added. All audits pass.
-- 2026-10-11 (Mac): Batch 115-121 MERGED (PR #27, merge 2146133). IDs 1864-1925 live. Next unused ID: **1926**.
-  Previously staged; 82 PDFs drafted (Haiku 5.5) and
-  claim-audited (Opus 5.5). 62 INCLUDE, IDs 1864-1925; 14 EXCLUDE; 6 DEGRADED. Q03 = EXCLUDE (duplicate of ID 1068).
-  All `npm run audit` gates pass. Eric must decide the flagged items in `docs/pilot-screening/batches-115-121-review.md`
-  before merge (Q50 wrong PDF, Q63 200 vs 300 trials, Q65 anti-doping policy, Q39 judgment call, Q51 table conflict).
-- 2026-10-10 (Mac): Batches 96-100 merged. Batch 100 (batches 107-114) landed with 76 records, IDs 1788-1863
-  (Q05 was a duplicate of Q04 and is EXCLUDE). Library is 1,831 rows on master. Next unused ID: **1864**.
-  All `npm run audit` gates pass. Shortlist now 72 candidates; Athlete Wellbeing has 0 candidates.
 - Backlog: **82 unscreened unique PDFs** remain (`python3 scripts/haiku-batch/backlog.py`, checked 2026-10-10).
   Pipeline: `scripts/haiku-batch/` (Haiku 5.5 drafts, Opus 5.5 claim audit).
 - Ask the Library drafter merged (PR #12): `npm run pilot:draft -- <request.json>`. Stress-test eval in
@@ -99,6 +30,7 @@ Read this first. Update it before ending every session.
   9 legacy DOI collisions). Latest handoff: `docs/handoffs/2026-10-10-cloud-batches-88-95.md`.
 
 ## Next
+- Shorter Operational View (MUST-PASS row 5): open `prototypes/ask-library/` and show bottom line, tier and actions first, claims collapsed. Test with `docs/ask-library-eval/iteration-5/briefs/SP03.json` (35 claims). Layout only: no redraft, no Opus cost.
 - 2026-12-14: Ask the Library prep. Drafter 1.4.0 (`6cfee80`, Codex 5 rounds, round 5 APPROVED; agy review of `2fb3ceb` done and its 2 findings fixed). It reads true `pdftotext -raw` text, so two-column quotes verify; PT03/SP03 (`docs/ask-library-eval/iteration-5/`) keep 58/58 claims and pass the Opus audit with 0 critical (MUST-PASS row 3 PARTIAL: 2 of 12 rerun). Participants (3 disciplines) in git-ignored `pilot-data/ask-library/private/participants.md`. Mac pilot path DONE (MUST-PASS row 7 PASS): `pilot:start` is Node; double-click `START-ASK-THE-LIBRARY.command`; node_modules was a Windows copy and was reinstalled with `npm ci`. NEXT, in order: (1) shorter Operational View (MUST-PASS row 5); (2) run the 2-week staff pilot; (3) optional: rerun all 12 under 1.4.0 (cost: ~24 big Opus calls + ~760k audit tokens; ask Eric first). Known limit: verifier matches text order, not word positions (shortcut comment in `scripts/ask-library-draft.mjs`).
 - 2026-12-12 (updated 12-14): look-back pass (BUILD-PROCESS.md). Memo `docs/MEMO.md`, must-pass `docs/MUST-PASS.md`: rows 1, 2, 7 PASS; row 3 PARTIAL; rows 5, 8 FAIL; rows 4, 6, 9 not checked. Staff named (3 disciplines, private list).
 - Eric: open `docs/pilot-screening/batches-123-130-review.md` and check the seven DOIs that lack an identity record (Q05 1939, Q09 1974, Q41 1934, Q42 1946, Q44 1947, Q47 1968, Q48 1948). Also check 1981's arXiv DOI (not printed in its PDF) and 1998's Kruskal-Wallis vs F mismatch.
@@ -123,6 +55,7 @@ Read this first. Update it before ending every session.
 - Pilot the Mac bridge on 10 papers (decision audit 2026-10-31); Eric sets the bridge's Zotero key once, then the batch and Paper Brief steps run on the 10.
 
 ## Open questions
+- Rerun all 12 Ask the Library stress questions under drafter 1.4.0? It costs ~20 big Opus calls plus ~700k audit tokens, and would turn MUST-PASS row 3 from PARTIAL to a full result. Claude's pick: not yet; do it once, after the shorter Operational View, right before the staff pilot.
 - ANSWERED 2026-10-13 (Eric): option 1. The 72 accepted DOIs went through the batch pipeline (batch 123-130, staged).
 - ANSWERED 2026-10-31: New sources: Mac bridge or park Zotero? Mac bridge, pilot on 10 papers first (Eric sets the bridge's Zotero key once).
 - RESOLVED 2026-11-02: DOI `10.26603/ijspt20200326` resolves and matches "Criteria-based return to sprinting progression" (see `docs/pilot-screening/wrong-pdf-fetch-2026-11-02.md`).
@@ -139,6 +72,8 @@ Read this first. Update it before ending every session.
   editorial) are in `docs/pilot-screening/batches-88-95-review.md`.
 
 ## Gotchas
+- `node_modules` here was once a Windows copy (no run bits, wrong native binaries): if `vite` says Permission denied, move `node_modules` aside and run `npm ci`.
+- pdftotext with no flag is NOT `-raw`. Page readers check layout, default and `-raw` text separately (`scripts/ask-library-draft.mjs`, `scripts/ask-library-pilot.mjs`): keep the two in step.
 - Zotero order audit: STAGED candidate IDs must equal max(`papers.json` ID)+1, in order. Apply staged candidates
   before a batch with higher IDs merges. `candidate:apply` runs the full audit, so move new batch JSON files aside
   while applying, or it rolls back ("published screening ID ... has no taxonomy record"). See PR #30.
