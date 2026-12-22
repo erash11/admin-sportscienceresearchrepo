@@ -3,6 +3,7 @@ import demoBrief from "../../docs/ask-library-pilot/examples/brief.example.json"
 import {
   createBriefFeedback,
   createBriefRequest,
+  firstView,
   libraryWarnings,
   prepareBriefForDelivery,
   validateBriefRequest,
@@ -448,7 +449,7 @@ function LoadingScreen() {
 function ConfidenceRationale({ confidence, sourceCount }) {
   const dimensions = confidence.dimensions ?? {};
   const items = [
-    ["Source review", dimensions.sourceReview || `${sourceCount} full-text-reviewed record${sourceCount === 1 ? "" : "s"}`],
+    ["Source review", dimensions.sourceReview || `${sourceCount} source${sourceCount === 1 ? "" : "s"} with checked excerpts`],
     ["Directness", dimensions.directness],
     ["Consistency", dimensions.consistency],
     ["Transferability", dimensions.transferability],
@@ -499,7 +500,7 @@ function SourceCard({ source, index }) {
       <div className="source-number">{String(index + 1).padStart(2, "0")}</div>
       <div>
         <div className="source-meta">
-          Library ID {source.libraryId} · {source.year} · Full-text reviewed
+          Library ID {source.libraryId} · {source.year} · Excerpts checked against full text
         </div>
         <h3>{source.citation}</h3>
         {source.claims.length > 0 && (
@@ -802,8 +803,7 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
     );
   }
 
-  // Safety caveats stay open: guardrails, or the limitations when a brief has none.
-  const cautions = brief.guardrails.length > 0 ? brief.guardrails : brief.limitations;
+  const { cautions, tension, gaps } = firstView(brief);
 
   return (
     <main id="top" className="brief-page">
@@ -967,22 +967,23 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
             <div className="brief-section-label">Boundaries</div>
             <div className="boundary-grid">
               <div>
-                {brief.evidenceTension && (
+                {tension && (
                   <>
                     <h2>Where the evidence disagrees</h2>
-                    <p>{brief.evidenceTension.text}</p>
-                    <Support statements={[brief.evidenceTension]} brief={brief} />
+                    <p>{tension.text}</p>
+                    <Support statements={[tension]} brief={brief} />
                   </>
                 )}
-                {(brief.coverageGaps ?? []).length > 0 && (
+                {gaps.length > 0 && (
                   <>
                     <h2>Gaps in this brief</h2>
                     <ul className="detail-list">
-                      {brief.coverageGaps.map((gap) => <li key={gap}>{gap}</li>)}
+                      {gaps.map((gap) => <li key={gap}>{gap}</li>)}
                     </ul>
                   </>
                 )}
               </div>
+              {cautions.length > 0 && (
               <div className="caution-box">
                 <span>Guardrails</span>
                 <ul>
@@ -994,9 +995,10 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
                   ))}
                 </ul>
               </div>
+              )}
             </div>
 
-            {brief.limitations.length > 0 && cautions !== brief.limitations && (
+            {brief.limitations.length > 0 && brief.guardrails.length > 0 && (
               <details className="evidence-details">
                 <summary>Critical limitations</summary>
                 <ul className="detail-list">
@@ -1032,7 +1034,7 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
                 <h2>{brief.sourceCount > 0 ? "Supporting sources" : "Coverage gap"}</h2>
                 <p>
                   {brief.sourceCount > 0
-                    ? "Every supporting source below is published and full-text reviewed in the Evidence Library."
+                    ? "Every excerpt below comes from a published Evidence Library source and was matched against its full text."
                     : "No source was used to support a recommendation for this Decision Context."}
                 </p>
               </div>

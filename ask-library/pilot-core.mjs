@@ -109,7 +109,8 @@ const NOT_A_NAME = new Set(("a after all an and any are as at before big both ca
   + "track field hooper index nordic hamstring fracture olympic olympics american strength conditioning sports sport science performance health "
   + "medicine return play high low speed running collegiate college university women men female male team season january february march april june july august september october november december "
   + "monday tuesday wednesday thursday friday saturday sunday rating perceived exertion yo-yo intermittent recovery test lower upper body league premier national international association "
-  + "player athlete load week day training match game coach staff").split(" "));
+  + "player athlete load week day training match game coach staff physical therapy therapist catapult playerload using used force plate creatine monohydrate "
+  + "power five acute chronic workload ratio countermovement jump does did").split(" "));
 
 export function screenPrivateDetails(text) {
   const value = String(text ?? "").replace(/’/g, "'");
@@ -121,11 +122,26 @@ export function screenPrivateDetails(text) {
   if (
     pairs.some((match) => isNameWord(match[1].replace(/'s$/, "")) && isNameWord(match[2].replace(/'s$/, "")))
     || possessives.some((match) => isNameWord(match[1]))
-    || /\b[A-Z]\. ?[A-Z][a-z]{2,}\b/.test(names.replace(/\bU\.S\.[A-Za-z]*/g, ""))
+    || [...names.replace(/\bU\.S\.[A-Za-z]*/g, "").matchAll(/\b[A-Z]\. ?([A-Z][a-z]{2,})\b/g)].some((match) => isNameWord(match[1]))
   ) {
     found.push("what looks like a person's name");
   }
   return [...new Set(found)];
+}
+
+// What a brief shows before anything is opened. Safety caveats are never collapsed:
+// guardrails (or the limitations when a brief has none), disagreement and gaps.
+export function firstView(brief) {
+  return {
+    bottomLine: brief.bottomLine,
+    actionTitles: brief.actions.map((action) => action.title || action.text),
+    // A Coverage Gap copies its gaps into limitations; they are not shown twice.
+    cautions: brief.guardrails.length > 0
+      ? brief.guardrails
+      : brief.limitations.filter((item) => !(brief.coverageGaps ?? []).includes(item.text)),
+    tension: brief.evidenceTension,
+    gaps: brief.coverageGaps ?? [],
+  };
 }
 
 // Warnings for the library a brief was drafted from (MUST-PASS row 9).

@@ -210,6 +210,7 @@ test("a Coverage Gap the draft declares itself gives no direction from uncited t
   assert.deepEqual(brief.limitations.map((item) => item.text), ["No source on this question."]);
   assert.doesNotMatch(brief.bottomLine.text, /Increase training load/);
   assert.deepEqual(brief.coverageGaps, ["No source on this question."]);
+  assert.match(brief.evidenceConfidence.rationale, /^Coverage Gap:/);
 });
 
 test("uncited advice does not reach the gap list that staff see", async () => {

@@ -553,6 +553,8 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const draftRationale = String(draftClean.evidenceConfidence?.rationale ?? "").trim();
   const rationale = gapByVerification
     ? "Coverage Gap: no claim in this draft was source-verified, so this brief cannot answer the question. It is not a finding that the library lacks evidence."
+    : isGap
+    ? "Coverage Gap: the library sources checked for this question hold no source-verified evidence that supports a direction."
     : directionLost
     ? "Lowered to Limited: the draft's recommended direction had no verified support, so its confidence reasoning no longer holds. The claims support options, not a preferred course."
     : downgraded

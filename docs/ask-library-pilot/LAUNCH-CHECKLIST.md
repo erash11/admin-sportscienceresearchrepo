@@ -35,6 +35,7 @@ It opens the app in the browser. Leave the window open.
 
 The name check is a pattern match. It misses a first name on its own, a lowercase name, a nickname, a name
 that is also a word and "the freshman who tore a knee". Step 2 is the real protection.
+It can also refuse a capitalized product or method name. Retype that term in lowercase.
 
 ## After question 9
 

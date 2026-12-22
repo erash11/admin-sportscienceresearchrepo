@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 import {
   auditDecisionBrief,
   createBriefFeedback,
   createBriefRequest,
   evaluatePilot,
+  firstView,
   libraryWarnings,
   prepareBriefForDelivery,
   validateBriefFeedback,
@@ -366,6 +368,8 @@ test("refuses a request with a name or an individual medical detail", () => {
   const extra = { ...request, decisionContext: { ...request.decisionContext, note: "anything" } };
   assert.equal(validateBriefRequest(extra).valid, false, "unknown context fields are refused");
   for (const text of [
+    "Physical Therapy",
+    "Does Catapult PlayerLoad predict soft tissue injury in Division I. How should we check?",
     "What is the rehab progression after Tommy John surgery in collegiate baseball pitchers?",
     "What are return-to-sport criteria after ACL reconstruction for collegiate soccer athletes?",
     "Does the Nordic Hamstring Exercise reduce injury in Australian Rules Football?",
@@ -382,4 +386,18 @@ test("warns when the library is unrecorded, old or partial", () => {
   assert.match(libraryWarnings({ ...current, publishedRecords: null })[0], /Could not compare/);
   assert.match(libraryWarnings({ ...current, sourcesAvailable: 3 })[0], /Partial library/);
   assert.match(libraryWarnings({ ...current, uncommittedChanges: true })[0], /uncommitted/);
+});
+
+test("the first view keeps every caveat and stays far shorter than the whole brief", () => {
+  const words = (items) => items.join(" ").split(/\s+/).filter(Boolean).length;
+  for (const name of ["SP03", "PT03"]) {
+    const saved = JSON.parse(readFileSync(new URL(`../../docs/ask-library-eval/iteration-5/briefs/${name}.json`, import.meta.url)));
+    const view = firstView(saved);
+    assert.deepEqual(view.cautions, saved.guardrails);
+    assert.equal(view.tension, saved.evidenceTension);
+    assert.deepEqual(view.gaps, saved.coverageGaps);
+    // Content words only; the rendered page adds labels. 450 is the two-minute target, not yet met.
+    const count = words([view.bottomLine.text, ...view.actionTitles, ...view.cautions.map((item) => item.text), view.tension.text, ...view.gaps]);
+    assert.ok(count <= 500, `${name} first view holds ${count} content words`);
+  }
 });
