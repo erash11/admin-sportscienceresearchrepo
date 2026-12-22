@@ -4,6 +4,9 @@
 the [runbook](pilot-lead-distribution-runbook.md). Where an older pilot page says Codex or PowerShell,
 follow this page.
 
+**ON HOLD (Eric, 2026-12-22, later the same day):** staff are hard to recruit, so the January staff pilot is on hold.
+Eric tests group-level injury questions first, with the same grading rule. The go note below applies again when he restarts it.
+
 **Go for January (Eric, 2026-12-22), with one rule: no brief goes to staff until it is graded, corrected and
 has 0 critical failures.** The tool's raw drafts still fail that bar (MUST-PASS row 3,
 [iteration-8](../ask-library-eval/iteration-8/README.md)), so steps 6 to 8 below are never skipped.
