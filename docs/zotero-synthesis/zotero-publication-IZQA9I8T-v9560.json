@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-IZQA9I8T-v9560",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2066",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-IZQA9I8T-v9560",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.473962Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1155/2024/5589056",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "IZQA9I8T",
+      "itemVersion": 9560,
+      "attachmentKey": "F6U4GXVC",
+      "pageCount": 11,
+      "title": "Lower Extremity Asymmetry Values Derived From Multiple Strength Testing Modes Are Associated With Perceived Functional Capabilities Among University Athletes",
+      "doi": "10.1155/2024/5589056",
+      "year": 2024
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/zachary-j-mcclean-2024-lower-extremity-asymmetry-values-derived-from-multiple-strength-testing-modes-are-associat.md",
+      "paperBriefSha256": "ff36d30dcce173c1a43ab1cd6ba7204f51f4c695a6af1d8e1e54c459e10b2cad",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2024,
+      "citation": "Zachary J. McClean, Nathan Boon-van Mossel, Mark McKenzie, Per Aagaard, Walter Herzog, Kati Pasanen, et al. Lower Extremity Asymmetry Values Derived From Multiple Strength Testing Modes Are Associated With Perceived Functional Capabilities Among University Athletes. Translational Sports Medicine. 2024.",
+      "doi": "10.1155/2024/5589056",
+      "abstract": "In 175 analysed university athletes from six high-risk sports, the authors compared interlimb asymmetries from several strength and jump tests with groups built from the Sport Fitness Index (SFI), a self-report of limb function, combined with injury history. Three concentric asymmetry measures were retained in an ordinal model, and two of them, 60% body mass CMJ and isokinetic leg press, were significantly associated with lower perceived function, though the model explained very little variance.",
+      "tldr": "In preseason testing of university athletes, larger concentric asymmetry under heavy-load jumps and on the isokinetic leg press was weakly associated with a worse self-reported limb function group. The effects are too small to classify individual athletes or flag injury risk.",
+      "methods": "This was a cross-sectional analysis of one preseason time point in 175 analysed university athletes (87 female). Athletes were grouped by SFI score and injury history into GOOD (n = 84), FAIR (n = 39) and POOR (n = 52), and asymmetry indexes came from bilateral loaded and unloaded CMJs on a dual force plate, single-leg CMJ and hop tests, and an isokinetic leg press, analysed with cumulative link mixed models and Pearson correlations.",
+      "findings": "The final ordinal model explained little variance (R² = 0.027, p = 0.021): per 1 percentage point of absolute asymmetry, the odds of being in a lower perceived function group were 1.130 times higher for 60% body mass CMJ concentric impulse (95% CI 1.014 to 1.262) and 1.035 times higher for isokinetic concentric impulse (95% CI 1.004 to 1.069), while bodyweight CMJ concentric asymmetry was not significant (p = 0.110). Concentric leg press strength was highest in FAIR (19.2 N/kg), then GOOD (17.5) and POOR (15.9), with all pairs differing significantly; eccentric strength differed only between FAIR (28.1) and POOR (24.7), and CMJ peak power did not differ. Moderate between-test asymmetry correlations were more frequent in POOR (23 of 44 in Table 2) than in GOOD (6 of 45) or FAIR (7 of 41).",
+      "limitations": "The design is observational at one time point, and group membership mixes SFI score with injury history, so no injury outcome was collected and no injury risk claim is supported. The model's R² is 0.027, the lower CI bounds sit close to 1, and no multiple-comparison correction is described for backward elimination. The paper also has internal conflicts: group mean leg press strength in the Results (concentric 15.9 to 19.2 N/kg, eccentric 24.7 to 28.1 N/kg for the groups reported) does not fit Table 1, where no sport-by-sex mean exceeds 17.1 concentric or 22.2 eccentric. The text's moderate-correlation shares (POOR 53%, GOOD 13%, FAIR 22%) differ from the Table 2 counts (52%, 13%, 17%), the abstract p-value (0.022) differs from the Results (0.021), and the Discussion's claim that POOR was weaker than both other groups is not supported for eccentric strength against GOOD.",
+      "practicalImplications": "If a preseason battery is meant to sit alongside an athlete's self-reported limb function, loaded concentric asymmetry and concentric strength may carry more overlapping information than bodyweight CMJ asymmetry alone. Because the effects are small, these measures should not be used to classify individual athletes or as injury risk flags. The finding that asymmetries correlated more strongly across tests in the POOR group is a hypothesis to check against local data, not a validated rule.",
+      "athleteDev": "Performance Application: the study can inform which preseason asymmetry measures overlap with perceived limb function, but it cannot show that reducing asymmetry improves performance. Jump peak power did not differ by group, so it does not support a performance-decline claim. The weak associations do not support using heavy-load concentric asymmetry as a training target or as a standalone screen.",
+      "rtp": "Return to Sport Application: this study cannot inform return-to-sport decisions. It was a single preseason time point with no return-to-sport assessment and no injury follow-up, so it cannot show that these asymmetries predict re-injury or readiness to return. Injury history was used only to form perceived function groups."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study"
+    }
+  }
+}

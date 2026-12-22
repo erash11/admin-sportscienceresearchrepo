@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-V3JX6VHA-v6251",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2061",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-V3JX6VHA-v6251",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.413740Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1177/19417381211034510",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "V3JX6VHA",
+      "itemVersion": 6251,
+      "attachmentKey": "S8SAS73P",
+      "pageCount": 11,
+      "title": "Factors Associated With Achilles Tendon Rupture in Women’s Collegiate Gymnastics",
+      "doi": "10.1177/19417381211034510",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/bonanno-2022-factors-associated-with-achilles-tendon-rupture-in-womens-collegiate-gymnastics.md",
+      "paperBriefSha256": "e537eb96daa48dcb24249b353944739b596b12a36e3b9acedbefdd304b9da892",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4,
+        6,
+        7,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Bonanno J, Cheng J, Tilley D, Abutalib Z, Casey E. Factors Associated With Achilles Tendon Rupture in Women’s Collegiate Gymnastics. Sports Health: A Multidisciplinary Approach. 2022;14(3):358-368.",
+      "doi": "10.1177/19417381211034510",
+      "abstract": "A cross-sectional anonymous survey of 581 current or former female NCAA gymnasts aged 18 to 30 years found a self-reported Achilles tendon rupture prevalence of 17.2% during college training or competition. In adjusted log-binomial models, Black or African American race (aRR 1.9) and retinoid use during college (aRR 1.8) were independently associated with rupture. Elite precollege training, NCAA difficult floor/vault skills and all-around participation were significant in crude analyses but not after adjustment.",
+      "tldr": "About 1 in 6 surveyed female NCAA gymnasts reported an Achilles rupture in college. Retinoid use and Black/African American race were independently associated with rupture in this survey, while training-related factors were weaker after adjustment.",
+      "methods": "Anonymous cross-sectional survey of 581 female NCAA gymnasts aged 18 to 30 years, distributed through coaches, athletic trainers, social media and ResearchMatch. Group comparisons used t tests and chi-square tests, and crude and adjusted risk ratios came from log-binomial regression.",
+      "findings": "Prevalence of self-reported rupture was 17.2% (95% CI 14.1% to 20.3%). Most ruptures (91%) occurred on floor. Adjusted associations were significant for Black/African American race (aRR 1.9) and retinoid use (aRR 1.8). In crude analyses, elite training (RR 1.6, P = 0.02), NCAA difficult floor/vault skills (RR 1.9, P = 0.007) and all-around status (RR 1.5, P = 0.03) were significant. None remained significant after adjustment (aRR 1.4, 1.6 and 1.1). Precollege difficult floor/vault skills were not significant in the crude model in Table 7 (RR 2.0, P = 0.06), although the text says all crude associations were significant.",
+      "limitations": "Cross-sectional self-report design with recall bias and possible differential participation by gymnasts who had ruptures. No exposure or training-hour data, unvalidated survey instrument, and unequal regional and division distribution. Retinoid type was not specified. The text says all crude associations were significant, but Table 7 shows precollege difficult floor/vault skills were not (P = 0.06).",
+      "practicalImplications": "Clinicians working with collegiate gymnasts may consider asking about Achilles symptoms and retinoid use. Difficult floor and vault skills were linked to rupture only in unadjusted analyses, so they are a reason to ask further rather than an established risk. The findings do not establish causation or define safe training loads.",
+      "athleteDev": "Coaches and performance staff can use these findings to recognize that high-difficulty floor and vault skills and competing in all 4 events were associated with rupture in unadjusted analyses. Load management decisions still need exposure data that this survey did not collect.",
+      "rtp": "This study cannot inform return-to-sport timelines, rehabilitation progression or clearance decisions. It only describes risk factors in a survey comparing gymnasts with and without a rupture during college training or competition."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Gymnastics"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-C3L296T9-v4339",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2049",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-C3L296T9-v4339",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.338715Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.2519/jospt.2023.11981",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "C3L296T9",
+      "itemVersion": 4339,
+      "attachmentKey": "C5WD39HQ",
+      "pageCount": 12,
+      "title": "Progressing On-Court Rehabilitation After Injury: The Control-Chaos Continuum Adapted to Basketball",
+      "doi": "10.2519/jospt.2023.11981",
+      "year": 2023
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/taberner-2023-progressing-on-court-rehabilitation-after-injury-the-control-chaos-continuum-adapted-to-ba.md",
+      "paperBriefSha256": "d63cd76b7fc8492636321fa4ef35c9b9a3052d5a39745717dd0609acb7a5d046",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2023,
+      "citation": "Taberner M, Spencer N, Murphy B, Antflick J, Cohen DD. Progressing On-Court Rehabilitation After Injury: The Control-Chaos Continuum Adapted to Basketball. Journal of Orthopaedic & Sports Physical Therapy. 2023;53(9):498-509.",
+      "doi": "10.2519/jospt.2023.11981",
+      "abstract": "This clinical commentary presents a basketball-specific edition of the control-chaos continuum, a 5-phase on-court rehabilitation framework that moves from high control running to high chaos live basketball. It is based on the authors' experience in the NBA and other elite sport environments and includes strength and power diagnostic test options. No outcome data are reported.",
+      "tldr": "The basketball CCC gives staff a 5-phase structure for progressing on-court work after injury, with qualitative skill and decision-making demands built in. It is a practitioner framework, not a tested intervention, so it should be adapted to the injury and the player.",
+      "methods": "Clinical commentary based on the authors' practitioner experience in elite basketball. No systematic search or sample is described.",
+      "findings": "The framework sets out five phases from high control running to live unrestricted play, with aims, session content and diagnostic test options. The authors note that running load data are limited when on-court work occurs away from tracked facilities.",
+      "limitations": "No outcome data, validation or comparison group is reported. The authors acknowledge that much diagnostic evidence comes from other sports and that the framework needs individual adaptation.",
+      "practicalImplications": "Staff can use the phases to structure progression and to decide when to add change of direction, contact and live play. Decisions should draw on injury criteria, clinical markers and individual test trends rather than load totals alone.",
+      "athleteDev": "The framework helps coaches and performance staff plan the transition from controlled running to game-speed, position-specific basketball work. It is useful for designing progressive training in the presence of injury.",
+      "rtp": "The framework can guide the on-court phases of return to sport planning but cannot establish readiness on its own. It does not provide validated criteria for clearing an athlete to play or for estimating reinjury risk."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Athletic Training",
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Narrative Review"
+    }
+  }
+}

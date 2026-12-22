@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-L92UYI6B-v3952",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2054",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-L92UYI6B-v3952",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.505221Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1007/s40279-020-01319-3",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "L92UYI6B",
+      "itemVersion": 3952,
+      "attachmentKey": "QWE3W45M",
+      "pageCount": 15,
+      "title": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis",
+      "doi": "10.1007/s40279-020-01319-3",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/mcnulty-2020-the-effects-of-menstrual-cycle-phase-on-exercise-performance-in-eumenorrheic-women-a-syste.md",
+      "paperBriefSha256": "a61a3eb912cf845ce41d16ceb945105f036977845197b903f580898b02300304",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "McNulty KL, Elliott-Sale KJ, Dolan E, Swinton PA, Ansdell P, Goodall S, et al. The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis. Sports Medicine. 2020;50(10):1813-1827.",
+      "doi": "10.1007/s40279-020-01319-3",
+      "abstract": "This systematic review and meta-analysis of 78 studies in eumenorrheic women found that exercise performance may be trivially reduced in the early follicular phase compared with other phases. The pooled effect was small and its credible interval included zero, between-study variance was large, and most studies were rated low quality.",
+      "tldr": "In a review of 78 studies, the pairwise analysis of 51 of them showed at most a trivial performance reduction in the early follicular phase (median ES -0.06, 95% CrI -0.16 to 0.04), with large variation between studies. The authors advise a personalised approach rather than general cycle-based guidelines.",
+      "methods": "PRISMA-guided review of four databases, with pairwise and Bayesian network meta-analyses of exercise test performance across six menstrual cycle phases. Study quality was rated with a modified Downs and Black checklist and a GRADE-based approach that considered how cycle phase was identified and verified.",
+      "findings": "The pooled pairwise effect for early follicular versus other phases was -0.06 (95% CrI -0.16 to 0.04), which is trivial and includes zero. The largest network comparison was early follicular versus late follicular (-0.14, 95% CrI -0.26 to -0.03). The sensitivity analysis of higher quality studies showed no clear effect (-0.01, 95% CrI -0.11 to 0.08).",
+      "limitations": "Low study quality, small samples (average n = 14), large between-study variance and heterogeneous participants, including sedentary women and elite athletes. Many studies had inadequate cycle phase identification and verification: some relied on counting days (10%) or basal body temperature (4%) alone, and 35% gave no verification information.",
+      "practicalImplications": "The evidence does not support a general rule to change training by cycle phase. Practitioners working with women who are concerned about their performance may find it more useful to track individual performance across the cycle, while recognising that phase identification in many studies was unreliable.",
+      "athleteDev": "Performance Application: Use this as a caution against assuming a standard performance dip in the early follicular phase. Any individual adjustment should come from the athlete's own tracked response, not from group averages in this review.",
+      "rtp": "This review cannot inform return-to-sport decisions. It covers healthy eumenorrheic women and performance tests, and it excludes injured women, so it does not address rehabilitation timelines or clearance."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

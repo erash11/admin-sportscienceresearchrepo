@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-B3SKUFPE-v5176",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2046",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-B3SKUFPE-v5176",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.321973Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1016/j.jacc.2024.12.025",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "B3SKUFPE",
+      "itemVersion": 5176,
+      "attachmentKey": "CHN5JGI2",
+      "pageCount": 50,
+      "title": "Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular Abnormalities",
+      "doi": "10.1016/j.jacc.2024.12.025",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/kim-2025-clinical-considerations-for-competitive-sports-participation-for-athletes-with-cardiovascu.md",
+      "paperBriefSha256": "f3020a01395b90cbe5a6a203c0901093013f8d62af426684b72a7a0426562a31",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        6,
+        9,
+        10,
+        15,
+        22
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Kim JH, Baggish AL, Levine BD, Ackerman MJ, Day SM, Dineen EH, et al. Clinical Considerations for Competitive Sports Participation for Athletes With Cardiovascular Abnormalities. Journal of the American College of Cardiology. 2025;85(10):1059-1108.",
+      "doi": "10.1016/j.jacc.2024.12.025",
+      "abstract": "This AHA/ACC scientific statement updates clinical considerations for competitive sports participation in athletes with cardiovascular abnormalities. It is organized into 11 sections by sport or disease topic, emphasizes shared decision-making, and provides clinical considerations tables for practitioners.",
+      "tldr": "Sport decisions for athletes with cardiovascular disease should be made through shared decision-making rather than universal restriction. Many disease-specific recommendations rest on limited evidence and expert opinion, so they require individualized assessment.",
+      "methods": "A scientific statement prepared by task forces of 49 invited international experts across 11 sections, with a comprehensive literature review described in the abstract. No systematic search method or pooled analysis is described.",
+      "findings": "Shared decision-making is recommended universally for these athletes. The statement reports that adding a 12-lead ECG raises sensitivity to 94% per cited work, with lower specificity. It cites a US collegiate SCD incidence of 1:63 682 per year (any time of day) and a Danish incidence of 1.2 per 100 000 competitive athletes (during or within 1 hour after exertion); the windows differ, so the figures are not directly comparable. In the LIVE-HCM study, vigorous exercise was not linked to more adverse events than less activity in HCM.",
+      "limitations": "The recommendations are expert consensus graded by action terms, and many rest on limited evidence. The authors note uncertainty in SCD incidence, limited data on Fontan physiology, and unresolved questions about racial disparities and outcomes in masters athletes.",
+      "practicalImplications": "Build shared decision-making, a documented plan, longitudinal surveillance and an emergency action plan into each athlete's pathway. Use the disease tables to inform individualized judgment, while respecting the entries that state an athlete should not participate, such as after aortic dissection.",
+      "athleteDev": "The sport classification as a continuum of endurance and strength demands can help athletes and staff discuss the demands of a sport with clinicians. The separate collision, impact and projectile risk categories apply to bleeding risk in athletes on anticoagulant or antiplatelet therapy, not to training load. The statement does not give training prescriptions.",
+      "rtp": "Supports return-to-sport planning through shared decision-making, return-to-sports conditioning plans and disease-specific criteria, such as the myocarditis pathway with preserved LV function (resumption considered 4 to 6 weeks after complete symptom resolution, once inflammation or edema has resolved and arrhythmias are absent). It cannot set a universal return timeline or replace individualized sports cardiology assessment."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Consensus / Position Statement"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-LRTBXADF-v9570",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2068",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-LRTBXADF-v9570",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.491149Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijspp.2013-0187",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "LRTBXADF",
+      "itemVersion": 9570,
+      "attachmentKey": "HDA5WPBT",
+      "pageCount": 2,
+      "title": "Monitoring Accelerations With GPS in Football: Time to Slow Down?",
+      "doi": "10.1123/ijspp.2013-0187",
+      "year": 2014
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/buchheit-2014-monitoring-accelerations-with-gps-in-football-time-to-slow-down.md",
+      "paperBriefSha256": "761153b7b3922dd5eeaf0adba419af0c76b64318f978e511fee85605fe953ce9",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2
+      ]
+    },
+    "paper": {
+      "year": 2014,
+      "citation": "Buchheit M, Haddad HA, Simpson BM, Palazzi D, Bourdon PC, Salvo VD, et al. Monitoring Accelerations With GPS in Football: Time to Slow Down?. International Journal of Sports Physiology and Performance. 2014;9(3):442-445.",
+      "doi": "10.1123/ijspp.2013-0187",
+      "abstract": "This brief report examined GPS units and software versions from one manufacturer (GPSports, 15 Hz) in football. In Part 1, 50 units from three models were mounted together on a sled towed by one team-sport player through a standardized 30 min routine of jogging, fast running and sprints, repeated on two days. In Part 2, 53 training files from four professional football players were reprocessed with three software versions. Between-unit variation was large for acceleration and deceleration counts (coefficient of variation up to 56%) and small for peak speed (1%). Between-model differences were substantial for some measures. The second software update produced a large decrease in acceleration counts and a small decrease in deceleration counts, while distance in speed zones and peak speed were not substantially changed. The authors question the usefulness of acceleration-derived indices with the brand and models tested.",
+      "tldr": "Acceleration and deceleration counts from this GPS brand varied substantially between units and models, and one software update lowered them, so they should not be compared across devices or software updates without local checks. Peak speed was the most consistent measure in this study, though the data come from one brand in a report published in 2014.",
+      "methods": "Brief report with two parts. Part 1 mounted 50 GPSports 15 Hz units from three models together on a plastic sled towed by one team-sport player through a standardized 30 min routine, repeated on two days at different times. Part 2 reanalyzed 53 training files from four professional football players under three software versions. Agreement was summarized with coefficients of variation and standardized differences with 90% confidence limits. No criterion measure was used, so the design tests agreement between devices and versions, not validity.",
+      "findings": "Test conditions were consistent across days, with under 1% difference in total distance. Some measures differed substantially between the three models on both days. The abstract reports a standardized difference of 2.1 (90% CL 1.4 to 2.7) for accelerations above 4 m/s2, but the extracted text does not identify the model pair. Between-unit coefficient of variation ranged from 1% for peak speed to 56% for decelerations above 4 m/s2, and distance above 25 km/h had a coefficient of variation of 6%. Some units recorded 2 to 6 times more accelerations and decelerations than other units on the same sled. In Part 2, neither update substantially changed speed-zone distance or peak speed. The second update produced a large decrease in acceleration counts (standardized difference -1.24, 90% CL -1.32 to -1.15) and a small decrease in deceleration counts (-0.45, 90% CL -0.48 to -0.41). These values are taken from the abstract. The reference version for these comparisons is not stated in the extracted text.",
+      "limitations": "No criterion system was used, so the study shows that units disagree but cannot show which units, if any, are accurate. Part 1 used one player and a sled carrying 50 closely packed units, which may differ from a vest worn during training, so error size in routine use may differ. Part 2 used four players and specific GPSports software versions, so the size of the update effect does not transfer to other vendors or later versions. Figure 1 and Table 1 were not in the extracted text, so per-model values, per-measure coefficients of variation other than those quoted, and raw counts could not be verified. Only one brand was tested, and devices and processing have changed since 2014. The sex and health status of players are not stated. No conflict between the abstract and body text was found for the values reported here.",
+      "practicalImplications": "Treat acceleration and deceleration counts as unit-specific and version-specific. Where possible, keep the same unit with the same athlete, record device model, firmware and software version with every file, and do not compare acceleration counts across a software update unless historical files are reprocessed on the same version. Peak speed and distance above 25 km/h showed much lower between-unit variation, and the updates did not substantially affect peak speed or speed-zone distance, but their local error should still be checked before a change is treated as meaningful.",
+      "athleteDev": "Acceleration and deceleration counts from this brand should not be used alone to rank players or track training progress across different units or software versions, because between-unit variation was large and one software update lowered the counts (large decrease for accelerations, small for decelerations). Peak speed and distance above 25 km/h showed lower between-unit variation and are the more defensible measures for comparing high-speed demands, after local verification. The study cannot show whether current devices have the same error size.",
+      "rtp": "This study cannot inform return to sport decisions. It involved training session files and a sled tow, with no return-to-play context or injury outcome measures, and player health status is not stated. It cannot show how acceleration, deceleration or speed values relate to readiness, reinjury risk or tissue load after injury."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-3T2V2ATK-v9572",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2069",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-3T2V2ATK-v9572",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.498711Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/jsc.0000000000005693",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "3T2V2ATK",
+      "itemVersion": 9572,
+      "attachmentKey": "CBY2SGQS",
+      "pageCount": 8,
+      "title": "Field-Based Assessment of Running Biomechanics Using Global Positioning System/Inertial Measurement Unit: Establishing Construct Validity in Elite Athletes",
+      "doi": "10.1519/JSC.0000000000005693",
+      "year": 2026
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/weber-2026-field-based-assessment-of-running-biomechanics-using-global-positioning-system-inertial-me.md",
+      "paperBriefSha256": "60a73ac5eee34316fa6c4d8e81e77b73d8d79f84f4c5d5674cd139608c2fc4c5",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2026,
+      "citation": "Weber JA, Peeling P, Hart NH, Newton RU. Field-Based Assessment of Running Biomechanics Using Global Positioning System/Inertial Measurement Unit: Establishing Construct Validity in Elite Athletes. Journal of Strength & Conditioning Research. 2026.",
+      "doi": "10.1519/jsc.0000000000005693",
+      "abstract": "In 54 professional male Australian Football League players, the authors tested whether a lumbar GPS/IMU unit with commercial software gives repeatable running mechanics metrics during 40 m straight runs, and whether those metrics can predict GPS running speed. Reliability was assessed in 25 athletes across three sessions, and speed prediction used a multivariate adaptive regression splines model tested on held-out athletes.",
+      "tldr": "A lumbar GPS/IMU unit gave repeatable values for most of the running mechanics metrics tested in elite AFL players, once running speed was accounted for. Compare matched-speed runs or group trends, and treat an individual change as real only if it exceeds the reported minimal detectable change at that speed.",
+      "methods": "Observational repeated-measures study in two blocks. The reliability block used 25 athletes over three sessions 48 h apart. The validity block used 54 athletes with sessions every 2 to 3 weeks across one season. Data came from 40 m straight runs, using 10 Hz GPS and 100 Hz IMU sensors on the lumbar spine. Reliability was estimated with mixed-model ICC, SEM and MDC95. Five regression models predicting GPS speed from 11 IMU-derived variables were compared, with Step Length excluded because it uses GPS velocity. MARS was selected and validated over 100 random hold-outs of 10 athletes.",
+      "findings": "Velocity-adjusted ICCs ranged from 0.65 to 0.92, and 8 of 12 variables reached 0.75 or higher. Fvmax (0.92), Push_L (0.88) and Freq (0.88) were highest, while ECON (0.65) and P_Jerk (0.69) were lowest. MDC95 rose with speed for most variables but fell for GCT, FT and Fvmax. For speed prediction, MARS gave a held-out R2 of 0.925, RMSE of 0.196 m/s and ICC of 0.961, with Bland-Altman limits of agreement of −0.243 to +0.223 m/s. Vertical kinetic surrogates with step frequency had the largest relative importance (37.8%), but these are predictive associations and not causal effects.",
+      "limitations": "The sample was a single club of male elite AFL players, and no laboratory criterion validation was performed. Injury status was not reported, and sensitivity to post-injury change was not tested. Four variables had only moderate reliability, and the jerk metrics had MDC95 values large relative to between-athlete spread. Session-order drift was found in 5 of 12 variables. MDC95 at 8 m/s is extrapolated from sparse data. The first author holds a financial interest in SpeedSig, and the algorithm is commercially protected. The text names only GCT and FT as becoming more precise at higher speed, but Table 3 also shows MDC95 falling for Fvmax. Table 5 lists the test-set bias as +0.01, while the text reports −0.01. Several Table 1 units look inconsistent (for example FT, V_Jerk and Fvmax), so check the published version before using absolute thresholds.",
+      "practicalImplications": "Compare runs at matched speeds, or model speed, rather than comparing raw values from runs at different speeds. Judge changes in session means against the MDC95 at the relevant speed, for example about 15 ms for GCT at 7 m/s. The authors recommend pooling at least 3 sessions before judging individual change. Use jerk-based and moderate-reliability metrics for group description or ranking rather than single-athlete decisions.",
+      "athleteDev": "For professional AFL players, the study supports tracking repeatable running mechanics such as step frequency, Fvmax and GCT in straight 40 m runs, provided comparisons are made at matched speeds. The study does not show that changing any mechanic changes speed, so it does not support prescribing specific technical changes.",
+      "rtp": "This study cannot be used to guide return-to-run or sprint progression decisions. It did not report injury status, did not study a rehabilitation group, and did not test sensitivity to post-injury change. Any return-to-run use would be untested and should be paired with other evidence and local reliability checks."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-V5XYKUL2-v9561",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2067",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-V5XYKUL2-v9561",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.482336Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.4085/1062-6050-0013.20",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "V5XYKUL2",
+      "itemVersion": 9561,
+      "attachmentKey": "AAQZE8U2",
+      "pageCount": 8,
+      "title": "Asymmetry Thresholds for Common Screening Tests and Their Effects on Jump Performance in Professional Soccer Players",
+      "doi": "10.4085/1062-6050-0013.20",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/paul-j-read-2020-asymmetry-thresholds-for-common-screening-tests-and-their-effects-on-jump-performance-in-p.md",
+      "paperBriefSha256": "c13fe3493ac4f360633446d177a508927baccc495c18437a986741a9bb64c5d1",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Paul J. Read, Seán McAuliffe, Chris Bishop, Jon L. Oliver, Phil Graham-Smith, Mohammed Abdulaziz Farooq. Asymmetry Thresholds for Common Screening Tests and Their Effects on Jump Performance in Professional Soccer Players. Journal of Athletic Training. 2020.",
+      "doi": "10.4085/1062-6050-0013.20",
+      "abstract": "In 203 professional male soccer players screened during the preseason or early competition period, mean absolute between-limb asymmetry varied widely across range of motion, isokinetic strength, hip strength, Nordic curl and jump tests, with all-player means of about 4.9% to 14.5%. Quartile cut points differed by test, and the top quartile of an isokinetic hamstring and quadriceps asymmetry composite had lower single-leg countermovement jump height, while bilateral countermovement jump did not differ across quartiles.",
+      "tldr": "Asymmetry flags should be set per test and per metric rather than as one blanket percentage. In this cross-sectional sample, the most asymmetric knee-strength quartile jumped lower on the single-leg test, but the design cannot show that reducing asymmetry would improve jumping.",
+      "methods": "Cross-sectional, single time-point screening in the preseason or early competition period of 203 professional male soccer players (20 goalkeepers, 63 defenders, 80 midfielders, 40 forwards) from clubs in the Qatar Stars League, tested at Aspetar. Players were asymptomatic and had no severe injury (more than 28 days of time loss) in the prior 12 months. Between-limb asymmetry was measured on range-of-motion, isokinetic knee and hip strength, Nordic curl, and single-leg jump tests, and a bilateral countermovement jump was used as a performance outcome. Quartile cut points were derived per test, principal component analysis formed three composites, and ANOVAs compared jump performance across composite quartiles.",
+      "findings": "Mean absolute asymmetry ranged from 4.9% (passive knee extension) to 14.5% (10-second hop reactive strength index). Q4 boundaries ranged from about 6.2% to 21% depending on the test, and the single-leg jump cut point was 6.4% for peak force but 15.0% for height. Forwards had greater concentric quadriceps and eccentric hip abduction asymmetry than some other positions (P < .05). Bilateral countermovement jump did not differ across quartiles for any composite. In the isokinetic hamstring and quadriceps composite, the top quartile jumped lower on the single-leg countermovement jump (16.0 ± 2.8 cm versus 17.5 to 18.0 cm in Q1 to Q3). It also averaged lower on the 10-second hop (12.0 ± 2.7 cm versus 13.4 to 13.7 cm), although the table footnote marks only the difference from Q2 as significant. No jump differences were found for the range-of-motion or hip-strength composites. These are between-group associations in cross-sectional data.",
+      "limitations": "No injury outcomes were measured, so the cut points cannot be shown to predict injury or to need correction. The abstract gives a lower asymmetry range of 5.2% while the results and Table 1 give 4.9%. The conclusions say larger hamstring and quadriceps asymmetries did not appear to affect jumping, which contradicts the results and abstract. Forwards (n = 40) and goalkeepers (n = 20) were below the stated 43-per-position power target. Table 1 has apparent errors: the all-player adduction to abduction mean (10.1%) is below every position mean (12.5% to 16.5%), the all-player passive knee extension SD (2.1) is below every position SD (3.2 to 4.7), the all-player SLCMJ peak force SD (3.1) is smaller than the midfielder SD (8.2), and jump rows carry cm or N labels although values are percentages. The 10-second hop footnote says Q4 differed only from Q2, while the text says other quartiles. Exact P values, confidence intervals, composite quartile sizes and PCA loadings are not reported. A Bonferroni correction is described for the positional comparisons, but no multiple-comparison correction is stated for the quartile comparisons. The formula averaged all trials per side while strength used peak values, and only absolute asymmetry was examined. Generalisability is limited to healthy adult male professionals in one league, and sprint and change-of-direction tests were not included.",
+      "practicalImplications": "Set asymmetry thresholds separately for each test and metric, using values specific to your population, rather than one fixed percentage. When a knee-strength asymmetry composite is large, it may be worth reviewing single-leg jump height alongside strength results. Do not treat these quartile values as injury thresholds, since injury was not measured.",
+      "athleteDev": "Use test-specific quartile values to place a player within a squad distribution for each measure rather than applying one percentage to all tests. The lower single-leg jump height in the most asymmetric knee-strength quartile suggests reviewing jump output alongside strength asymmetry, but the design cannot show that correcting asymmetry would raise jump height.",
+      "rtp": "This study cannot inform return-to-sport decisions. It excluded players with recent severe injury and measured no post-injury or return-to-play outcomes, so its cut points should not be used as return-to-play criteria."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study"
+    }
+  }
+}

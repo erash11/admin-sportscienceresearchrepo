@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-RQKFVPHB-v5902",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2045",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-RQKFVPHB-v5902",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.303489Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.4085/1062-6050-47.4.08",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "RQKFVPHB",
+      "itemVersion": 5902,
+      "attachmentKey": "39A9AMD7",
+      "pageCount": 4,
+      "title": "The Inter-Association Task Force for Preventing Sudden Death in Collegiate Conditioning Sessions: Best Practices Recommendations",
+      "doi": "10.4085/1062-6050-47.4.08",
+      "year": 2012
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/casa-2012-the-inter-association-task-force-for-preventing-sudden-death-in-collegiate-conditioning-se.md",
+      "paperBriefSha256": "2492bef066229bbdd3d70fc9debe5ebcc0a9c0bdbf48204d2de27280fcf6cba1",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3
+      ]
+    },
+    "paper": {
+      "year": 2012,
+      "citation": "Casa DJ, Anderson SA, Baker L, Bennett S, Bergeron MF, Connolly D, et al. The Inter-Association Task Force for Preventing Sudden Death in Collegiate Conditioning Sessions: Best Practices Recommendations. Journal of Athletic Training. 2012;47(4):477-480.",
+      "doi": "10.4085/1062-6050-47.4.08",
+      "abstract": "This consensus statement from the Inter-Association Task Force sets out best practice recommendations for preventing sudden death in collegiate conditioning sessions. The recommendations came from an interdisciplinary meeting and a writing group, and nine organizations endorsed them.",
+      "tldr": "Transitional periods need a written, progressive plan, a starting work-to-rest ratio and qualified supervision with medical coverage. These recommendations are consensus guidance, not tested outcomes.",
+      "methods": "A January 2012 interdisciplinary meeting in Colorado Springs gathered input on sudden death in collegiate conditioning sessions. A writing group then drafted recommendations, which were endorsed by nine named organizations. The text describes no systematic literature search or evidence grading.",
+      "findings": "The statement reports 21 NCAA football player deaths during conditioning workouts since 2000, with the three most common causes listed in order. It reports that 11 of the 21 deaths occurred on day 1 or day 2 of workouts. It sets out recommendations on progressive transitional periods, a starting 1:4 work-to-rest ratio, athletic trainer or physician presence for high-risk sessions, and emergency preparedness. No outcome data are presented to test these recommendations.",
+      "limitations": "The recommendations were drafted by a writing group from meeting discussions, with no described evidence search or grading. The death figures come from NCAA football only. The statement presents no evaluation of whether following the recommendations reduces deaths or injuries.",
+      "practicalImplications": "Programs can use the recommendations to write transitional plans, set staffing for high-risk sessions and review emergency action plans. Staff should treat the specific numbers as starting points to adjust to the athlete and environment.",
+      "athleteDev": "Performance Application: Introduce new or intense conditioning gradually, with a written progressive plan over the transitional period. Use a starting 1:4 work-to-rest ratio for intense serial work and adjust for intensity, heat and individual readiness. Individualize programs for athletes who are behind their teammates.",
+      "rtp": "Return to Sport Application: The statement says a return after injury counts as a transitional period, which needs a written progressive program. That program is approved by a credentialed S&CC and developed cooperatively with medical staff (athletic trainer, team physician, or both). It does not provide return-to-play criteria, clearance standards or timelines for competition, so it cannot be used to decide when an athlete is ready to compete."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Coaching",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate"
+      ],
+      "studyDesign": "Consensus / Position Statement"
+    }
+  }
+}

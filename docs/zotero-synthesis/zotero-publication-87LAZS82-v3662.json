@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-87LAZS82-v3662",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2058",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-87LAZS82-v3662",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.390696Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3389/fpubh.2025.1614164",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "87LAZS82",
+      "itemVersion": 3662,
+      "attachmentKey": "S3RNZJ5B",
+      "pageCount": 15,
+      "title": "A systematic review of cheerleading injuries: epidemiological characteristics, biomechanical mechanisms, and prevention strategies",
+      "doi": "10.3389/fpubh.2025.1614164",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/deng-2025-a-systematic-review-of-cheerleading-injuries-epidemiological-characteristics-biomechanical.md",
+      "paperBriefSha256": "962af6c5526d925f0bfb0251c1ab6b806ad312c460bbf8151036cfae1675f79e",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        8,
+        9,
+        10,
+        13,
+        14
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Deng C, Yu Q. A systematic review of cheerleading injuries: epidemiological characteristics, biomechanical mechanisms, and prevention strategies. Frontiers in Public Health. 2025;13:1614164.",
+      "doi": "10.3389/fpubh.2025.1614164",
+      "abstract": "This systematic review of 27 SCI/SSCI articles (Web of Science, 1991 to April 2025) summarizes cheerleading injury epidemiology, biomechanical mechanisms and prevention strategies. Most evidence comes from United States and Canadian surveillance databases.",
+      "tldr": "Cheerleading injuries are concentrated in stunts, with severe head and neck injuries linked to tosses, pyramids and hard surfaces. Surface choice, spotting, coach certification and rule changes are the prevention levers the review emphasizes most, though most effects come from observational or uncontrolled data.",
+      "methods": "PRISMA-guided search of Web of Science for cheerleading injury studies. Two reviewers extracted data, and studies were rated with a modified PEDro scale. Findings were synthesized narratively by theme.",
+      "findings": "In US NEISS data from 2010 to 2019, emergency visits fell 15% while the annual incidence of concussions/closed head injuries rose 44%. Among CHIRPP pediatric injuries, moderate-to-severe injuries were 46.5% in 5 to 11 year olds versus 28.2% in 12 to 19 year olds. After the 2006 to 2007 basket toss rule change, the catastrophic basket toss injury rate dropped from 1.55 to 0.40 per million in an uncontrolled comparison.",
+      "limitations": "The review reports no pooled effect sizes and relies heavily on US and Canadian surveillance data. The rule-change evidence is uncontrolled, and the Kohonen model's accuracy is not reported with confidence intervals or external validation. The abstract and results describe the 15% decline differently.",
+      "practicalImplications": "Programs can prioritize hard-surface restrictions, spring floors and crash pads, spotter coverage for high-risk stunts, and coach safety certification. Monitoring tools such as real-time action warnings are not yet proven for routine use.",
+      "athleteDev": "For coaches designing stunt progressions, the evidence supports matching stunt difficulty to age and skill, limiting high-risk stunts on hard surfaces, and training hamstring and shoulder strength, balance and landing control. The eccentric hamstring data come from one 12-week program in 43 professional cheerleaders, and the review describes no control group for it, so treat it as preliminary.",
+      "rtp": "This review cannot be used to set return-to-play timelines, clearance criteria or re-entry progressions, and it gives no return-to-play criteria. Its recovery data are limited, such as a single case report of a 16-year-old whose chronic proximal hamstring avulsion pain resolved 3 months after endoscopic repair, and a 12-week program in which hamstring injury-related pain fell."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Coaching",
+        "Sports Medicine"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Youth / Adolescent",
+        "Collegiate",
+        "Professional / Elite",
+        "Female Athletes",
+        "Male Athletes"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

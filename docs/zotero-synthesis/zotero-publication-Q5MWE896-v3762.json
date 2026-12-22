@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-Q5MWE896-v3762",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2056",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-Q5MWE896-v3762",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.514156Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/jsc.0000000000002208",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "Q5MWE896",
+      "itemVersion": 3762,
+      "attachmentKey": "G7I2QHJK",
+      "pageCount": 13,
+      "title": "Using Microsensor Technology to Quantify Match Demands in Collegiate Women's Volleyball",
+      "doi": "10.1519/JSC.0000000000002208",
+      "year": 2017
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/vlantes-2017-using-microsensor-technology-to-quantify-match-demands-in-collegiate-women-s-volleyball.md",
+      "paperBriefSha256": "0c02fb1aec9f08bc7b4ed3121ecf5f8039cb90fe06179385b8dfb6e1fa340dad",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        10,
+        11,
+        12
+      ]
+    },
+    "paper": {
+      "year": 2017,
+      "citation": "Vlantes TG, Readdy T. Using Microsensor Technology to Quantify Match Demands in Collegiate Women's Volleyball. Journal of Strength and Conditioning Research. 2017;31(12):3266-3278.",
+      "doi": "10.1519/jsc.0000000000002208",
+      "abstract": "Eleven NCAA Division I women's volleyball players wore Catapult Optimeye S5 microsensors during 15 matches in the 2016 season, with session RPE collected 20 minutes after each match. Setters had the highest player load and jump counts, defensive specialists had the highest session RPE, and middle blockers had the highest intensity metrics. Player load and jumps rose with longer matches.",
+      "tldr": "Match loads differ by position in collegiate volleyball, so training and substitution plans should not use one team-wide load target. Jump counts alone capture only part of the workload.",
+      "methods": "Eleven female NCAA Division I players wore microsensors during 15 matches. Data were summarized by position and set, compared with MANOVA and Cohen's d, and correlated with session RPE.",
+      "findings": "Setters had the highest player load and jumps, and defensive specialists had the highest session RPE (886 ± 384.6 AU). Team player load was 334, 446 and 484 AU in 3-, 4- and 5-set matches, 33.5% and 44.9% higher than in 3-set matches (the paper's figures differ: 25.1% and 31.0%). Session RPE had a very large correlation with player load (r = 0.73).",
+      "limitations": "Only one setter and eleven players were monitored, and the authors note that the small sample limits generalization; nutrition and hydration status were not verified. The paper's percentage differences by match length do not match its raw values when 3-set matches are the baseline, and the setter's overall session RPE (685 AU) equals the 3-set value despite higher 4-set (753) and 5-set (948) values.",
+      "practicalImplications": "Load plans should account for position and match length, not only team totals. Jump counts alone understate total workload because most player load came from the other axes.",
+      "athleteDev": "The position-level profiles can guide position-specific conditioning, such as repeated high-intensity work for middle blockers and endurance for setters in 5-1 systems. The data come from one team and one season, so they should be treated as a starting profile.",
+      "rtp": "The authors suggest that relying only on jump counts during return-to-play progression may miss load from other axes, particularly for outside hitters and defensive specialists. The study did not test any return-to-play protocol or assess injured or rehabilitating players, so this suggestion is untested."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Volleyball"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Healthy Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

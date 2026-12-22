@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-2HCVRIZF-v7110",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2050",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-2HCVRIZF-v7110",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.448011Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/jsc.0000000000004208",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "2HCVRIZF",
+      "itemVersion": 7110,
+      "attachmentKey": "U23PW8MZ",
+      "pageCount": 7,
+      "title": "Impaired Stretch-Shortening Cycle Function Persists Despite Improvements in Reactive Strength After Anterior Cruciate Ligament Reconstruction",
+      "doi": "10.1519/JSC.0000000000004208",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/read-2022-impaired-stretch-shortening-cycle-function-persists-despite-improvements-in-reactive-stren.md",
+      "paperBriefSha256": "7672c98951553076aadc931b439e3a3de67bd6463a28cf6f44ec974f1c884368",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Read PJ, Pedley JS, Eirug I, Sideris V, Oliver JL. Impaired Stretch-Shortening Cycle Function Persists Despite Improvements in Reactive Strength After Anterior Cruciate Ligament Reconstruction. Journal of Strength & Conditioning Research. 2022;36(5):1238-1244.",
+      "doi": "10.1519/jsc.0000000000004208",
+      "abstract": "This study compared single-leg drop jump performance and force-time characteristics in 26 male soccer players about 32 weeks after ACL reconstruction with 25 matched noninjured controls, and retested the ACL group about 10 weeks later. The involved limb had lower jump height, lower reactive strength index (RSI) and less spring-like force-time behaviour than the uninvolved limb and controls. RSI rose significantly on the involved limb, while the paper reports no significant change in stretch-shortening cycle (SSC) function.",
+      "tldr": "After ACL reconstruction, a rising RSI on a single-leg drop jump did not come with clear recovery of force-time mechanics in this small study of male soccer players. Read contact time, the timing of the landing force peak and the shape of the force-time curve alongside RSI rather than relying on RSI alone.",
+      "methods": "Repeated-measures comparison of 26 male soccer players after ACL reconstruction, tested at 32 ± 7 and 42 ± 11 weeks after surgery, against 25 matched controls tested once in preseason. Players performed three single-leg drop jumps from a 15 cm box onto a 1,000 Hz force plate, and the trial with the highest RSI was analysed; SSC category was assigned from an impact peak criterion and a spring-like correlation criterion.",
+      "findings": "At initial assessment, the involved limb had lower jump height (0.13 m vs 0.16 m uninvolved and 0.17 m control), lower RSI (0.34 vs 0.44 and 0.57) and a less spring-like correlation (-0.86 vs -0.93 and -0.96), with moderate to large effects. Between tests, only involved-limb RSI changed significantly (0.34 to 0.37, t(25) = -2.062, p < 0.05, d = 0.49, 95% CI -0.06 to 1.04). Good SSC function on the involved limb rose from 30.8% to 50%, but no test statistic is shown for this change, and 50% of involved limbs remained poor or moderate against 14% of control limbs.",
+      "limitations": "The design is observational, no reinjury, return-to-play or match outcome was measured, rehabilitation content between tests is not described, and no strength or muscle activation data are reported. The analysis treats 102 limbs as independent although they come from 51 players (two limbs each), which may distort p values. The abstract reports no change in poor or moderate SSC proportions although the results show 69.2% falling to 50% with no test shown, the RSI change is called moderate although d = 0.49 is in the paper's own small band with a CI that includes zero, the chi-squared values (93.860 and 156.000) cannot be reproduced from the reported counts, and control limb agreement is 92.3% in the text but 92% in the Figure 3 caption (92.3% is not possible with 25 controls).",
+      "practicalImplications": "Review RSI together with contact time, the timing of peak landing force and the spring-like shape of the force-time curve rather than as a standalone measure. Where available, use a preinjury or noninjured reference, because the uninvolved limb was also worse than controls on RSI, contact time and peak landing force. Check the SSC cut-offs (first 20% of contact and a correlation below -0.80) on local data before applying them, since the involved limb's mean values sit close to them.",
+      "athleteDev": "For athletes rebuilding reactive strength, this study supports tracking drop jump RSI alongside contact time and the timing of the landing force peak. The study did not test a training intervention, so it cannot say which exercises best restore the force-time profile.",
+      "rtp": "A single RSI value from a 15 cm single-leg drop jump should not be taken alone as evidence that rebound mechanics have recovered, because involved limbs still showed a less spring-like force-time pattern and half were classed poor or moderate at follow-up. The study cannot be used to set return-to-play thresholds or to predict reinjury, since no return-to-play or reinjury outcome was measured and the SSC cut-offs were not validated for that purpose."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Cohort Study"
+    }
+  }
+}

@@ -48309,6 +48309,617 @@
       "sourceVerification": "Verified local PDF",
       "reviewStatus": "Full-text screened and published",
       "taxonomySource": "full-text-screening"
+    },
+    {
+      "id": "2045",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Coaching",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate"
+      ],
+      "studyDesign": "Consensus / Position Statement",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2046",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Consensus / Position Statement",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2047",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Cohort Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2048",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Case-control Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2049",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Athletic Training",
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Narrative Review",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2050",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Cohort Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2051",
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Youth / Adolescent",
+        "Female Athletes",
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cohort Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2052",
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Other",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2053",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Rugby",
+        "American Football"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite",
+        "Collegiate"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2054",
+      "domains": [
+        "Training & Performance",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2055",
+      "domains": [
+        "Training & Performance",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Volleyball"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Female Athletes",
+        "Youth / Adolescent",
+        "Collegiate",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2056",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Volleyball"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Healthy Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Other",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2057",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Coaching",
+        "Rehabilitation"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes"
+      ],
+      "studyDesign": "Other",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2058",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Coaching",
+        "Sports Medicine"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Youth / Adolescent",
+        "Collegiate",
+        "Professional / Elite",
+        "Female Athletes",
+        "Male Athletes"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2059",
+      "domains": [
+        "Nutrition & Hydration",
+        "Recovery & Readiness",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Athletic Training",
+        "Performance"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Cross-sectional Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2060",
+      "domains": [
+        "Nutrition & Hydration",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Performance",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Cross-sectional Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2061",
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Gymnastics"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2062",
+      "domains": [
+        "Training & Performance",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Golf"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Narrative Review",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2063",
+      "domains": [
+        "Monitoring & Technology",
+        "Recovery & Readiness",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Athletic Training",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Collegiate",
+        "Adult / Recreational",
+        "Male Athletes"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2064",
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2065",
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Performance",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cohort Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2066",
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2067",
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Performance",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Male Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cross-sectional Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2068",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2069",
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Research & Analytics",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Methodological / Validation Study",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
     }
   ]
 }

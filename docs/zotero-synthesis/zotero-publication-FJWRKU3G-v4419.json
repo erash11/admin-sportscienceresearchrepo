@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-FJWRKU3G-v4419",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2053",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-FJWRKU3G-v4419",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.365359Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3390/jfmk6010008",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "FJWRKU3G",
+      "itemVersion": 4419,
+      "attachmentKey": "DT6Z4E4A",
+      "pageCount": 15,
+      "title": "A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?",
+      "doi": "10.3390/jfmk6010008",
+      "year": 2021
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/daly-2021-a-systematic-review-of-strength-and-conditioning-protocols-for-improving-neck-strength-and.md",
+      "paperBriefSha256": "e0a9980862914ef40288d117411d713fdd62be1a5ec8005436fee74a6c688af4",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        5,
+        7,
+        10,
+        11,
+        12
+      ]
+    },
+    "paper": {
+      "year": 2021,
+      "citation": "Daly E, Pearce AJ, Ryan L. A Systematic Review of Strength and Conditioning Protocols for Improving Neck Strength and Reducing Concussion Incidence and Impact Injury Risk in Collision Sports; Is There Evidence?. Journal of Functional Morphology and Kinesiology. 2021;6(1):8.",
+      "doi": "10.3390/jfmk6010008",
+      "abstract": "A systematic review of three studies (rugby union and American football, all male adults) examined whether neck strength training improves neck strength and reduces concussion or cervical spine injury. Geary et al. and Versteegh et al. reported strength gains in intervention groups, while Naish et al.'s 5-week strength gains were not significant. The paper's abstract states none reported an effect on cervical spine injury, but Naish et al. reported a significant drop in match cervical spine injuries in an uncontrolled season comparison. The review concludes evidence is lacking.",
+      "tldr": "Neck strength gains appear in small adult male studies, but no included study shows fewer concussions. One uncontrolled season comparison showed fewer match cervical injuries, which cannot be credited to the program, so do not present neck training as concussion prevention.",
+      "methods": "Searches of four databases identified 2,462 articles, of which three met criteria. Studies were assessed with the Quality Criteria Checklist for RCTs and Cohort Studies, all rated neutral. A qualitative synthesis was done because a meta-analysis was not feasible.",
+      "findings": "Geary et al. reported isometric strength gains in a professional intervention group, with no significant improvement in the semi-professional control group. Naish et al. reported fewer in-match cervical injuries across seasons in an uncontrolled comparison, and non-significant 5-week strength gains. In Versteegh et al., the composite strength difference between groups was 20 N (95% CI -8 to 48), which includes zero, while axial rotation favoured the intervention by 46 N (95% CI 9 to 83).",
+      "limitations": "Samples are small and all male. Designs include a retrospective season comparison, a group mismatch by playing level, and a pilot with unblinded testing. Reported group sizes for Versteegh et al. conflict between the table and the text.",
+      "practicalImplications": "Neck strength work can be included for strength development, but the review does not support claims about concussion or cervical injury reduction. Coaches should not treat the injury counts reported here as evidence of benefit.",
+      "athleteDev": "Geary et al. (professional rugby union, 5 weeks) and Versteegh et al. (college American football, 7 weeks) reported neck strength gains in intervention groups. Naish et al.'s 5-week strength gains in professional rugby were not significant. Program design should follow the strength outcomes reported, not injury claims.",
+      "rtp": "This review cannot be used to make return to sport decisions, to judge readiness after concussion, or to clear athletes for contact. It addresses injury prevention in adult male athletes only, and no included study measured return to sport."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Rugby",
+        "American Football"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite",
+        "Collegiate"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

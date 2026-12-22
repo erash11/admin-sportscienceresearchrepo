@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-C5GRH7FE-v3854",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2047",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-C5GRH7FE-v3854",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.330160Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1177/23259671231157386",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "C5GRH7FE",
+      "itemVersion": 3854,
+      "attachmentKey": "VL6LG6BK",
+      "pageCount": 8,
+      "title": "Effect of Quadriceps and Hamstring Strength Relative to Body Weight on Risk of a Second ACL Injury: A Cohort Study of 835 Patients Who Returned to Sport After ACL Reconstruction",
+      "doi": "10.1177/23259671231157386",
+      "year": 2023
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/simonson-2023-effect-of-quadriceps-and-hamstring-strength-relative-to-body-weight-on-risk-of-a-second-ac.md",
+      "paperBriefSha256": "81d9e722a9674652852d92f12bfeb07237d725c187e6d577d116eac785ad367f",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4,
+        6
+      ]
+    },
+    "paper": {
+      "year": 2023,
+      "citation": "Simonson R, Piussi R, Högberg J, Senorski C, Thomee R, Samuelsson K, et al. Effect of Quadriceps and Hamstring Strength Relative to Body Weight on Risk of a Second ACL Injury: A Cohort Study of 835 Patients Who Returned to Sport After ACL Reconstruction. Orthopaedic Journal of Sports Medicine. 2023;11:232596712311573.",
+      "doi": "10.1177/23259671231157386",
+      "abstract": "In 835 patients aged 15 to 50 years (46% women) who returned to sport after primary ACL reconstruction, greater relative quadriceps strength on the reconstructed side at return to sport was associated with a higher risk of second ACL injury within 2 years (adjusted RR 1.69, 95% CI 1.05 to 2.74). The association was not statistically significant when symmetrical quadriceps strength (limb symmetry index 90% or more) was considered, and hamstring strength showed no significant effect.",
+      "tldr": "Higher relative quadriceps strength on the reconstructed leg at return to sport was linked to more second ACL injuries in the adjusted model, but the association was not statistically significant when limb symmetry was considered. Strength should be read alongside limb symmetry, not as a stand-alone clearance threshold.",
+      "methods": "Prospective cohort using the Project ACL registry in Gothenburg. Isokinetic quadriceps and hamstring torque at 90 deg/s was normalized to body weight and taken from the test closest to return to sport. Second ACL injury (graft rupture or contralateral) was followed for up to 2 years. Generalized linear models with a binomial distribution and log link were used, with univariable and adjusted analyses (sex, age, time to return to sport, preinjury Tegner score).",
+      "findings": "The adjusted relative risk was 1.69 per 1 Nm/kg increase in injured-side quadriceps strength (95% CI 1.05 to 2.74; P = .032); the unadjusted estimate was not significant (RR 1.43, 95% CI 0.93 to 2.21; P = .11). Uninjured-side quadriceps and hamstring strength on either side showed no significant effect, and with limb symmetry index of 90% or more the quadriceps association was not significant (RR 1.33, 95% CI 0.69 to 2.56). Of 69 second ACL injuries (8.3% of the cohort), 53 (77%) occurred in the first year after return to sport.",
+      "limitations": "Observational design, so no causal inference. Self-reported Tegner score does not capture exposure. Variable time between strength testing and return to sport. Exclusion of many eligible patients. Only 22 contralateral injuries, too few for multivariable analysis of that outcome. The main article does not report the size of the symmetry analysis group, and its interval is wide (0.69 to 2.56).",
+      "practicalImplications": "Relative strength should not be interpreted as protective on its own. Limb symmetry and absolute strength should both be reviewed before return to sport, and this study does not support a strength cut-off for clearance.",
+      "athleteDev": "Encouraging strength gains as part of recovering symmetrical function is advised, but this study does not show that higher relative strength protects against reinjury. In the overall model, higher relative quadriceps strength tracked with more second ACL injuries, so this study does not identify a training target.",
+      "rtp": "This study cannot be used to set a return-to-sport strength threshold or clearance criterion. It shows an association within a registry cohort that was not statistically significant when limb symmetry was considered, so it should inform clinical judgment alongside other measures."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Cohort Study"
+    }
+  }
+}

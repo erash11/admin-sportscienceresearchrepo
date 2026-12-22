@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-6ARAVVBA-v7101",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2051",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-6ARAVVBA-v7101",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.456196Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3390/s20216297",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "6ARAVVBA",
+      "itemVersion": 7101,
+      "attachmentKey": "YKL8XPXW",
+      "pageCount": 13,
+      "title": "Dual-Task Gait Stability after Concussion and Subsequent Injury: An Exploratory Investigation",
+      "doi": "10.3390/s20216297",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/howell-2020-dual-task-gait-stability-after-concussion-and-subsequent-injury-an-exploratory-investigati.md",
+      "paperBriefSha256": "1f39efdd5998425760f5328e36b524126da42301e82431117c5559f361b733bd",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Howell DR, Bonnette S, Diekfuss JA, Grooms DR, Myer GD, Wilson JC, et al. Dual-Task Gait Stability after Concussion and Subsequent Injury: An Exploratory Investigation. Sensors. 2020;20(21):6297.",
+      "doi": "10.3390/s20216297",
+      "abstract": "Prospective cohort of 47 youth athletes: concussion with a later sport injury (n = 8), concussion without a later injury (n = 24), and uninjured controls (n = 15). Dual-task gait and cross-recurrence quantification (CRQA) measures were taken after return-to-play clearance in the concussion groups and at an injury prevention evaluation in controls, then related to self-reported injury over the following year.",
+      "tldr": "Compared with uninjured controls, youth athletes who were injured in the year after a concussion walked more slowly with a mental task and showed some foot-coupling gait differences soon after clearance; walking speed did not differ significantly from concussed athletes who stayed injury-free. This small exploratory study cannot be used to screen injury risk or make return-to-play decisions, so treat it as a hypothesis for future work.",
+      "methods": "Dual-task gait (walking while doing a mental task) was recorded with inertial sensors on the lumbar spine and both feet, on average 12 days (SD 9) after clearance. Groups were compared with ANOVA, and univariable Cox models related each gait measure to time to injury over one year. The models did not adjust for covariates, and no power analysis was done.",
+      "findings": "Injured concussion participants walked more slowly than uninjured controls (0.76 vs 0.95 m/s, mean difference 0.19 m/s, 95% CI 0.07 to 0.32), but not significantly differently from concussed participants without a later injury (0.84 m/s), and had higher diagonal line length (0.67 vs 0.58) and trapping time (5.3 vs 3.8, units not stated) than controls, while percent determinism and laminarity were higher than controls in both concussion groups. In univariable models, diagonal line length (HR 1.95, 95% CI 1.05 to 3.60) and trapping time (HR 1.66, 95% CI 1.09 to 2.52) were associated with shorter time to injury, and faster walking was associated with lower hazard (HR 0.01, 95% CI 0.00 to 0.51). Symptom scores at the gait assessment, tandem gait time and cognitive accuracy did not differ significantly between groups, although initial symptom severity was higher in both concussion groups than in controls.",
+      "limitations": "There were only 8 injured participants, and only 48 of 111 enrolled returned the follow-up questionnaire. Injury history was self-recalled over a year, and the models were unadjusted for prior concussions, which differed between the concussion groups and controls. The abstract gives a control walking speed of 0.65 m/s, which conflicts with Table 3 (0.95 m/s). Table 1 prints female counts of 13 of 24 as 46% and 7 of 15 as 53%, which do not match (54% and 47%), and the follow-up rate is printed as 45% although 48/111 is 43%. CRQA group values appear only in the abstract and a figure, and the paper does not say which participants entered the Cox models. Concussion participants came from one specialty clinic (controls from an injury prevention center), and funding was industry-linked. No prediction, cut-off or validation analysis was reported.",
+      "practicalImplications": "Dual-task gait speed can be captured with wearable sensors and could be tracked alongside standard clearance measures for research or monitoring. Do not use these results to set injury-risk thresholds or to gate return to play. The CRQA metrics needed a specialised processing pipeline, and the study gives no normal values or cut-offs for them.",
+      "athleteDev": "This study tested no training or performance intervention and did not measure performance outcomes. Its gait measures were linked to later injury, not to athletic performance, so it gives no basis for training prescription.",
+      "rtp": "Gait was tested about 12 days after clearance, so the findings apply only to post-clearance gait. They are associations from a small exploratory study and cannot be used to clear, delay or predict return to sport for an individual athlete, or to replace the medical team's decision."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Youth / Adolescent",
+        "Female Athletes",
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cohort Study"
+    }
+  }
+}

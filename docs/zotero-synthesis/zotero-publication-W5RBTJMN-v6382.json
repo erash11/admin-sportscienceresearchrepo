@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-W5RBTJMN-v6382",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2065",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-W5RBTJMN-v6382",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.464079Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1038/s41598-026-63569-x",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "W5RBTJMN",
+      "itemVersion": 6382,
+      "attachmentKey": "CZ923WTC",
+      "pageCount": 24,
+      "title": "Group normative data and arbitrary asymmetry thresholds fail to represent individual players in weekly hip strength monitoring",
+      "doi": "10.1038/s41598-026-63569-x",
+      "year": 2026
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/callaway-2026-group-normative-data-and-arbitrary-asymmetry-thresholds-fail-to-represent-individual-playe.md",
+      "paperBriefSha256": "ccd76c90acc7bbb59d1e151e49dab72cf886a37d908fe9b79ad8ab5ee62dfde4",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        24
+      ]
+    },
+    "paper": {
+      "year": 2026,
+      "citation": "Callaway AJ, Dunne C, Williams J. Group normative data and arbitrary asymmetry thresholds fail to represent individual players in weekly hip strength monitoring. Scientific Reports. 2026.",
+      "doi": "10.1038/s41598-026-63569-x",
+      "abstract": "This prospective observational cohort followed 17 male first-team players from one English Premier League club through 35 weeks of isometric hip adduction and abduction testing. It compared three reference strategies for flagging change, quantified how much variance lies between players, and checked how often standard asymmetry thresholds were exceeded in players who stayed free of hip and groin injury.",
+      "tldr": "Hip strength varied far more between players than within them, so a player's own history may be a better reference than squad norms. In players without hip or groin injury, a fixed 10% interlimb cut-off flagged about a third of sessions, and the three reference strategies agreed only half the time.",
+      "methods": "Seventeen male Premier League players were tested weekly for 35 weeks on a fixed-frame dynamometer (Kangatech KT360), with one maximal contraction per direction and both limbs tested together. Linear mixed-effects models estimated trends and variance partitions, and the study compared a pre-season baseline, the contralateral limb and a four-session rolling average as reference strategies, each with a 10% flag rule. The design is observational, with no intervention or separate comparator group.",
+      "findings": "Normalised adduction rose by about 0.026 to 0.028 N/kg per week in both limbs, while normalised abduction did not change significantly. Between-player variance made up 64% to 78% of total variance for normalised strength and 28% to 42% for the ratios. In players free of hip and groin injury, 37.0% of Add D:ND sessions exceeded 10% asymmetry, about 80% of ipsilateral Add:Abd sessions exceeded 10%, and the three reference strategies agreed in 50.0% of 334 player-weeks (kappa 0.18 to 0.31).",
+      "limitations": "No player had a hip or groin injury during monitoring, so the study cannot show whether any reference strategy or threshold detects pre-injury change, and it covers one club with uneven positions and no training load data. The accepted manuscript has internal inconsistencies: the 589 player-week total does not match the other volume figures, and the Discussion's between-to-within variance ratios for normalised strength (1.6 to 1.7) conflict with Table 3 (1.8 to 3.6), so these figures should be treated as unverified. About 28.5% of observations were missing, mainly due to non-hip injuries, illness and international duty, and the paper assumes these were missing at random.",
+      "practicalImplications": "Judge an individual's hip strength against that player's own recent or baseline values, using a measurement-error floor (about 10% for Add D:ND on this protocol) rather than a universal cut-off. In this flexed, fixed-frame test position, ipsilateral Add:Abd ratios in healthy players commonly sit well away from 1.0, so judge them against position- and device-specific ranges rather than a 10% rule. Because the three reference strategies disagreed often, reviewing more than one of them is reasonable.",
+      "athleteDev": "The study supports tracking each player's own strength trajectory, since players changed at different rates and the group mean for Add ND rose about 17% (301 N to 352 N) from week 3 to week 34. It does not show that these trends improve performance, or that changes in the monitored values cause gains in match performance.",
+      "rtp": "This study cannot be used to set return-to-play criteria, judge readiness after a hip or groin injury, or estimate injury risk, because no player had a hip or groin injury and no outcomes were linked to injury. The norms, ratio ranges and smallest worthwhile change values (10.3 to 13.0 N) apply to this fixed-frame protocol and should not be transferred to other devices or test positions."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Performance",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Soccer"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Professional / Elite",
+        "Healthy Athletes"
+      ],
+      "studyDesign": "Cohort Study"
+    }
+  }
+}

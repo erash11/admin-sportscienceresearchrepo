@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-V2ICADSM-v4425",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2063",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-V2ICADSM-v4425",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.429539Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.3390/jfmk10020230",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "V2ICADSM",
+      "itemVersion": 4425,
+      "attachmentKey": "T2X4BDLX",
+      "pageCount": 20,
+      "title": "Using Force Plates to Monitor the Recovery of Vertical Jump Performance After Strenuous Exercise: A Systematic Review and Meta-Analysis",
+      "doi": "10.3390/jfmk10020230",
+      "year": 2025
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/williams-2025-using-force-plates-to-monitor-the-recovery-of-vertical-jump-performance-after-strenuous-ex.md",
+      "paperBriefSha256": "f79af1f3a594dbc2488830168c390d2fd5a3efd8da8f435bfc25a38b20725eb8",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        6,
+        9,
+        10,
+        11,
+        15
+      ]
+    },
+    "paper": {
+      "year": 2025,
+      "citation": "Williams C, Sullivan K, Kim C, Winchester LJ, Fedewa MV. Using Force Plates to Monitor the Recovery of Vertical Jump Performance After Strenuous Exercise: A Systematic Review and Meta-Analysis. Journal of Functional Morphology and Kinesiology. 2025;10(2):230.",
+      "doi": "10.3390/jfmk10020230",
+      "abstract": "A systematic review and three-level random-effects meta-analysis of 22 studies (296 participants, 184 effects) examined force plate vertical jump performance after an acute strenuous exercise bout. Performance decreased overall, was reduced on Days 1 and 2, and was not significantly different from baseline by Day 3. Peak Height showed a larger decrease than Peak Power, and the athlete and non-athlete comparison was not significant. Most participants were men.",
+      "tldr": "Force plate jump performance declines on Days 1 and 2 after strenuous exercise and is not significantly different from baseline by Day 3. Use this as a group-level retest timing guide, not as a standalone clearance test.",
+      "methods": "Three databases were searched for studies published before 8 November 2023. Eligible studies were adult, English-language, peer-reviewed, and measured force plate vertical jump over consecutive days without recovery aids. Effects were pooled as standardized mean differences using a three-level random-effects model, with moderator meta-regression, Egger's test, sensitivity analysis, and fail-safe N. Study quality was rated with the NIH before-after tool.",
+      "findings": "Vertical jump performance decreased after acute strenuous exercise (ES = −0.2639). Day 1 (ES = −0.4186) and Day 2 (ES = −0.1974) were reduced, and Day 3 onward was not significantly different from baseline. Peak Height showed a larger decrease than Peak Power, and athletes and non-athletes did not differ significantly. The Sex × Primary Outcome interaction was significant but rests on very few female participants.",
+      "limitations": "Very few participants were female, with only one female-only study, and athlete status was defined inconsistently across studies. The funnel plot was asymmetrical, although removing 26 potential outliers left a slightly smaller but still significant effect (ES = −0.1930). The paper rates all studies as high quality, but by its own cut-off (over 75% of items) the studies scoring 8 and 9 out of 12 would be moderate.",
+      "practicalImplications": "Plan retesting around Day 3 after hard exercise, since performance is typically reduced on Days 1 and 2. Keep the same jump metric across retests so each result is compared with its own baseline. Peak Height showed a larger average decrease than Peak Power, but the time course was similar for both measures, and the paper does not show that Peak Height is the better monitoring metric. Do not interpret a non-significant group-level Day 3 result as individual full recovery.",
+      "athleteDev": "Performance Application: Force plate jump testing can track whether jump performance has returned to baseline after hard sessions or competition, which helps decide when to progress training load. Because the athlete and non-athlete comparison was not significant and most participants were men, the paper does not show that athletes recover faster.",
+      "rtp": "Return to Sport Application: Limited. The pooled data describe group-level jump recovery over Days 1 to 5 after exercise, mainly in men, and can inform expectations for when jump testing is repeated during recovery. They cannot be used to clear an athlete, set a return-to-play threshold, or assess injured or clinical populations, because the review included no injured or clinical samples."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Recovery & Readiness",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Research & Analytics",
+        "Athletic Training",
+        "Performance"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Professional / Elite",
+        "Collegiate",
+        "Adult / Recreational",
+        "Male Athletes"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

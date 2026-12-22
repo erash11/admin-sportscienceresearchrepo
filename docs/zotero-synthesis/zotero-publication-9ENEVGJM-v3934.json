@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-9ENEVGJM-v3934",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2059",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-9ENEVGJM-v3934",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.399095Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1080/27697061.2024.2312843",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "9ENEVGJM",
+      "itemVersion": 3934,
+      "attachmentKey": "DDLK7K7P",
+      "pageCount": 10,
+      "title": "Sleep, Diet Quality, and Lipid Profile Assessment in NCAA Division I Acrobatics and Tumbling Student-Athletes: A Cross-Sectional Study",
+      "doi": "10.1080/27697061.2024.2312843",
+      "year": 2024
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/de-souza-2024-sleep-diet-quality-and-lipid-profile-assessment-in-ncaa-division-i-acrobatics-and-tumbling.md",
+      "paperBriefSha256": "985cc3ecc1860167afa4e8ddaa04f7ac42c9db5709e583161292119e02ec409c",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        5,
+        6,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2024,
+      "citation": "De Souza LC, Lee KM, Chapman-Lopez TJ, Heileson JL, Torres R, Forsse JS, et al. Sleep, Diet Quality, and Lipid Profile Assessment in NCAA Division I Acrobatics and Tumbling Student-Athletes: A Cross-Sectional Study. Journal of the American Nutrition Association. 2024;:1-9.",
+      "doi": "10.1080/27697061.2024.2312843",
+      "abstract": "This cross-sectional study of 42 female NCAA Division I Acrobatics and Tumbling athletes (19 tops, 23 bases) measured sleep duration and quality by single-item PSQI questions, diet quality by REAP-S, and fasting lipids, with DEXA body composition at preseason. Most athletes (71.4%) reported 7 hours of sleep or less, and 13 had at least one lipid value outside desirable ranges (printed as 31%, which is 13 of 42, although lipid tables cover 40 athletes; 13 of 40 is 32.5%). Results were descriptive only.",
+      "tldr": "Most A&T athletes in this single-team sample slept 7 hours or less, and 13 had at least one lipid value outside desirable ranges (printed as 31% of 42, but lipid tables cover only 40). Screening sleep and lipids and referring to a sports dietitian may be worthwhile, but the design cannot show cause.",
+      "methods": "Preseason cross-sectional survey, REAP-S diet questionnaire, fasting lipid panel and DEXA scans in 42 female collegiate A&T athletes, grouped by position. Lipid results are reported for 40 athletes (18 tops, 22 bases). Results were descriptive with no between-position statistical tests reported.",
+      "findings": "71.4% reported 7 hours of sleep or less (30 of 42). REAP-S averaged 29.24 ± 3.74 with similar values for tops and bases. Average lipid values were within desirable ranges, but among the 40 athletes with lipid results, 20% had elevated TC, 12.5% elevated TG, 10% elevated LDL-C and 2.5% low HDL-C. Base athletes had more lipid abnormalities by count, but this was not statistically tested.",
+      "limitations": "Self-report measures, a single team, cross-sectional design, two PSQI components only, and no statistical testing between positions. The paper also has internal inconsistencies in sample counts between the abstract, text and tables.",
+      "practicalImplications": "Staff could add a short sleep-duration question and a fasting lipid panel to preseason screening for this group. Abnormal results could prompt a sports dietitian referral focused on fat quality. The data do not show whether changing these factors would improve lipids or performance.",
+      "athleteDev": "Performance Application: Sleeping 7 hours or less was common in this group, and mean diet quality (29.24) was below the score of 32 the authors cite for US omnivorous adults. Coaches and performance staff may want to track sleep duration during heavy training blocks. The study does not show that better sleep or diet would change performance.",
+      "rtp": "This study cannot be used to guide return to sport decisions. It sampled athletes on an active roster without comparing injured and uninjured athletes or tracking recovery."
+    },
+    "taxonomy": {
+      "domains": [
+        "Nutrition & Hydration",
+        "Recovery & Readiness",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Nutrition",
+        "Athletic Training",
+        "Performance"
+      ],
+      "sports": [
+        "Other Sport"
+      ],
+      "populations": [
+        "Female Athletes",
+        "Collegiate"
+      ],
+      "studyDesign": "Cross-sectional Study"
+    }
+  }
+}

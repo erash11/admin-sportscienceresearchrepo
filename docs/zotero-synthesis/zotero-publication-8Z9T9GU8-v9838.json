@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-8Z9T9GU8-v9838",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2052",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-8Z9T9GU8-v9838",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.357772Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1177/0363546515599631",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "8Z9T9GU8",
+      "itemVersion": 9838,
+      "attachmentKey": "TXTCAIC8",
+      "pageCount": 9,
+      "title": "Epidemiology of Hamstring Strains in 25 NCAA Sports in the 2009-2010 to 2013-2014 Academic Years",
+      "doi": "10.1177/0363546515599631",
+      "year": 2015
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/dalton-2015-epidemiology-of-hamstring-strains-in-25-ncaa-sports-in-the-2009-2010-to-2013-2014-academic.md",
+      "paperBriefSha256": "0327a1ead97209ed86bef0648a8715130dc767cf5f1ddcfd2949ebbf5ed2947e",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2015,
+      "citation": "Dalton SL, Kerr ZY, Dompier TP. Epidemiology of Hamstring Strains in 25 NCAA Sports in the 2009-2010 to 2013-2014 Academic Years. The American Journal of Sports Medicine. 2015;43(11):2671-2679.",
+      "doi": "10.1177/0363546515599631",
+      "abstract": "A descriptive analysis of NCAA Injury Surveillance Program data from 2009-2010 to 2013-2014. It covers 1142 hamstring strains across 25 sports. Rates were higher in competition and in the preseason. They were higher in men in soccer, baseball/softball and indoor track, and higher in women in basketball.",
+      "tldr": "In NCAA sports, hamstring strain rates were higher in competition and the preseason, although most strains by count occurred in practice and the regular season. Men had higher rates than women in soccer, baseball/softball and indoor track, while women had higher rates than men in basketball.",
+      "methods": "Prospective NCAA surveillance data reported by athletic trainers from 2009-2010 to 2013-2014. Analyses used rates per 10,000 athlete-exposures, rate ratios and injury proportion ratios with 95% CIs.",
+      "findings": "The overall rate was 3.05 per 10,000 athlete-exposures. Competition (5.24) and preseason (5.00) rates were higher than practice (2.56) and regular season/postseason (2.34) rates. Most strains were noncontact (72.3%), and 37.7% led to time loss under 24 hours.",
+      "limitations": "The sample is a convenience sample. Injury grade and individual risk factors were not accounted for, position was not examined, and rare events limited sport-specific comparisons. The baseball/softball values in the text differ from Table 3.",
+      "practicalImplications": "Preseason and competition deserve planning attention for hamstring risk, including conditioning before preseason and acclimatization to preseason participation. The data do not establish whether any prevention program works.",
+      "athleteDev": "Rates were highest in the preseason and in competition. Preseason conditioning is a reasonable area to review, since the paper notes that athletes may enter the preseason poorly conditioned. This study does not test any training method.",
+      "rtp": "This study is not suitable for return-to-sport decisions. It does not record strain grade, rehabilitation or return criteria, and its time loss categories are descriptive only."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes",
+        "Injured Athletes"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

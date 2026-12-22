@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-2W5KITUB-v3875",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2057",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-2W5KITUB-v3875",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.381017Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.47206/ijsc.v2i1.136",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "2W5KITUB",
+      "itemVersion": 3875,
+      "attachmentKey": "Q4VT4LRB",
+      "pageCount": 10,
+      "title": "Workload Management Strategies to Optimize Athlete Performance in Collegiate Men’s and Women’s Basketball:",
+      "doi": "10.47206/ijsc.v2i1.136",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/hurwitz-2022-workload-management-strategies-to-optimize-athlete-performance-in-collegiate-mens-and-wome.md",
+      "paperBriefSha256": "a5f3b89251f0d3d2c61c938083cdb3b2b6e24c317263404a488eafb32c79c744",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        6,
+        7,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Hurwitz J, Rich D, Agnew C, Harry J. Workload Management Strategies to Optimize Athlete Performance in Collegiate Men’s and Women’s Basketball:. International Journal of Strength and Conditioning. 2022;2(1).",
+      "doi": "10.47206/ijsc.v2i1.136",
+      "abstract": "A practitioner report from a Division 1 men's and women's basketball program describing how IMU external load and session RPE are used to monitor practices, games and return-to-play tests. The authors show example data indicating that workloads vary widely across athletes and that practice-only loads are well below competition loads.",
+      "tldr": "Adding individual workouts to practice data gives a fuller picture of load than practice data alone. The thresholds and return-to-play example are program-specific and illustrative, not validated criteria.",
+      "methods": "Descriptive practitioner report from one collegiate basketball program. Methods include IMU sensors for external load, session RPE, game-load reference intervals and a coefficient of variation approach for rehabilitation and week-to-week load change. Example data are presented without inferential statistics.",
+      "findings": "Game external loads for six women and five men in Table 3 had athlete means of 90.6 to 155.1 and 96.6 to 137.5 thousand g. One men's player's team-practice load averaged 82.5k g, compared with a typical game range of 108k g to 129k g calculated across athletes and seasons. One worked load-change example, one return-to-play example and one practice-loading example followed by a minor tarsal bone bruise are described, without comparative outcome data.",
+      "limitations": "Descriptive, single-program report. Small example samples, no inferential statistics and no outcome data. The return-to-play example uses one athlete. The authors state it is not a cookie-cutter protocol.",
+      "practicalImplications": "Include individual workouts when estimating practice load. Build game-load reference ranges from your own data and update them over time. Track week-to-week change against each athlete's baseline variation.",
+      "athleteDev": "Use game load reference ranges to set practice and individual workout targets, and track weekly load changes against each athlete's own variation. The paper does not measure performance outcomes, so it cannot show that this process improves performance.",
+      "rtp": "Can inform a return-to-play monitoring process that compares post-rehabilitation asymmetry and loading with the athlete's own baseline variation. It cannot serve as a validated clearance criterion or decide readiness alone, because it rests on one illustrative athlete with no outcome data."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Training & Performance",
+        "Rehabilitation & Return to Sport"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Coaching",
+        "Rehabilitation"
+      ],
+      "sports": [
+        "Basketball"
+      ],
+      "populations": [
+        "Collegiate",
+        "Male Athletes",
+        "Female Athletes"
+      ],
+      "studyDesign": "Other"
+    }
+  }
+}

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T20:22:55.296Z",
+  "generatedAt": "2026-12-22T14:59:44.764Z",
   "sourceOfTruth": "papers.json + SourcePapers/",
   "counts": {
-    "publishedRows": 2012,
-    "uniqueIds": 2012,
+    "publishedRows": 2037,
+    "uniqueIds": 2037,
     "localSourceRows": 1888,
-    "externalOrInternalRows": 124,
+    "externalOrInternalRows": 149,
     "sourcePdfFiles": 2181,
     "distinctLocalSourceFilesRepresented": 1888,
     "unrepresentedSourcePdfFiles": 293,
@@ -13,7 +13,7 @@
     "unresolvedLocalReferences": 0,
     "missingRequiredFields": 0,
     "schemaMismatches": 0,
-    "nextUnusedId": "2045",
+    "nextUnusedId": "2070",
     "uniqueSourcePdfContents": 2151,
     "duplicateSourceContentGroups": 30,
     "distinctSourceContentsRepresented": 1884,
@@ -528,6 +528,106 @@
       {
         "id": "2032",
         "driveUrl": "https://doi.org/10.1123/ijsnem.2024-0167"
+      },
+      {
+        "id": "2045",
+        "driveUrl": "https://doi.org/10.4085/1062-6050-47.4.08"
+      },
+      {
+        "id": "2046",
+        "driveUrl": "https://doi.org/10.1016/j.jacc.2024.12.025"
+      },
+      {
+        "id": "2047",
+        "driveUrl": "https://doi.org/10.1177/23259671231157386"
+      },
+      {
+        "id": "2048",
+        "driveUrl": "https://doi.org/10.1136/bjsports-2020-103677"
+      },
+      {
+        "id": "2049",
+        "driveUrl": "https://doi.org/10.2519/jospt.2023.11981"
+      },
+      {
+        "id": "2050",
+        "driveUrl": "https://doi.org/10.1519/jsc.0000000000004208"
+      },
+      {
+        "id": "2051",
+        "driveUrl": "https://doi.org/10.3390/s20216297"
+      },
+      {
+        "id": "2052",
+        "driveUrl": "https://doi.org/10.1177/0363546515599631"
+      },
+      {
+        "id": "2053",
+        "driveUrl": "https://doi.org/10.3390/jfmk6010008"
+      },
+      {
+        "id": "2054",
+        "driveUrl": "https://doi.org/10.1007/s40279-020-01319-3"
+      },
+      {
+        "id": "2055",
+        "driveUrl": "https://doi.org/10.1080/02640414.2025.2609028"
+      },
+      {
+        "id": "2056",
+        "driveUrl": "https://doi.org/10.1519/jsc.0000000000002208"
+      },
+      {
+        "id": "2057",
+        "driveUrl": "https://doi.org/10.47206/ijsc.v2i1.136"
+      },
+      {
+        "id": "2058",
+        "driveUrl": "https://doi.org/10.3389/fpubh.2025.1614164"
+      },
+      {
+        "id": "2059",
+        "driveUrl": "https://doi.org/10.1080/27697061.2024.2312843"
+      },
+      {
+        "id": "2060",
+        "driveUrl": "https://doi.org/10.1080/27697061.2023.2218458"
+      },
+      {
+        "id": "2061",
+        "driveUrl": "https://doi.org/10.1177/19417381211034510"
+      },
+      {
+        "id": "2062",
+        "driveUrl": "https://doi.org/10.1519/ssc.0000000000000062"
+      },
+      {
+        "id": "2063",
+        "driveUrl": "https://doi.org/10.3390/jfmk10020230"
+      },
+      {
+        "id": "2064",
+        "driveUrl": "https://doi.org/10.1007/s40279-019-01236-0"
+      },
+      {
+        "id": "2065",
+        "driveUrl": "https://doi.org/10.1038/s41598-026-63569-x"
+      },
+      {
+        "id": "2066",
+        "driveUrl": "https://doi.org/10.1155/2024/5589056"
+      },
+      {
+        "id": "2067",
+        "driveUrl": "https://doi.org/10.4085/1062-6050-0013.20"
+      },
+      {
+        "id": "2068",
+        "driveUrl": "https://doi.org/10.1123/ijspp.2013-0187"
+      },
+      {
+        "id": "2069",
+        "driveUrl": "https://doi.org/10.1519/jsc.0000000000005693"
       }
     ],
     "duplicateSourceContentGroups": [

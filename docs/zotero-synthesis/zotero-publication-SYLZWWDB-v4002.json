@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-SYLZWWDB-v4002",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2048",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-SYLZWWDB-v4002",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.347660Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1136/bjsports-2020-103677",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "SYLZWWDB",
+      "itemVersion": 4002,
+      "attachmentKey": "E2F8V4MH",
+      "pageCount": 9,
+      "title": "Single leg hop for distance symmetry masks lower limb biomechanics: time to discuss hop distance as decision criterion for return to sport after ACL reconstruction?",
+      "doi": "10.1136/bjsports-2020-103677",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/kotsifaki-2022-single-leg-hop-for-distance-symmetry-masks-lower-limb-biomechanics-time-to-discuss-hop-dis.md",
+      "paperBriefSha256": "1caf4b88c0f060e9cebd5931078c5ba88b1293f62d5e1c28dbd2ae18e5fe866b",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        3,
+        5,
+        7,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Kotsifaki A, Whiteley R, Rossom SV, Korakakis V, Bahr R, Sideris V, et al. Single leg hop for distance symmetry masks lower limb biomechanics: time to discuss hop distance as decision criterion for return to sport after ACL reconstruction?. British Journal of Sports Medicine. 2022;56(5):249-256.",
+      "doi": "10.1136/bjsports-2020-103677",
+      "abstract": "In 26 male athletes after ACLR cleared to return to sport and 23 male uninjured controls, 3D motion, force plate, EMG and musculoskeletal modelling data were collected during a single leg hop for distance. Hop distance LSI was 97% in the ACLR group, but knee work during propulsion was 69% symmetrical. The involved knee did less work than the uninvolved knee during propulsion and landing (and less than controls during propulsion only), with compensation at the hip, trunk and pelvis.",
+      "tldr": "Near-symmetrical hop distance in male athletes after ACLR did not mean symmetrical knee biomechanics. Hop distance alone may miss knee deficits when deciding return to sport.",
+      "methods": "Laboratory case-control study comparing 26 male ACLR athletes cleared to return to sport with 23 male uninjured controls during the single leg hop for distance. Joint work and muscle forces were estimated using inverse dynamics and EMG-constrained musculoskeletal modelling. Between-limb and between-group comparisons used t-tests, with non-parametric tests for non-normal data.",
+      "findings": "Hop distance LSI was 97% in the ACLR group and 100% in controls. Knee work during propulsion was 69% symmetrical between legs, and the involved knee did less work than the uninvolved knee and controls during propulsion. During landing, the uninvolved knee did more work than the involved knee and controls, and the involved limb showed greater hip, pelvis and trunk flexion.",
+      "limitations": "Only male athletes from a single site were studied. Controls differed in age and activity level and these differences were not adjusted for. The sample was not based on a power analysis, and muscle forces came from a generic model without direct validation. The design is a single time point case-control comparison, so predictive value for reinjury cannot be assessed.",
+      "practicalImplications": "Hop distance symmetry should not be treated as evidence of symmetrical knee biomechanics in male athletes after ACLR. The authors note that the landing phase is informative but needs 3D analysis. Without it, they suggest tasks other than the single leg hop for distance, and variables other than hop distance, may better capture differences between legs.",
+      "athleteDev": "Coaches and therapists should not assume that a near-symmetrical hop distance means both knees are working equally. Hop distance largely reflects hip and ankle function, so knee deficits are easily missed.",
+      "rtp": "The study can inform the choice of return to sport tests by showing that hop distance LSI above 90% does not guarantee symmetrical knee biomechanics. It cannot be used to set a return to sport date, predict reinjury, or show that knee asymmetry causes contralateral injury."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Injured Athletes",
+        "Healthy Athletes",
+        "Professional / Elite"
+      ],
+      "studyDesign": "Case-control Study"
+    }
+  }
+}

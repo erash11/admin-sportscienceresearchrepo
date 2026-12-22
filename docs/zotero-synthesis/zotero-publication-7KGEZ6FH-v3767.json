@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-7KGEZ6FH-v3767",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2062",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-7KGEZ6FH-v3767",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.421707Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1519/ssc.0000000000000062",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "7KGEZ6FH",
+      "itemVersion": 3767,
+      "attachmentKey": "VH4XGUWN",
+      "pageCount": 10,
+      "title": "Strength and Conditioning Considerations for Golf",
+      "doi": "10.1519/SSC.0000000000000062",
+      "year": 2014
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/read-2014-strength-and-conditioning-considerations-for-golf.md",
+      "paperBriefSha256": "365ce5228ded1ab34bda2376a0457ce9ba30985f07264e577a4a6f5fac848f45",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    "paper": {
+      "year": 2014,
+      "citation": "Read PJ, Lloyd RS. Strength and Conditioning Considerations for Golf. Strength & Conditioning Journal. 2014;36(5):24-33.",
+      "doi": "10.1519/ssc.0000000000000062",
+      "abstract": "Physical conditioning for golf is presented as essential for performance enhancement and injury reduction. The review describes golf's biomechanical, physiological and injury demands, cites studies reporting club head speed gains after strength and power training, and aims to guide program prescription without the perceived side effect of lost mobility.",
+      "tldr": "The reviewed studies most directly link strength and power training, including whole-body and rotational exercises, to club head speed. Flexibility and balance work may support swing mechanics and resilience, but the reviewed evidence does not clearly link flexibility to club head speed.",
+      "methods": "Narrative review by Read and Lloyd describing biomechanical, physiological and injury needs, and summarizing intervention and correlational studies in golf. No systematic search method is described.",
+      "findings": "The meta-analysis cited by the authors reported a 4.2% average club head velocity increase after golf-specific training. Acute countermovement jumps increased club head speed by 2.25 mph (effect size 0.16) in one 16-man study, with not all participants improving. Correlational studies cited link leg power, rotational power and squat strength with club head speed, while flexibility measures were not significantly correlated with club head speed in one cited study.",
+      "limitations": "Many cited studies are small and some involve untrained or recreational golfers. Training and assessment methods vary widely across studies, the sit and reach test has questioned validity, and some claims are drawn from non-golf research. Driving accuracy was not measured in the potentiation study.",
+      "practicalImplications": "Build programs around whole-body, multijoint strength and power exercises that transfer force from the legs through a stable trunk, with rotational medicine ball work as a supplement. Screen trunk endurance and side-to-side differences as part of injury-risk management, and expect some asymmetry because of the repetitive swing.",
+      "athleteDev": "Performance application: prioritize lower-body strength, jump power and rotational power, with medicine ball throws and ballistic exercises to develop rate of force development for club head speed. Flexibility and mobility should support swing mechanics and resilience, not be treated as a direct route to club head speed.",
+      "rtp": "This review cannot be used to guide return to sport after injury. It contains no return-to-play criteria or rehabilitation progressions. The side bridge asymmetry value it cites relates to low back injury chance, not to return-to-sport readiness."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Sports Medicine & Injury"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Golf"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Narrative Review"
+    }
+  }
+}

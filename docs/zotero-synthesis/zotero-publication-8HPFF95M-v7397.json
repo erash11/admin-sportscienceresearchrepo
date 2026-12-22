@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-8HPFF95M-v7397",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2064",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-22"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-22"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-8HPFF95M-v7397",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-22T14:53:18.439595Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1007/s40279-019-01236-0",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "8HPFF95M",
+      "itemVersion": 7397,
+      "attachmentKey": "2W8QX626",
+      "pageCount": 15,
+      "title": "The Minimum Effective Training Dose Required to Increase 1RM Strength in Resistance-Trained Men: A Systematic Review and Meta-Analysis",
+      "doi": "10.1007/s40279-019-01236-0",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/androulakis-korakakis-2020-the-minimum-effective-training-dose-required-to-increase-1rm-strength-in-resistance-traine.md",
+      "paperBriefSha256": "e12136adb02e368f9e0f0ee5208b51e39551e238ae1ac67774998f38b19730fa",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Androulakis-Korakakis P, Fisher JP, Steele J. The Minimum Effective Training Dose Required to Increase 1RM Strength in Resistance-Trained Men: A Systematic Review and Meta-Analysis. Sports Medicine. 2020;50(4):751-765.",
+      "doi": "10.1007/s40279-019-01236-0",
+      "abstract": "This systematic review and meta-analysis asked how little squat and bench press work still raises 1RM in resistance-trained men. Six randomised trials (186 men in total) were included, and the single-set low-dose groups (55 men in the meta-analysis) trained for 6 to 14 weeks. Pooled pre to post estimates in the low-dose groups showed gains in the squat and bench press with 95% CIs above zero, but there was no control group.",
+      "tldr": "Across six trials of trained men, one set per exercise taken to failure was linked with significant squat and bench press 1RM gains over several weeks. Because the pooled gains have no control group, they describe low-dose change rather than the effect of that dose alone, and higher-volume arms often gained more.",
+      "methods": "PROSPERO-registered systematic review (CRD42018108911) following PRISMA, with a meta-analysis added after registration. Eligible studies were randomised trials of at least 4 weeks with at most one working set per exercise per session in healthy men with at least 1 year of training. One reviewer ran the search and screening, and PEDro and Cochrane tools were used for quality. The pooled analysis used a multilevel random effects model on pre to post change in the lowest-dose arms only, with standard deviations of change partly estimated by assuming a pre-post correlation of 0.7.",
+      "findings": "Every included single-set group reported a significant 1RM increase for each lift tested, though within-group p values were not reported. Pooled pre to post change in the lowest-dose groups (5 studies, 55 men) was +12.04 kg across lifts (95% CI 8.16 to 16.03 kg), +17.48 kg for the squat (95% CI 8.51 to 26.46 kg; 4 studies) and +8.25 kg for the bench press (95% CI 0.68 to 15.83 kg; 3 studies), with I squared 0.0% and non-significant Q. Higher-volume arms gained significantly more in Rhea (3 sets) and Marshall (8 sets only; 4 sets did not differ significantly from 1 set) and were reported to gain more in Kramer, while Ostrowski, Schoenfeld and Baker found no significant between-group difference; all trials had sets taken to momentary or volitional failure.",
+      "limitations": "The meta-analysis pooled only 5 of the 6 trials (55 men) and had no control group, so practice effects, lift familiarisation and extra exercises may contribute to the change. No trial tested the deadlift or trained women, and participants were no stronger than early intermediate by powerlifting standards. Loads were estimated from repetition charts for 4 of 6 trials, effort (RPE or reps in reserve) was not measured, all trials scored 7 or 8 on PEDro with no blinding, and only randomised trials were included. Only one reviewer did screening and coding, and the meta-analysis was added after registration. Reporting conflicts: the abstract gives +12.09 kg overall while the results give +12.04 kg; Marshall's post-test squat value differs between p. 4 (165.5 kg) and p. 7 (162 kg); Schoenfeld's low-volume duration is 3 weeks on p. 4 but 8 weeks elsewhere; Kramer's multiple-set squat advantage is reported as about 50% but the displayed means imply about 101 to 107%, which remains unresolved; and Baker's summed 1RM is unclear for a bench-only trial. The authors also say it is unclear whether the gains are practically meaningful.",
+      "practicalImplications": "For resistance-trained men who are not strength athletes, the authors conclude that one set of about 6 to 12 reps at roughly 70 to 85% 1RM, taken to failure, 2 to 3 times per week per lift for 8 to 12 weeks, can produce significant but suboptimal squat and bench press gains. Treat this as a floor for maintenance or time-limited blocks rather than a development dose, because several trials found that more sets produced more strength. Applying it to stronger lifters, women, the deadlift or sets stopped short of failure goes beyond the evidence and should be monitored rather than assumed to work.",
+      "athleteDev": "Performance Application: The study supports that low-volume single sets to failure can produce squat and bench press gains in trained, non-elite lifters over several weeks, which may help during deloads or limited-time blocks. It cannot show that these doses build strength in stronger athletes, it says nothing about the deadlift, and it does not show that they match higher-volume training.",
+      "rtp": "Return to Sport Application: This study cannot inform return to sport. It tested healthy men with no injury or rehabilitation context, so it should not be used to set rehab loads, return-to-play criteria or readiness decisions."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}
