@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  buildComposerPrompt,
+  buildCriticPrompt,
   buildEvidencePack,
   finalizeDraft,
   locateExcerpt,
@@ -222,4 +224,13 @@ test("uncited advice does not reach the gap list that staff see", async () => {
   assert.ok(!brief.coverageGaps.includes("Increase training load."));
   assert.ok(!brief.coverageGaps.includes("Stop training after five minutes."));
   assert.ok(!brief.actions.some((action) => action.text === "Increase training load."));
+});
+
+test("both prompts keep cited literature apart from survey results and separate doses apart", () => {
+  const request = { practicalQuestion: "Q", decisionContext: {} };
+  for (const prompt of [buildComposerPrompt(request, []), buildCriticPrompt(request, {}, [])]) {
+    assert.match(prompt, /For a survey,/);
+    assert.match(prompt, /separate strategies/);
+    assert.match(prompt, /load, effort, frequency, population/);
+  }
 });

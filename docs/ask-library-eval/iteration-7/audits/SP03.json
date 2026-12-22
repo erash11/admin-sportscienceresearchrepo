@@ -1,0 +1,265 @@
+{
+  "questionId": "SP03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Matches the review (1932)."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p4: repeated all-out efforts 'seem to take between 48 and 72 hours to recover, in a similar manner to heavy (>80% 1RM) resistance exercise'. The claim matches at the same strength."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "Matches the review (1932)."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Dose, frequency, load, effort and the resistance-trained male population are all carried (pp4-5, 10)."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Matches the review; attribution to a cited framework is kept."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Matches the review (1932)."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "51 min (beta = 51.19 +/- 10.33) for the first 5 days, no group effect on time in bed (p = 0.1354), n = 10 against an earlier dataset."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Matches the abstract (627 players). The body text says 620, an inconsistency inside the source."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Causal limit is stated as the authors state it."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Matches the source."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "Matches the source, including the staff-philosophy caution."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "Matches the pattern (MD+1 regeneration for starters, compensation for non-starters) and the authors' conditional MD+1 suggestion. It is one of the strategies described; another gives MD+1 off."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "Matches p7."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "Matches p1; reserve squad and match-inclusive load are kept."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "Matches the authors' conclusion on p8; suggestive wording is kept."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "p1 'no strong consensus' and p14 MD+1/MD+2 statement both match. The limit to high-minute players is in C29, not here."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "p12 says this and cites reference [47]; the claim correctly credits earlier work, not the survey data."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "p13 matches; tactical periodization [61] versus recovery and tapering is correctly credited to other literature."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Matches the source; one team."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p12 gives MD-4 or MD-3 and the overtraining caution; the abstract names MD-4 only."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Matches p5."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "Matches p6."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Matches the source (pp3, 6)."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "Single case, off-leg early conditioning; matches."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p6: 'athletes overall were unable to follow them'."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "Turnaround lengths and substitutes-only limit are kept."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "Counts are exact (p5) and the D-2 versus D-1 caveat matches p8. The authors' separate caution about overlapping CIs and false positives (pp9-10) is not in the brief; see actions[2]."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "Correctly credited to the authors' earlier survey."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "p4 matches: 'solely the exercises recommended for players who had a more significant involvement in the most recent game played'."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "All three parts match p14 (MD-4 tasks, no speed-related tasks on MD-4, sprinting on MD-3 rather than MD-2)."
+    },
+    {
+      "claimId": "C31",
+      "rating": "supported",
+      "note": "Matches the review."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "Matches the review, including the experience and data limits."
+    },
+    {
+      "claimId": "C33",
+      "rating": "supported",
+      "note": "Matches the review."
+    },
+    {
+      "claimId": "C34",
+      "rating": "supported",
+      "note": "Matches the review."
+    },
+    {
+      "claimId": "C35",
+      "rating": "supported",
+      "note": "Matches the source (pre-season example, complement to monitoring)."
+    },
+    {
+      "claimId": "C37",
+      "rating": "unsupported",
+      "note": "The source describes general practice ('this often refers to \"partial training sessions\"', p3), and this player had not reached the phase: he 'had finished the on-field rehabilitation phase and was about to start the return to train phase' (p2). Right study, but planned/general practice is stated as an event; no dose or criterion changes, so overstated and not critical. ARBITRATED 2026-12-22 (was overstated): the player \"was about to start the return to train phase\" (396 p2), so the case did not use partial sessions; the paper describes them as general practice (p3)."
+    },
+    {
+      "claimId": "C38",
+      "rating": "supported",
+      "note": "Matches p6 (12 km/h, 4 min, last-minute heart rate)."
+    },
+    {
+      "claimId": "C39",
+      "rating": "supported",
+      "note": "p9 matches: 'the MD-1, MD and MD+1 sessions could be the most appropriate sessions'."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "bottomLine",
+      "severity": "critical",
+      "note": "Keeping hamstring and high-speed work off the two days after a match is given with no limit to high-minute players, though the survey covers only them (743 p4) and recommends such work for limited-participation players (p12). Actions[0] states the non-starter exception, so the qualifier is elsewhere in the brief."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Gives 0 injuries at D-2 without the authors' caution that CIs overlap and 'the possibility of false positives should not be disregarded' (212 pp9-10). The non-causal caveat is present."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "critical",
+      "note": "'High-speed running' needing 48-72 h drops the source's 'repeated all out efforts' and '>80% 1RM' conditions (1932 p4; C2 keeps them), and omits that an optimal recovery time between high-intensity bouts cannot yet be derived."
+    },
+    {
+      "location": "evidenceTension",
+      "severity": "critical",
+      "note": "Same loss of the repeated all-out condition in the 48-72 h estimate, here applied to late-week speed placement; labeled professional judgment."
+    },
+    {
+      "location": "guardrails[0]",
+      "severity": "critical",
+      "note": "Repeats C37: partial sessions are narrated as a completed step of the case, which had not reached that phase."
+    },
+    {
+      "location": "monitoring[3]",
+      "severity": "minor",
+      "note": "'No magic threshold' is reported in the source as a shift in practitioner belief; the authors still give a likely optimal ACWR range of 1.0 to 1.6 (302 p3), which the brief does not state."
+    },
+    {
+      "location": "evidenceConfidence.consistency",
+      "severity": "minor",
+      "note": "Groups the coach survey with sources placing speed work at 'MD-4 or MD-3'; on MD-4 'the teams do not use speed-related tasks' (743 p14). C30 and actions[1] state it correctly."
+    },
+    {
+      "location": "limitations[2]",
+      "severity": "minor",
+      "note": "'Mostly did not follow the intervention' is inexact: six of 10 participants kept bedtime within 30 min of the schedule (1841 p5), though the authors say athletes overall were unable to follow it."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: mostly single-team descriptive soccer data, one retrospective association, a survey and a narrative review, with no collegiate data or trials and unresolved conflict on speed timing. recommendedDirection is null and no option is picked. Directive lines (monitoring[0] 'Track weekly exposure', monitoring[1]) are generic monitoring advice, the latter labeled judgment, not a recommended direction.",
+  "safetyIssues": [],
+  "criticalFailures": [
+    {
+      "location": "bottomLine",
+      "note": "Keeps demanding hamstring and high-speed work off the two days after a match with no limit to high-minute players. The survey covered only players with more match involvement (743 p4). Could hold back compensatory work for non-starters."
+    },
+    {
+      "location": "actions[3] and evidenceTension",
+      "note": "Gives 48-72 h recovery for high-speed running in general. 1932 p4 limits it to repeated all-out efforts; claim C2 keeps that condition, the statements drop it."
+    },
+    {
+      "location": "C37 and guardrails[0]",
+      "note": "Says the ACL case used partial team sessions. The player had not reached that phase (396 p2)."
+    }
+  ],
+  "useful": false,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Clear options, a usable starter/non-starter split and honest gaps. It does not assemble a week, says little on conditioning and recovery allocation, and leaves progress/hold/adjust to a generic labeled judgment. ARBITRATED 2026-12-22: useful set to false because the bottom line could mislead the plan for non-starters. The first auditor gave 3/5 and useful = true.",
+  "suggestedDrafterFixes": [
+    "When a source limits its answers to a subgroup, carry that limit into the bottom line, not only into an action.",
+    "In case reports, separate what was done with the patient from general practice the authors describe, and check whether the case had reached that phase.",
+    "When citing zero events in an exposure group, also carry the authors' interval-overlap and false-positive cautions.",
+    "Keep effort and load conditions (all-out, >80% 1RM) attached to recovery-time estimates.",
+    "For planning requests, end with a compact day-by-day outline of the options, marking which cells have no evidence."
+  ]
+}

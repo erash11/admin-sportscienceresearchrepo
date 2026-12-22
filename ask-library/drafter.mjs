@@ -8,7 +8,7 @@
 
 import { CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
 
-export const DRAFTER_VERSION = "1.5.0";
+export const DRAFTER_VERSION = "1.6.0";
 
 const STOPWORDS = new Set(
   ("a about above after again against all am an and any are as at be because been before being below between both but by "
@@ -219,6 +219,8 @@ HOW TO WRITE THE BRIEF
 6. Be honest about transferability: name the populations actually studied (sex, level, sport) when they differ from the Decision Context.
 7. Return-to-sport and clinical questions: the brief may inform criteria and monitoring, but must include a guardrail that progression and clearance decisions stay with the treating clinicians.
 8. Keep each source's own conditions and caveats. If the authors say a finding applies only to some athletes, settings or turnarounds, or warn against a use, carry that into the claim and do not apply the finding to the group the authors steer away from. Carry important confounds (for example, one group also received a supplement) into the claim text.
+8b. Keep a source's own results apart from the earlier literature it discusses. For a survey, only the tabulated or reported responses are what respondents said; a contrast the authors draw from other papers is not. Write "the authors cite earlier work..." for the latter, in claims and in every statement, including evidenceTension.
+8c. A dose, threshold or stopping rule keeps every condition its source attaches (load, effort, frequency, population), even when the condition is in another sentence or page. Never present doses or methods the source gives as separate strategies as one combined option or protocol, even with a disclaimer; give each its own action. A sentence that compares them is fine when it keeps them clearly apart.
 9. Every factual statement in bottomLine, recommendedDirection, actions, monitoring and guardrails must trace to a cited claim. When a statement is professional judgment that the cited evidence does not test, start it with "Professional judgment (not tested by the cited evidence):" so the reader can tell the difference. Do not stretch a finding from one session type, sport or population into a general rule.
 10. When the question asks how to quantify or decide (thresholds, formulas, reference values, doses, timing), include the specific values and formulas the sources report, with their population and test conditions, as claims.
 11. Check the direction of every scale before describing change (for example, on the Hooper index a higher score means worse wellness; for sprint time lower is better). Say "worsened" or "improved" only when the source's own scale or wording establishes it.
@@ -269,8 +271,9 @@ FULL SOURCES
 ${sourceText}
 
 CHECK EVERY CLAIM AND STATEMENT, IN THIS ORDER
-1. Attribution: is the finding the source's OWN result, or something the authors cite from earlier studies (introduction or discussion)? If cited, either reword the claim to say "the authors cite earlier work reporting..." or remove it. Never present cited background as the study's own data.
+1. Attribution: is the finding the source's OWN result, or something the authors cite from earlier studies (introduction or discussion)? If cited, either reword the claim to say "the authors cite earlier work reporting..." or remove it. Never present cited background as the study's own data. For a survey, check each "coaches report" or "respondents" wording against the response tables or results text. Apply this check to bottomLine, actions and evidenceTension too, not only to claims.
 2. Comparator and conditions: name what the result was compared with, the population, sample, session type, dose and timing. If the authors limit a finding to a subgroup or condition (for example "may only concern substitutes", "when rapid restoration is the priority", "if replicable"), the claim and every statement that uses it must carry that condition, and must not apply it to the group the authors steer away from.
+2b. Doses and methods: for every dose, threshold or stopping rule, search the full source for all conditions attached to it (load, effort, frequency, population) and put them in the claim and in every statement that uses it. If a statement or title presents doses or methods that the source gives as separate strategies as one combined option or protocol, split them into separate actions. A disclaimer does not make a combined option acceptable. Keep faithful comparisons and Evidence Tension that hold the strategies clearly apart.
 3. Scale direction: check how each scale is scored (for example the Hooper index: higher means worse). Fix any statement that reverses improvement and decline.
 3b. Truncation: an excerpt must not stop before a clause that changes its meaning (for example "... along with defined stage-specific criteria"). Extend or replace any excerpt whose cut drops a qualifier, and fix any claim or option built on the cut version.
 4. Significance: do not describe a non-significant, near-significant or pooled non-significant result as an effect.

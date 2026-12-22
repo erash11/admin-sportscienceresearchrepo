@@ -227,7 +227,7 @@ async function run() {
     const fullSources = cited
       .map((id) => papersById.get(id))
       .filter((paper) => paper && localSourceFile(paper) && fs.existsSync(sourcePath(localSourceFile(paper))))
-      .map((paper) => ({ libraryId: String(paper.id), citation: paper.citation, pages: allPages(localSourceFile(paper)).map((page) => page.slice(0, 9000)) }));
+      .map((paper) => ({ libraryId: String(paper.id), citation: paper.citation, pages: allPages(localSourceFile(paper)) }));
     const critic = call("critic", buildCriticPrompt(request, draft, fullSources));
     save("critic", critic);
     draft = parseComposerJson(critic);

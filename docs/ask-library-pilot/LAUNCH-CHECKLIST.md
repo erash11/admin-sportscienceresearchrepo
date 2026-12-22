@@ -5,7 +5,7 @@ the [runbook](pilot-lead-distribution-runbook.md). Where an older pilot page say
 follow this page.
 
 **Hold (2026-12-22):** the pilot starts in January, and only after MUST-PASS row 3 passes again. See
-[iteration-6](../ask-library-eval/iteration-6/README.md).
+[iteration-7](../ask-library-eval/iteration-7/README.md).
 
 ## Start command
 

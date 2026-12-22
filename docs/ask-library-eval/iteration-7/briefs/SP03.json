@@ -1,0 +1,971 @@
+{
+  "schemaVersion": 1,
+  "briefId": "ATL-B-20261009-SP03",
+  "requestId": "ATL-R-20261009-SP03",
+  "version": 1,
+  "createdAt": "2026-12-22T16:26:57.159Z",
+  "status": "On-Demand",
+  "reviewStatus": "Not Expert-Reviewed",
+  "practicalQuestion": "Across a seven-day period containing competition, travel, limited field time, and mixed athlete availability, how should sports performance staff allocate strength, speed, conditioning, and recovery exposures while defining individual progress, hold, or adjust criteria?",
+  "decisionContext": {
+    "population": "Collegiate roster with starters, non-starters, and athletes in modified participation",
+    "sport": "Team sport with shared field and weight-room resources",
+    "phase": "Competition-to-competition microcycle",
+    "outcome": "Build a coherent plan that preserves competition readiness and appropriate chronic exposure",
+    "constraints": "Travel; one full-team field session; varied recent minutes; no universal readiness marker; medical plans remain controlling for restricted athletes"
+  },
+  "evidenceConfidence": {
+    "tier": "Limited",
+    "rationale": "Most evidence comes from professional male soccer: single-team GPS descriptions, one retrospective multi-team injury association, a coach survey, a narrative review and a commentary. There are no collegiate data, no trials, and little on travel inside the microcycle. Sources disagree on where near-maximal speed should sit relative to competition. Options are presented without picking one.",
+    "dimensions": {
+      "sourceReview": "All claims were checked against the original source text. Designs: one narrative review, one retrospective observational multi-team study, several single-team cohort or descriptive GPS studies (two from the same Spanish research group), one survey of strength and conditioning coaches, one commentary, one small travel pilot compared with an earlier dataset, one modeling example built on published NFL game data, and one single case report.",
+      "directness": "Moderate for timing of speed work and splitting load by match minutes. Low for strength dosing, recovery allocation and individual progress, hold or adjust criteria. The review offers set-level autoregulation thresholds for resistance training, and the commentary gives general monitoring advice. No source tests individual in-season progress, hold or adjust rules.",
+      "consistency": "Inconsistent on near-maximal speed timing. An injury association favors D-2. One team's practice data, the coach survey, and an earlier practitioner survey cited by the D-2 authors place most high-speed or sprint work at MD-4 or MD-3. Consistent that players with fewer minutes accumulate less weekly load when match load is included.",
+      "transferability": "Limited. Populations are elite or professional, mostly male soccer players, plus national team speed skaters and an NFL modeling example. None are collegiate. Travel and a single full-team field session are not modeled."
+    }
+  },
+  "bottomLine": {
+    "text": "The evidence is broadly consistent with planning the week around match minutes and keeping demanding hamstring and high-speed work off the two days after a match and lighter on the day before. It does not settle whether near-maximal speed belongs at D-2 or mid-week, and it does not validate individual progress, hold or adjust criteria. The review flags travel and sleep as fatigue factors, but the travel evidence is thin. Treat the options below as starting points, adapted to the collegiate context and always subordinate to medical plans.",
+    "claimIds": [
+      "C1",
+      "C6",
+      "C8",
+      "C10",
+      "C12",
+      "C14",
+      "C16",
+      "C24",
+      "C34"
+    ]
+  },
+  "recommendedDirection": null,
+  "actions": [
+    {
+      "title": "Split the post-match days by minutes played",
+      "text": "In one professional football team, starters did regeneration with gym work on MD+1 while non-starters did a compensatory field session. The authors suggest training non-starters on MD+1 if compensation could not happen on match day. In a reserve squad, players with more match time accumulated more weekly load (training plus match), and those authors suggest MD-1, MD and MD+1 as possible sessions to compensate for missing match stimulus. Surveyed coaches, answering for players with greater involvement in the last match, usually did not use high hamstring neuromuscular demands on MD+1 and MD+2. The survey authors cite earlier work recommending that limited-participation players do high-speed tasks. Professional judgment (not tested by the cited evidence): with only one full-team field session, compensatory speed work for non-starters may need a small-group or separate slot. Athletes in modified participation follow their medical plan instead.",
+      "claimIds": [
+        "C12",
+        "C14",
+        "C39",
+        "C15",
+        "C16",
+        "C29",
+        "C17"
+      ]
+    },
+    {
+      "title": "Option A: concentrate high-speed and peak-demand work mid-week",
+      "text": "In one elite team, MD-5 to MD-3 carried more high-speed, very high-speed and sprint running than the post-match and pre-match days, and MD-2 had the least. The authors recommend stimulating high-speed running mid-week, away from both matches, and caution that the pattern depends above all on staff philosophy. In the coach survey, MD-4 was used for strength-type and acceleration and deceleration tasks but not speed tasks, and sprint training was usually done on MD-3 rather than MD-2. A separate cohort found training peak demands did not reach match levels. Those authors suggest 1 to 10 minute peak-demand drills on MD-4 or MD-3 may be useful, and say future studies should check whether such sessions lead to a performance decline through overtraining.",
+      "claimIds": [
+        "C10",
+        "C11",
+        "C16",
+        "C30",
+        "C19",
+        "C20"
+      ]
+    },
+    {
+      "title": "Option B: place near-maximal speed exposure at D-2",
+      "text": "In retrospective data from 16 elite European football teams, no match hamstring injuries occurred when training exposures above 95% of each player's maximal sprinting speed happened at D-2 (480 player-turnarounds, 0 injuries). Injuries did occur with no exposure or with exposure at D-3 or earlier. The difference between D-2 and D-1 was unclear, and the authors state that the observational design precludes causal conclusions. They suggest D-2 exposures may concern the whole squad for 6- to 8-day turnarounds but only substitutes for 3- to 5-day turnarounds, and that D-4 and D-3 should be tailored so players do not reach D-2 with excessive neuromuscular fatigue. This option keeps the above-95% individual threshold and the D-2 timing as the source defines them.",
+      "claimIds": [
+        "C8",
+        "C9",
+        "C26",
+        "C27"
+      ]
+    },
+    {
+      "title": "Strength option: minimum effective dose",
+      "text": "The narrative review cites a meta-analysis in resistance-trained men reporting that as little as 1 set per exercise, 3 times per week, at 70 to 85% 1RM with a high perception of effort can improve strength. The review suggests this as a default when accumulated volume is very high or when strength adaptation is less of a priority than endurance or skill work. Citing earlier work, the review also notes that heavy resistance exercise and high-speed running both appear to need 48 to 72 hours for fatigue recovery.",
+      "claimIds": [
+        "C4",
+        "C2"
+      ]
+    },
+    {
+      "title": "Strength option: smaller volumes spread across sessions",
+      "text": "Separately, the review cites a microdosing framework suggesting that lower volumes spread across multiple sessions may limit interference between strength, endurance and power sessions within a microcycle. The review notes that effects of resistance training intensity on later conditioning or sport sessions have not been directly investigated.",
+      "claimIds": [
+        "C5",
+        "C3"
+      ]
+    },
+    {
+      "title": "Strength option: moderate weekly volume",
+      "text": "Separately, the review suggests that moderate volumes of about 12 weekly sets per muscle group or movement pattern could increase the rate of adaptation while minimizing acute recovery demands.",
+      "claimIds": [
+        "C33"
+      ]
+    },
+    {
+      "title": "Strength option: velocity-loss set cutoff",
+      "text": "Where velocity tracking is available, the review recommends a low velocity loss of about 10 to 20% as the point to end a set. It says this can stimulate improvements while reducing recovery time and stress in the following 24 to 48 hours compared with a higher threshold.",
+      "claimIds": [
+        "C31"
+      ]
+    },
+    {
+      "title": "Strength option: RPE-stop set cutoff",
+      "text": "As a lower-resource alternative, the review describes a fixed load with an autoregulated number of sets, for example 2 to 4 sets of 5 at 85% 1RM, ending at RPE 7 or 3 reps in reserve. It notes accuracy depends on experience with RPE and RIR and on training age, and that limited data in field sport athletes limit confidence in these methods.",
+      "claimIds": [
+        "C32"
+      ]
+    }
+  ],
+  "monitoring": [
+    {
+      "label": "Exposure by match minutes",
+      "text": "Track weekly exposure by minutes played, not just starter status. In one reserve squad, fewer minutes meant lower accumulated weekly load including matches. Another team's authors suggest non-starters may lack high-intensity demands if they train like starters. A commentary, citing earlier work, suggests considering how stress markers differ between players who start sequential matches and those on the bench.",
+      "claimIds": [
+        "C14",
+        "C15",
+        "C21"
+      ]
+    },
+    {
+      "label": "Mixed metrics for progress, hold or adjust",
+      "text": "A commentary recommends pairing quantitative measures (actions, distance, accelerations and decelerations) with qualitative ones (perceived exertion, wellness), and keeping reports to a few key, complementary metrics. In one elite case report, heart rate in the last minute of a 4-minute run at 12 km/h was used as a simple indirect fitness marker. Professional judgment (not tested by the cited evidence): with no universal readiness marker, set each athlete's progress, hold or adjust rule in advance using two or three of these measures together.",
+      "claimIds": [
+        "C21",
+        "C38"
+      ]
+    },
+    {
+      "label": "Sleep around travel and competition",
+      "text": "Citing earlier work, the review describes a pattern of worsening sleep in the days before competition and says travel can make the effect of sleep loss worse. It notes travel management advice relies mainly on expert opinion. In a small pilot in 10 speed skaters after long-haul travel to Asia, athletes overall did not follow the recommended bedtimes. Time in bed was similar to an earlier dataset, and the authors report an overall 51 minutes of additional sleep for the first 5 days.",
+      "claimIds": [
+        "C6",
+        "C34",
+        "C7",
+        "C25"
+      ]
+    },
+    {
+      "label": "Chronic exposure tracking",
+      "text": "If acute to chronic ratios are used to track chronic exposure, note that several calculation methods exist and each has limitations. The NFL modeling authors say there is no magic threshold and that their method complements, not replaces, athlete monitoring. Their Reverse ACWR example was designed for pre-season progressions, not in-season weeks.",
+      "claimIds": [
+        "C23",
+        "C35"
+      ]
+    }
+  ],
+  "guardrails": [
+    {
+      "text": "For restricted or rehabilitating athletes, medical plans stay controlling. Progression and clearance decisions stay with treating clinicians. In the ACL case report, early conditioning was all off-leg, later team reintroduction used partial sessions complemented by tailored work, and the authors stress continuous multidisciplinary collaboration. The commentary, citing earlier work, notes that players and coaches often disagree on return-to-play decisions.",
+      "claimIds": [
+        "C24",
+        "C37",
+        "C22"
+      ]
+    },
+    {
+      "text": "Do not treat the D-2 near-maximal speed finding as proof of protection. Its authors state that the observational design precludes causal conclusions.",
+      "claimIds": [
+        "C9"
+      ]
+    },
+    {
+      "text": "Do not adopt one professional team's weekly pattern as a fixed rule. The authors say generalization should be cautious because patterns depend on staff training philosophy. Another study covered only 6- and 7-day microcycles and did not account for variations caused by match congestion or team travel.",
+      "claimIds": [
+        "C11",
+        "C13"
+      ]
+    }
+  ],
+  "limitations": [
+    {
+      "text": "The populations are elite or professional, mostly male soccer: 16 elite European teams, a La Liga first team, a La Liga first-division squad over four seasons, a young reserve squad of a La Liga club, a LaLiga123 team, an Iranian team, and a survey of European coaches answering for players with greater match involvement. None are collegiate, and sport demands may differ.",
+      "claimIds": [
+        "C8",
+        "C10",
+        "C12",
+        "C14",
+        "C15",
+        "C16",
+        "C19",
+        "C29"
+      ]
+    },
+    {
+      "text": "Travel and congestion inside the microcycle were not studied in the starter and non-starter periodization data, and the review states there is no direct research on the combined effects of sleep disruption and travel on concurrent training. The effect of resistance training intensity on later sessions has not been directly investigated.",
+      "claimIds": [
+        "C13",
+        "C34",
+        "C3"
+      ]
+    },
+    {
+      "text": "The strength dosing guidance comes from a narrative review citing other analyses. The sleep evidence is a small pilot in speed skaters, who mostly did not follow the intervention, compared against an earlier dataset.",
+      "claimIds": [
+        "C4",
+        "C5",
+        "C7",
+        "C25"
+      ]
+    }
+  ],
+  "whatCouldChange": [
+    {
+      "text": "Prospective or controlled studies in collegiate team sports testing near-maximal speed at D-2 versus mid-week could resolve the timing question.",
+      "claimIds": [
+        "C8",
+        "C9",
+        "C10"
+      ]
+    },
+    {
+      "text": "Studies that include travel days and a single field session within the microcycle would improve transfer to this context.",
+      "claimIds": [
+        "C13",
+        "C34"
+      ]
+    },
+    {
+      "text": "Direct tests of how heavy resistance work affects later speed or conditioning sessions would sharpen strength placement.",
+      "claimIds": [
+        "C3",
+        "C2"
+      ]
+    }
+  ],
+  "evidenceTension": {
+    "text": "In retrospective multi-team data, no match hamstring injuries occurred when exposures above 95% of individual maximal sprinting speed happened at D-2. Those authors cite their earlier survey in which 75% of practitioners programmed maximal speed work on D-3 alongside high-speed running for 6- and 7-day turnarounds. One elite team's own practice data showed MD-2 had the least high-speed running, and its authors recommend keeping high-speed work mid-week. In the coach survey, sprint training was usually done on MD-3 rather than MD-2, and the survey authors, citing other literature, note that some methodologies prioritize sprint efforts on MD-2 while others taper. The metrics differ: one study uses individual near-maximal thresholds, the other absolute speed bands. Professional judgment (not tested by the cited evidence): the 48 to 72 hour recovery estimate for high-speed running that the review cites is relevant when weighing late-week placement.",
+    "claimIds": [
+      "C8",
+      "C9",
+      "C28",
+      "C10",
+      "C11",
+      "C30",
+      "C18",
+      "C2"
+    ]
+  },
+  "sources": [
+    {
+      "libraryId": "1932",
+      "sourceFile": "Managing Fatigue in Team Sports - A Brief Review of Concurrent Training Effects Within the Microcycle.pdf",
+      "citation": "Grammenou M, Nulty CD. Managing Fatigue in Team Sports: A Brief Review of Concurrent Training Effects Within the Microcycle. Strength and Conditioning Journal. 2025;47(5):589-600.",
+      "year": 2025,
+      "doi": "10.1519/ssc.0000000000000903",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "1841",
+      "sourceFile": "Timing-based strategies to minimize the impact of long-haul travel on sleep - A pilot study in elite athletes traveling for competition.pdf",
+      "citation": "Varesco G, Renaud-Roy A, Bieuzen F, Pattyn N, Simonelli G. Timing-based strategies to minimize the impact of long-haul travel on sleep: A pilot study in elite athletes traveling for competition. Physiol Rep. 2025;13:e70654.",
+      "year": 2025,
+      "doi": "10.14814/phy2.70654",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "212",
+      "sourceFile": "Exposures to near to maximal speed running bouts during different turnarounds in elite football - Association with match hamstring injuries.pdf",
+      "citation": "Buchheit M, Settembre M, Hader K, McHugh D. Exposures to near-to-maximal speed running bouts during different turnarounds in elite football: association with match hamstring injuries. Biology of Sport. 2023;40(4):1057–1067.",
+      "year": 2023,
+      "doi": "10.5114/biolsport.2023.125595",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "269",
+      "sourceFile": "High speed running distance and frequency in football training - When and how are they stimulated in a microcycle.pdf",
+      "citation": "Marín, K., & Castellano, J. (2023). High-speed running distance and frequency in football training: When and how are they stimulated in a microcycle? International Journal of Sports Science & Coaching, 18(4), 1132–1141.",
+      "year": 2023,
+      "doi": "10.1177/17479541221107982",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "1864",
+      "sourceFile": "Two periodization strategies in professional football and their influence on accumulated training load and its distribution - Differences between starters and non-starters.pdf",
+      "citation": "Marín K, Castellano J. Two periodization strategies in professional football and their influence on accumulated training load and its distribution: Differences between starters and non-starters. J Sports Sci. 2024.",
+      "year": 2024,
+      "doi": "10.1080/02640414.2024.2318061",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "473",
+      "sourceFile": "Accumulative weekly load in a professional soccer team - With special reference to match playing time and game position.pdf",
+      "citation": "Casamichana D, Martín-García A, Gómez Díaz A, et al. Accumulative weekly load in a professional football team: With special reference to match playing time and game position. Biology of Sport. 2022;39(1):115-124.",
+      "year": 2022,
+      "doi": "10.5114/biolsport.2021.102924",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "484",
+      "sourceFile": "Comparisons of new body load and metabolic power average workload indices between starters and non-starters - A full-season study in professional soccer players.pdf",
+      "citation": "Nobari H, Praça GM, Clemente FM, et al. Comparisons of new body load and metabolic power average workload indices between starters and non-starters: A full-season study in professional soccer players. Proceedings of the Institution of Mechanical Engineers, Part P: Journal of Sports Engineering and Technology. 2021;235(2):105-113.",
+      "year": 2021,
+      "doi": "10.1177/1754337120974873",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "743",
+      "sourceFile": "Weekly programming of hamstring-related training contents in European professional soccer.pdf",
+      "citation": "Gómez-Piqueras P, Martínez-Serrano A, Freitas TT, Gómez Díaz A, Loturco I, Giménez E, et al. Weekly Programming of Hamstring-Related Training Contents in European Professional Soccer. Sports. 2024;12(3):73.",
+      "year": 2024,
+      "doi": "10.3390/sports12030073",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "495",
+      "sourceFile": "Effect of training day match and length of the microcycle on the worst-case scenarios in professional soccer players.pdf",
+      "citation": "Oliva-Lozano JM, Gómez-Carmona CD, Rojas-Valverde D, Fortes V, Pino-Ortega J. Effect of training day, match, and length of the microcycle on the worst-case scenarios in professional soccer players. Research in Sports Medicine. 2021. Published online ahead of print.",
+      "year": 2021,
+      "doi": "10.1080/15438627.2021.1895786",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Full-text screened and published"
+    },
+    {
+      "libraryId": "14",
+      "sourceFile": "A commentary of factors related to player availability and its influence on performance in elite team sports.pdf",
+      "citation": "Calleja-González J, Mallo J, Cos F, et al. A commentary of factors related to player availability and its influence on performance in elite team sports. Front Sports Act Living. 2023;4:1077934.",
+      "year": 2023,
+      "doi": "10.3389/fspor.2022.1077934",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "302",
+      "sourceFile": "Implementing the Reverse Acute to Chronic Workload Ratio Model to Improve Movement Capacity and Roster Availability - An Example Using Data from the NFL.pdf",
+      "citation": "Short T, Yamada PM. Implementing the Reverse Acute to Chronic Workload Ratio Model to Improve Movement Capacity and Roster Availability: An Example Using Data from the NFL. Int J Strength Cond. 2025;5(1).",
+      "year": 2025,
+      "doi": "10.47206/ijsc.v5i1.425",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    },
+    {
+      "libraryId": "396",
+      "sourceFile": "Monitoring the reconditioning of the injured football player with field-based measures - A case study following ACL reconstruction.pdf",
+      "citation": "Buchheit M, Sandua M, Gray A, Hader K, Monnot D, Volante J, Delafosse F. Monitoring the reconditioning of the injured football player with field-based measures: A case study following ACL reconstruction. Aspetar Sports Medicine Journal. 2023:374-381.",
+      "year": 2023,
+      "doi": "",
+      "fullTextReviewed": true,
+      "libraryRecordReview": "Legacy published record; library summary not full-text reviewed"
+    }
+  ],
+  "library": {
+    "asOf": "2026-12-22",
+    "records": 2037,
+    "publishedRecords": 2037,
+    "matchesPublished": true,
+    "sourcesAvailable": 1886,
+    "sourcesExpected": 1888,
+    "uncommittedChanges": false
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "text": "A narrative review for team sport practitioners lists intensity, volume, session order and recovery intervals between sessions as essential training variables. It names travel, sleep and nutrition as nontraining variables that play a role in fatigue.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 1,
+          "excerpt": "there are essential training variables to consider, including intensity, volume, session order, and recovery intervals between sessions. In addition, nontraining variables such as travel, sleep, and nutrition play a role in the fatigue experienced while training and competing."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "text": "Citing earlier work, the review states that for repeated all-out running up to and including maximal sprinting speed, central and peripheral fatigue seem to take 48 to 72 hours to recover. It says this is similar to heavy resistance exercise, printed in the source as '.80% 1RM'.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 4,
+          "excerpt": "up to and including maximal sprinting speed (MSS) (12,88). Interestingly, both central and peripheral fatigue seem to take between 48 and 72 hours to recover, in a similar manner to heavy (.80% 1RM) resistance exercise (100)."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "text": "The review notes that the effects of different resistance training intensities on subsequent conditioning or sport-specific sessions have not been directly investigated.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 4,
+          "excerpt": "Surprisingly, the effects of various RT intensities on subsequent conditioning or sports-specific training sessions have not been directly investigated."
+        }
+      ]
+    },
+    {
+      "id": "C4",
+      "text": "The review cites a meta-analysis by Androulakis-Korakakis et al. in resistance-trained men reporting that as little as 1 set per exercise, performed 3 times per week at 70 to 85% 1RM with a high perception of effort, can improve strength. The review suggests this minimum effective dose may be a default when accumulated volume is very high or when strength adaptations are less important than endurance or skill training.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "according to the analysis by Androulakis-Korakakis et al. (2), as little as 1 set per exercise performed 3 times per week between 70-85% 1 RM can improve strength in trained athletes."
+        },
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "performed at high intensity (load . 70% 1RM) and a high perception of effort based on a meta-analysis by Androulakis-Korakakis et al. (2)."
+        },
+        {
+          "libraryId": "1932",
+          "page": 10,
+          "excerpt": "The minimum effective training dose required to increase 1rm strength in resistance-trained men: A systematic review and meta-analysis."
+        },
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "The minimum effective dose may, therefore, be useful for practitioners to default to during periods when accumulated training volumes are deemed very high or in periods where RT adaptations are deemed less important"
+        }
+      ]
+    },
+    {
+      "id": "C5",
+      "text": "The review cites Cuthbert et al., who suggest that lower volumes spread across multiple sessions may minimize interference between strength, endurance and power sessions within a microcycle.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "explored the related but distinct concepts of microdosing and minimum effective dosing of exercise within team sport contexts as a framework and suggest that lower volumes spread across multiple sessions may minimize interference between strength, endurance, and power sessions within a microcycle."
+        }
+      ]
+    },
+    {
+      "id": "C6",
+      "text": "Citing earlier work, the review states that effects of acute sleep loss seem mixed, but there seems to be a clear pattern of worsening sleep in the days leading to competition. It says this, combined with travel, can further exacerbate the negative effect of sleep loss on performance.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 8,
+          "excerpt": "On the contrary, the effects of acute sleep loss seem to be mixed (32,40), but there seems to be a clear pattern of worsening sleeping patterns the days leading to competition (29)"
+        },
+        {
+          "libraryId": "1932",
+          "page": 8,
+          "excerpt": "which in combination with travel can further exacerbate the negative effect of sleep loss on performance."
+        }
+      ]
+    },
+    {
+      "id": "C7",
+      "text": "In a pilot of a timing-based sleep intervention in 10 speed skaters after long-haul travel to competition in Asia, compared with an earlier dataset of 19 participants from the same group's previous study, time in bed was similar but the authors report an overall 51 minutes of additional sleep for the first 5 days.",
+      "evidence": [
+        {
+          "libraryId": "1841",
+          "page": 5,
+          "excerpt": "Solid circles (blue shading; n = 10) represent the speed skaters from the intervention group. Empty circles (n = 19) represent participants from Varesco et al. (2024)."
+        },
+        {
+          "libraryId": "1841",
+          "page": 6,
+          "excerpt": "Importantly, we observed a similar time in bed for both datasets, but an overall 51 min of additional sleep for the first 5 days in Asia in the present study."
+        }
+      ]
+    },
+    {
+      "id": "C8",
+      "text": "Retrospective data covered 36 team-seasons from 16 elite teams in top European football leagues (627 players, 96 non-contact time-loss match hamstring injuries). Irrespective of turnaround length, there were no match hamstring injuries when training exposures above 95% of maximal sprinting speed occurred at D-2. Injuries still happened when players were not exposed, or when exposures occurred at D-3 or earlier.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "Retrospective data from 36 team-seasons (16 elite teams performing in top European leagues) were analyzed (627 players, 96 non-contact time loss match hamstring injuries)."
+        },
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "irrespective of the turnaround length, there were no match hamstring injuries when > 95% MSS exposures occurred at D-2, while in contrast, injuries still happened when players were not exposed at all, or when these exposures occurred at D-3 and/or earlier within the turnaround."
+        }
+      ]
+    },
+    {
+      "id": "C9",
+      "text": "The authors state their observational design precludes examining causal relationships, and say programming above-95% MSS exposures at D-2 may help mitigate match hamstring injury occurrences in elite football. They also report that for half of the turnarounds examined, there were no match hamstring injuries when players had above-95% MSS exposures in training.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "While the present observational study design precludes the examination of causal relationships, the programming of > 95% MSS exposures at D-2 may help mitigate match hamstring injury occurrences in elite football."
+        },
+        {
+          "libraryId": "212",
+          "page": 1,
+          "excerpt": "For half of the turnarounds examined, there were no match hamstring injuries when players were exposed to running bouts > 95% MSS during training (e.g., injury rates: 0; CI: 0-15)."
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "In GPS training data from one elite professional football team, the central days (MD-5, MD-4 and MD-3) accumulated more high-speed, very high-speed and sprint running than post-match days (MD-6, MD-7) and pre-match days (MD-2, MD-1). MD-2 required the least stimulus.",
+      "evidence": [
+        {
+          "libraryId": "269",
+          "page": 1,
+          "excerpt": "the central days (MD-5, MD-4 and MD-3) accumulated more stimulus in HSR, VHSR and SPR compared to the post sessions (MD-6 and MD-7) and pre-match (MD-2 and MD-1) where the MD-2 was the day that required the least stimuli from the players"
+        },
+        {
+          "libraryId": "269",
+          "page": 8,
+          "excerpt": "the distribution of locomotive variables HSR, VHSR and SPR in different types of competitive football Mis for the same elite team, it is not without its limitations."
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "The same authors recommend stimulating high-speed running mid-week, away from both the previous and the next match. They caution that generalizing the results depends above all on the training philosophy set by staff.",
+      "evidence": [
+        {
+          "libraryId": "269",
+          "page": 8,
+          "excerpt": "Our results underline the importance of stimulating highspeed running (e.g. HSR, VHSR and SPR) in the training process, especially on mid-week days, thus distancing it from both the previous match (allowing the players to recover) and the following one (not jeopardizing their competition performance)"
+        },
+        {
+          "libraryId": "269",
+          "page": 8,
+          "excerpt": "a generalisation of the results should be treated with caution, due to these depending, above all, on the training philosophy established by staff."
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "In a professional La Liga squad, the MD+1 session for starters was regeneration with gym work, while non-starters (under 60 minutes or not played) did field sessions with small-sided games and tasks reproducing high-intensity demands. The authors suggest training non-starters on MD+1 if conditions allow and the compensatory session could not be done on match day.",
+      "evidence": [
+        {
+          "libraryId": "1864",
+          "page": 3,
+          "excerpt": "The MD+1 session for starters aimed at regeneration with gym work, while non-starters replicated competition loads in field sessions that included small-sided games and specifics tasks to reproduce high-intensity demands"
+        },
+        {
+          "libraryId": "1864",
+          "page": 8,
+          "excerpt": "If the conditions allow it, and the compensatory session for the non-starters players could not be carried out on the match-day, we suggest training on MD+1 (the day after the match)"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "The same study was limited to 6- and 7-day microcycles and did not cover microcycle variations caused by match congestion or team travel.",
+      "evidence": [
+        {
+          "libraryId": "1864",
+          "page": 7,
+          "excerpt": "the study is limited to only two types of micro-cycles with 6or 7-day rotations, overlooking variations in micro-cycle structures due to match congestion and team travel."
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "In 24 professional outfield football players from a reserve squad of a La Liga club, monitored by GPS in training and official matches, players with more match playing time had higher accumulated weekly load for most variables.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 1,
+          "excerpt": "Twenty-four professional outfield football players were monitored by GPS devices during training sessions and official matches"
+        },
+        {
+          "libraryId": "473",
+          "page": 1,
+          "excerpt": "This study revealed that players (as a whole o per demarcation) with more match playing time had a higher accumulative weekly load for most of the variables"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "In 21 professional soccer players in Iran monitored across a season, the authors state that non-starters may lack high-intensity demands if they follow the same training as starters, and that their training workloads should be increased.",
+      "evidence": [
+        {
+          "libraryId": "484",
+          "page": 1,
+          "excerpt": "Twenty-one professional soccer players (age: 28.27 6 3.78 years) were monitored throughout a season in the highest level of professional football Premier League in Iran."
+        },
+        {
+          "libraryId": "484",
+          "page": 8,
+          "excerpt": "non-starters may experience a lack of highintensity demands if they follow the same training regimen as starters. As such, the training workloads of these players should be increased"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "In a survey of strength and conditioning coaches of professional European soccer teams, there was no strong consensus, but there was a trend for certain hamstring-demanding exercises on MD-4 and MD-3. In the two days after the match, teams did not usually use high hamstring neuromuscular demand tasks.",
+      "evidence": [
+        {
+          "libraryId": "743",
+          "page": 1,
+          "excerpt": "Although there is no strong consensus in this regard, there does seem to be a trend when applying certain exercises, especially on the days matchday-4 and matchday-3."
+        },
+        {
+          "libraryId": "743",
+          "page": 14,
+          "excerpt": "In summary, during the two days following the game (MD + 1 and MD + 2), teams do not usually use high neuromuscular demand tasks for the hamstrings."
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The survey authors cite earlier work recommending that players with limited match participation perform high neuromuscular demand tasks, particularly high-speed activities, to reduce workload gaps with more frequent participants.",
+      "evidence": [
+        {
+          "libraryId": "743",
+          "page": 12,
+          "excerpt": "Nevertheless, it is recommended for players with limited participation in competitive matches to perform such high neuromuscular demand tasks, particularly those involving high-speed activities, to mitigate discrepancies in workload between this group and their more frequently participating counterparts [47]."
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The survey authors cite other literature in noting that on MD-2 some methodologies, such as tactical periodization, prioritize speed and sprint efforts, while others prefer recovery and tapering on that day.",
+      "evidence": [
+        {
+          "libraryId": "743",
+          "page": 13,
+          "excerpt": "Two days before the next game (MD-2), some methodologies like tactical periodization prioritize speed and sprint efforts [61]. This vision is not shared by other methodologies that prefer to use recovery and tapering strategies on this day of the week"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In a cohort study of professional soccer players across four competitive mesocycles in LaLiga123, peak-demand (worst-case scenario) values in training did not meet match-day demands.",
+      "evidence": [
+        {
+          "libraryId": "495",
+          "page": 2,
+          "excerpt": "A cohort study was designed for four competitive mesocycles in LaLiga123."
+        },
+        {
+          "libraryId": "495",
+          "page": 12,
+          "excerpt": "Besides, the WCS from training days did not meet the demands of MD."
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "Those authors suggest that peak-demand training programs, such as 1 to 10 minute drills on MD-4 or MD-3 that simulate match peak demands, may be useful. They add that future studies need to check whether such sessions gradually lead to a performance decline through overtraining.",
+      "evidence": [
+        {
+          "libraryId": "495",
+          "page": 12,
+          "excerpt": "specific WCS training programmes (e.g., includ­ ing 1 min to 10-min training drills in MD-4 or MD-3 in order to simulate WCS from MD) may be useful to attenuate the effect of the high demands of MD"
+        },
+        {
+          "libraryId": "495",
+          "page": 12,
+          "excerpt": "Nonetheless, future studies need to investigate if training sessions, which are focused on the development of such high- intensity actions to simulate the match demands, may gradually lead the player to experience a decrease in performance due to overtraining"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "A commentary on elite team sport availability recommends complementing quantitative monitoring with qualitative assessments such as perceived exertion and wellness, and limiting reports to a few key, complementary metrics. Citing earlier work, it also recommends considering how stress markers differ between players who start sequential matches and those on the bench.",
+      "evidence": [
+        {
+          "libraryId": "14",
+          "page": 5,
+          "excerpt": "Complementing quantitative methods (e.g., number of actions, distance covered, acceleration/decelerations) with qualitative assessments (e.g., perceived exertion, wellness)."
+        },
+        {
+          "libraryId": "14",
+          "page": 5,
+          "excerpt": "Simplifying the information when reporting, limiting it to a few key and complementary metrics (65)."
+        },
+        {
+          "libraryId": "14",
+          "page": 5,
+          "excerpt": "Taking into consideration how physiological stress and physiological and biochemical markers are affected when the same players start in sequential matches and how they differ from those who remain on the bench (67, 68)."
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The commentary recommends improving communication among players, coaches and medical staff, citing earlier work that there is often little agreement between players and coaches on return-to-play decisions.",
+      "evidence": [
+        {
+          "libraryId": "14",
+          "page": 6,
+          "excerpt": "Improving the prevention process and communication among players, coaches and medical staff, because there is often little agreement between players and coaches regarding return-to-play decisions (74)."
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "An NFL modeling example presents the Reverse ACWR as a way to set pre-season training progressions. Its authors note that ACWR can be calculated several ways and that each method has its own limitations.",
+      "evidence": [
+        {
+          "libraryId": "302",
+          "page": 6,
+          "excerpt": "The Reverse ACWR Model provides a systematic approach to determine pre-season training progressions to achieve position-specific movement capacity."
+        },
+        {
+          "libraryId": "302",
+          "page": 3,
+          "excerpt": "practitioners need to be aware that there are different ways that ACWR can be implemented (i.e., coupled traditional ACWR, uncoupled traditional ACWR, week-to-week ACWR, exponentially weighted moving average ACWR) and each method has its own set of limitations."
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "In a single professional football case after ACL reconstruction, all conditioning in the first rehabilitation phase was off-leg, aimed at preserving fitness while allowing post-surgery recovery. The authors emphasize continuous collaboration within the multidisciplinary team.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "During the first rehabilitation phase (Figure 3), all the conditioning is performed off-leg anyway. The objective of this phase is fitness preservation/ limiting deconditioning while allowing proper post-surgery recovery and treatment8."
+        },
+        {
+          "libraryId": "396",
+          "page": 8,
+          "excerpt": "we need to emphasize the continuous and parallel collaboration that is always required within the multidisciplinary team."
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "In the speed skating pilot, the authors report that athletes overall were unable to follow the recommended bedtimes, contrary to their hypothesis.",
+      "evidence": [
+        {
+          "libraryId": "1841",
+          "page": 6,
+          "excerpt": "Following recommendations, we observed two main results: first athletes overall were unable to follow them, contradicting our hypotheses."
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "The D-2 authors suggest D-2 near-maximal speed exposures may concern the entire squad for 6- to 8-day turnarounds but only substitutes for 3- to 5-day turnarounds. If D-2 were used, they say D-4 and D-3 need tailoring so players do not reach D-2 with excessive neuromuscular fatigue.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 9,
+          "excerpt": "those D-2 exposures may concern the entire squad for long turn- arounds (i.e., 6- to 8-d), they may only concern subs for 3- to 5-d turnarounds"
+        },
+        {
+          "libraryId": "212",
+          "page": 10,
+          "excerpt": "IfD-2wastobethemostappropriatedayfornear-to-MSSexposures, the programming of the other days of the week needs to be tailored accordingly (i.e., D-4 and D-3), so that players do not reach D-2 with excessive levels of neuromuscular fatigue"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "In pooled 4- to 8-day turnarounds, above-95% MSS exposure at D-2 occurred in 480 player-turnarounds with 0 match hamstring injuries, at D-1 in 215 with 2 injuries, and no exposure in 11168 with 46 injuries. The difference between D-2 and D-1 was unclear because of very few D-1 injuries.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 5,
+          "excerpt": "at D-2, n = 480 and 0 injuries; at D-1, n = 215 and 2 injuries, and no exposure throughout the turnaround, n = 11168 and 46 injuries."
+        },
+        {
+          "libraryId": "212",
+          "page": 8,
+          "excerpt": "The difference in injury rate between exposures at D-2 vs. D-1 was unclear, likely due to the very low num- ber of injuries for the latter (n = 2"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "The D-2 authors cite their earlier practitioner survey, in which 75% of practitioners reported programming maximal speed work on the same day as high-speed running (D-3) for 6- and 7-day turnarounds.",
+      "evidence": [
+        {
+          "libraryId": "212",
+          "page": 9,
+          "excerpt": "75% of practitioners reported to program MSS on the same day as HSR (D-3) for both 6- and 7-day turnovers (see Figure 7)."
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "In the coach survey, respondents answered only for exercises recommended for players with more significant involvement in the most recent match.",
+      "evidence": [
+        {
+          "libraryId": "743",
+          "page": 4,
+          "excerpt": "While completing the questionnaire, the SCCs of each team were required to respond, considering solely the exercises recommended for players who had a more significant involvement in the most recent game played."
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "In the coach survey, on MD-4 most practitioners used specific force situations and tasks with frequent high-intensity accelerations and decelerations but not speed-related tasks, and sprint training was usually done by most teams on MD-3 rather than MD-2.",
+      "evidence": [
+        {
+          "libraryId": "743",
+          "page": 14,
+          "excerpt": "Four days before the next match (MD-4), the tasks that simulate specific force situations and those where high-intensity accelerations and decelerations appear frequently are used by the majority of practitioners."
+        },
+        {
+          "libraryId": "743",
+          "page": 14,
+          "excerpt": "On the other hand, during this day the teams do not use speed-related tasks."
+        },
+        {
+          "libraryId": "743",
+          "page": 14,
+          "excerpt": "Sprint training is also usually carried out by most teams during MD-3 and not MD-2, as tactical periodization recommends."
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "The review recommends a low velocity loss of about 10 to 20% as a set completion threshold, saying it can stimulate improvements while reducing recovery time and stress over the next 24 to 48 hours compared with a higher threshold.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "Therefore, a low VL (;10-20%) is recommended as a set completion threshold. This approach can stimulate improvements while reducing recovery time and stress in the following 24-48 hours, compared with a higher velocity threshold."
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "As an alternative to velocity loss, the review describes an RPE stop, for example 2 to 4 sets of 5 at 85% 1RM ending at RPE 7 or RIR 3. It notes this is limited by experience with RPE and RIR and by training age, and that scarce data in field sport athletes limit confidence.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "such as 2-4 sets of 5 repetitions at 85% 1RM, which terminates at RPE 7 or RIR 3."
+        },
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "the use of a subjective gauge of proximity to failure on an exercise is limited by experience using RPE and RIR, and resistance training age"
+        },
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "This scarcity of data limits the confidence in recommending these methods despite emerging evidence of their long-term benefits within RT (35)."
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "Citing earlier work, the review suggests moderate volumes of about 12 weekly sets per muscle group or movement pattern to increase the rate of adaptation while minimizing acute recovery demands.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 5,
+          "excerpt": "In general, moderate RT volumes in the region of 12 weekly sets per muscle group/movement pattern (90) could be prescribed to increase the rate of RT adaptation while minimizing the acute recovery demands."
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "The review states that travel management recommendations rely mainly on expert opinion and practical experience, and that there is no direct research on the cumulative effects of sleep disruption and travel on concurrent training.",
+      "evidence": [
+        {
+          "libraryId": "1932",
+          "page": 7,
+          "excerpt": "Presently, recommendations for management strategies predominantly rely on expert opinions (48,85) and accumulated practical experience (23,69)."
+        },
+        {
+          "libraryId": "1932",
+          "page": 8,
+          "excerpt": "It is important to note that there is no direct research investigating the cumulative effects of sleep disruption and travel demands on CT"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "The NFL modeling authors cite literature linking an ACWR above 1.6 to a greater proportion of injuries in American football, but state that practitioners now see no magic threshold, and that their method complements rather than replaces athlete monitoring.",
+      "evidence": [
+        {
+          "libraryId": "302",
+          "page": 3,
+          "excerpt": "Within the sport of American football, current literature implies that an ACWR greater than 1.6 is associated with a greater proportion of injuries.13"
+        },
+        {
+          "libraryId": "302",
+          "page": 3,
+          "excerpt": "Thus, practitioners have shifted to believe there is no magic number or threshold, due to the complex interactions of mediators and moderators.25"
+        },
+        {
+          "libraryId": "302",
+          "page": 3,
+          "excerpt": "the Reverse ACWR Method is designed to be a complementary tool that does not replace athlete monitoring practices."
+        }
+      ]
+    },
+    {
+      "id": "C37",
+      "text": "In the ACL case report, reintroduction to team training used partial sessions, taking part in only some drills, complemented by tailored gym, HIIT, pitch work, or recovery and treatment.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 3,
+          "excerpt": "this often refers to “partial training sessions” (e.g., the player takes only part in some but not all drills of the session, plays small-sided games but as a floater), that are either complemented by a tailored gym, HIIT, pitch work, or recovery and treatment16."
+        }
+      ]
+    },
+    {
+      "id": "C38",
+      "text": "In the ACL case report, heart rate in the last minute of a 4-minute submaximal run, as a percentage of maximum, was used as a simple, indirect marker of relative fitness.",
+      "evidence": [
+        {
+          "libraryId": "396",
+          "page": 6,
+          "excerpt": "The heart rate sustained during the last minute of effort (HRex, expressed as a % of maximal heart rate) provides a very simple and practical and indirect marker of relative (generic) conditioning/fitness level20."
+        }
+      ]
+    },
+    {
+      "id": "C39",
+      "text": "The reserve-squad authors suggest MD-1, MD and MD+1 could be the most appropriate sessions to compensate for the absence of competitive stimulus.",
+      "evidence": [
+        {
+          "libraryId": "473",
+          "page": 9,
+          "excerpt": "Thus, the MD-1, MD and MD+1 sessions could be the most appropriate sessions to try to compensate for the absence of competitive stimulus"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "The seven-day window contains one competition and one travel block.",
+    "The team sport has intermittent high-speed demands broadly similar to soccer.",
+    "Athletes in modified participation train within plans set by treating clinicians."
+  ],
+  "coverageGaps": [
+    "No collegiate or female team sport data on microcycle allocation of strength, speed, conditioning and recovery.",
+    "No studies of microcycles that combine travel with only one full-team field session. The review states there is no direct research on combined sleep disruption and travel effects on concurrent training.",
+    "No validated individual in-season progress, hold or adjust criteria. The review offers set-level velocity-loss and RPE-stop thresholds, and the NFL modeling paper discusses ACWR ranges, but none are tested for these decisions.",
+    "No controlled or prospective tests of near-maximal speed timing (D-2 versus mid-week)."
+  ],
+  "leads": [],
+  "drafter": {
+    "version": "1.6.0",
+    "composer": "claude -p (claude-opus-5-5)",
+    "criticPass": true,
+    "sourcesInPack": [
+      "1932",
+      "212",
+      "269",
+      "396",
+      "1276",
+      "495",
+      "1841",
+      "448",
+      "1864",
+      "302",
+      "14",
+      "473",
+      "484",
+      "743"
+    ],
+    "claimsProposed": 38,
+    "claimsRemoved": 0,
+    "notes": [
+      "Corrected page for C12 excerpt from 7 to 8.",
+      "Corrected page for C13 excerpt from 6 to 7.",
+      "Corrected page for C19 excerpt from 11 to 12.",
+      "Corrected page for C20 excerpt from 11 to 12.",
+      "Realigned C20 excerpt to exact source text.",
+      "Corrected page for C20 excerpt from 11 to 12.",
+      "Realigned C20 excerpt to exact source text.",
+      "Realigned C26 excerpt to exact source text.",
+      "Realigned C26 excerpt to exact source text.",
+      "Realigned C27 excerpt to exact source text."
+    ]
+  }
+}
