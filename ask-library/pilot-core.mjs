@@ -90,6 +90,64 @@ function validateStatement(errors, statement, path, claimIds, { allowEmpty = fal
   }
 }
 
+// A pattern screen for names and individual medical details (contract: prohibited input).
+// It refuses, it never rewrites.
+// shortcut: patterns cannot see a lone first name with no possessive, a lowercase name, a nickname,
+// a name that is also an ordinary word ("Will Smith") or an individual described in other words; the pilot lead reads every question before drafting.
+const POSITIONS = "quarterback|punter|kicker|setter|libero|pitcher|catcher|goalkeeper|goalie|point guard|linebacker|cornerback|receiver|running back|lineman|tight end|forward|guard|midfielder|striker|defender|sprinter|hurdler|jumper|thrower|freshman|sophomore|junior|senior|athlete|player";
+const PRIVATE_PATTERNS = [
+  ["an email address or phone number", /[^\s@]+@[^\s@]+\.\w{2,}|\b\d{3}[-. )]\s?\d{3}[-. ]\d{4}\b/],
+  ["a date", /\b\d{1,2}\/\d{1,2}\/\d{2,4}\b|\b(19|20)\d\d-\d\d-\d\d\b|\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}\b/],
+  ["a medical record detail", /\b(MRN|SSN|DOB|date of birth|medical record (number|shows)|clinical notes? (say|show|state)s?|(was|been) diagnosed|(MRI|x-ray|CT scan) (show(s|ed)?|reveal(s|ed)?|report(s|ed)?))\b/i],
+  ["one person (write about a group instead)", new RegExp(`\\b(our|my) (starting )?(${POSITIONS})\\b|\\b(a|an|one|the) (${POSITIONS}|safety) (who )?(tore|strained|sprained|broke|fractured|ruptured|dislocated|had surgery|is recovering)\\b`, "i")],
+  ["one person (write about a group instead)", /\b(he|she|him|his|her|hers)\b|\b(a|an|our|my) \d{2}[- ]year[- ]old\b|\b(jersey|player|athlete) (number |no\. ?|#)\d{1,3}\b|(^|\s)#\d{1,3}\b/i],
+];
+// Capitalized words that are sport-science or ordinary terms, not names.
+const NOT_A_NAME = new Set(("a after all an and any are as at before big both can could do does during each for from given how if in is it its may "
+  + "might must no not of on or our should since that the their these this those to under until we what when where whether which while who why will with would "
+  + "achilles athletic athletics australian baylor bowl copenhagen conference division english european football basketball baseball softball volleyball soccer tennis golf "
+  + "track field hooper index nordic hamstring fracture olympic olympics american strength conditioning sports sport science performance health "
+  + "medicine return play high low speed running collegiate college university women men female male team season january february march april june july august september october november december "
+  + "monday tuesday wednesday thursday friday saturday sunday rating perceived exertion yo-yo intermittent recovery test lower upper body league premier national international association "
+  + "player athlete load week day training match game coach staff").split(" "));
+
+export function screenPrivateDetails(text) {
+  const value = String(text ?? "").replace(/’/g, "'");
+  const found = PRIVATE_PATTERNS.filter(([, pattern]) => pattern.test(value)).map(([label]) => label);
+  const names = value.replace(/\b(Tommy John|Jones fracture)\b/g, "");
+  const isNameWord = (word) => !NOT_A_NAME.has(word.toLowerCase());
+  const pairs = [...names.matchAll(/(?=\b([A-Z][a-z]+(?:[-']?[A-Z]?[a-z]+)*) ([A-Z][a-z]+(?:[-']?[A-Z]?[a-z]+)*)\b)/g)];
+  const possessives = [...names.matchAll(/\b([A-Z][a-z]+)'s\b/g)];
+  if (
+    pairs.some((match) => isNameWord(match[1].replace(/'s$/, "")) && isNameWord(match[2].replace(/'s$/, "")))
+    || possessives.some((match) => isNameWord(match[1]))
+    || /\b[A-Z]\. ?[A-Z][a-z]{2,}\b/.test(names.replace(/\bU\.S\.[A-Za-z]*/g, ""))
+  ) {
+    found.push("what looks like a person's name");
+  }
+  return [...new Set(found)];
+}
+
+// Warnings for the library a brief was drafted from (MUST-PASS row 9).
+export function libraryWarnings(library) {
+  if (!isObject(library) || !cleanString(library.asOf)) {
+    return ["Library date not recorded. Treat this brief as possibly built on an old or partial library."];
+  }
+  const warnings = [];
+  if (!Number.isInteger(library.publishedRecords)) {
+    warnings.push("Could not compare with the published library. This brief may be built on an old one.");
+  } else if (library.matchesPublished !== true) {
+    warnings.push(`Library differs from the published one (${library.records} records used, ${library.publishedRecords} published).`);
+  }
+  if (!(library.sourcesAvailable >= library.sourcesExpected)) {
+    warnings.push(`Partial library: ${library.sourcesAvailable} of ${library.sourcesExpected} source files were available.`);
+  }
+  if (library.uncommittedChanges !== false) {
+    warnings.push("The library had unsaved (uncommitted) changes when this brief was drafted.");
+  }
+  return warnings;
+}
+
 export function createPilotId(prefix, now = new Date(), random = Math.random) {
   const date = now.toISOString().slice(0, 10).replaceAll("-", "");
   const suffix = Math.floor(random() * 0x100000)
@@ -145,6 +203,9 @@ export function validateBriefRequest(request) {
   if (!isObject(request.decisionContext)) {
     errors.push("decisionContext must be an object.");
   } else {
+    if (Object.keys(request.decisionContext).some((key) => !REQUEST_CONTEXT_FIELDS.includes(key))) {
+      errors.push(`decisionContext may only contain: ${REQUEST_CONTEXT_FIELDS.join(", ")}.`);
+    }
     for (const field of REQUEST_CONTEXT_FIELDS) {
       if (typeof request.decisionContext[field] !== "string") {
         errors.push(`decisionContext.${field} must be a string.`);
@@ -152,6 +213,15 @@ export function validateBriefRequest(request) {
         errors.push(`decisionContext.${field} must not exceed 300 characters.`);
       }
     }
+  }
+
+  const screened = [
+    ["practicalQuestion", request.practicalQuestion],
+    ...REQUEST_CONTEXT_FIELDS.map((field) => [`decisionContext.${field}`, request.decisionContext?.[field]]),
+  ];
+  for (const [path, text] of screened) {
+    // The matched text is not repeated, so a name does not travel into logs.
+    for (const label of screenPrivateDetails(text)) errors.push(`${path} appears to contain ${label}. Remove it and ask again.`);
   }
 
   if (request.deidentifiedAttestation !== true) {
@@ -285,6 +355,19 @@ export function validateDecisionBrief(brief) {
       validateBriefStatement(statement, `${collection}[${index}]`);
     }
   }
+
+  if (isCoverageGap) {
+    if (brief.actions?.length > 0) errors.push("A Coverage Gap brief must not offer actions.");
+    for (const key of ["monitoring", "guardrails"]) {
+      if ((Array.isArray(brief[key]) ? brief[key] : []).some((item) => !(item?.claimIds?.length > 0))) {
+        errors.push(`A Coverage Gap brief may only carry ${key} that cite a claim.`);
+      }
+    }
+  }
+  if (brief.coverageGaps !== undefined && !(Array.isArray(brief.coverageGaps) && brief.coverageGaps.every((gap) => typeof gap === "string"))) {
+    errors.push("coverageGaps must be an array of strings.");
+  }
+  warnings.push(...libraryWarnings(brief.library));
 
   if (brief.evidenceTension !== null) {
     validateBriefStatement(brief.evidenceTension, "evidenceTension");

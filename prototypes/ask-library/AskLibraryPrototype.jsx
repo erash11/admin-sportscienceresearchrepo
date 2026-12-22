@@ -3,7 +3,9 @@ import demoBrief from "../../docs/ask-library-pilot/examples/brief.example.json"
 import {
   createBriefFeedback,
   createBriefRequest,
+  libraryWarnings,
   prepareBriefForDelivery,
+  validateBriefRequest,
   validateBriefFeedback,
 } from "../../ask-library/pilot-core.mjs";
 
@@ -147,6 +149,7 @@ function IntakeScreen({
   isDemo,
   onOpenBrief,
   importErrors,
+  requestErrors,
 }) {
   return (
     <main id="top" className="intake-page">
@@ -278,6 +281,11 @@ function IntakeScreen({
             <p className="field-error" id="privacy-error" role="alert">
               Confirm the request is de-identified before creating the pilot packet.
             </p>
+          )}
+          {requestErrors.length > 0 && (
+            <div className="field-error" role="alert">
+              {requestErrors.map((message) => <p key={message}>{message}</p>)}
+            </div>
           )}
 
           <div className="intake-submit-row">
@@ -458,6 +466,31 @@ function ConfidenceRationale({ confidence, sourceCount }) {
   );
 }
 
+function ClaimList({ claimIds, brief }) {
+  return brief.claims.filter((claim) => claimIds.includes(claim.id)).map((claim) => (
+    <div className="claim" key={claim.id}>
+      <p>{claim.text}</p>
+      {claim.evidence.map((evidence) => (
+        <blockquote key={`${evidence.libraryId}-${evidence.page}-${evidence.excerpt}`}>
+          “{evidence.excerpt}” <cite>Library ID {evidence.libraryId}, PDF page {evidence.page}</cite>
+        </blockquote>
+      ))}
+    </div>
+  ));
+}
+
+// The claims behind one or more statements, one click away.
+function Support({ statements, brief }) {
+  const claimIds = statements.flatMap((statement) => statement?.claimIds ?? []);
+  if (claimIds.length === 0) return null;
+  return (
+    <details className="source-excerpts">
+      <summary>Show evidence</summary>
+      <ClaimList claimIds={claimIds} brief={brief} />
+    </details>
+  );
+}
+
 function SourceCard({ source, index }) {
   const supports = source.claims.map((claim) => claim.text);
 
@@ -469,12 +502,10 @@ function SourceCard({ source, index }) {
           Library ID {source.libraryId} · {source.year} · Full-text reviewed
         </div>
         <h3>{source.citation}</h3>
-        {supports.length > 0 && (
-          <p><strong>Supports:</strong> {supports.join(" ")}</p>
-        )}
         {source.claims.length > 0 && (
           <details className="source-excerpts">
-            <summary>View source-grounded excerpts</summary>
+            <summary>View claims and excerpts</summary>
+            <p><strong>Supports:</strong> {supports.join(" ")}</p>
             {source.claims.flatMap((claim) => (
               claim.evidence.map((evidence) => (
                 <blockquote key={`${claim.id}-${evidence.page}-${evidence.excerpt}`}>
@@ -735,6 +766,22 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
   const [shareOpen, setShareOpen] = useState(false);
   const [reviewState, setReviewState] = useState("idle");
   const brief = delivery.brief;
+  // A closed <details> does not print. Open the statements and each source's claim list for paper;
+  // styles.css leaves the excerpts out of print, so the printed brief stays readable.
+  useEffect(() => {
+    const opened = [];
+    const open = () => {
+      document.querySelectorAll(".brief-masthead details:not([open]), .brief-page details.evidence-details:not([open]), .source-card details:not([open])")
+        .forEach((element) => { element.open = true; opened.push(element); });
+    };
+    const close = () => opened.splice(0).forEach((element) => { element.open = false; });
+    window.addEventListener("beforeprint", open);
+    window.addEventListener("afterprint", close);
+    return () => {
+      window.removeEventListener("beforeprint", open);
+      window.removeEventListener("afterprint", close);
+    };
+  }, []);
   const createdDate = new Intl.DateTimeFormat("en-US", {
     month: "short",
     day: "numeric",
@@ -755,17 +802,31 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
     );
   }
 
+  // Safety caveats stay open: guardrails, or the limitations when a brief has none.
+  const cautions = brief.guardrails.length > 0 ? brief.guardrails : brief.limitations;
+
   return (
     <main id="top" className="brief-page">
       <section className="brief-masthead">
         <div>
           <div className="section-kicker">{brief.status} Brief / {brief.reviewStatus}</div>
           <h1>{brief.practicalQuestion}</h1>
-          <div className="context-line">
-            {brief.contextItems.map((item) => (
-              <span key={item.field} title={item.label}>{item.value}</span>
-            ))}
-          </div>
+          {brief.contextItems.length > 0 && (
+            <details className="source-excerpts">
+              <summary>Decision Context used</summary>
+              <div className="context-line">
+                {brief.contextItems.map((item) => (
+                  <span key={item.field} title={item.label}>{item.value}</span>
+                ))}
+              </div>
+            </details>
+          )}
+          {brief.library?.asOf && (
+            <p className="library-date">Library as of {brief.library.asOf} · {brief.library.records} records</p>
+          )}
+          {libraryWarnings(brief.library).map((warning) => (
+            <p className="library-warning" role="alert" key={warning}>{warning}</p>
+          ))}
         </div>
         <div className={`brief-actions ${isImported ? "delivery-actions" : ""}`}>
           {isImported ? (
@@ -828,11 +889,19 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
                 <span>Evidence confidence</span>
                 <strong>{brief.evidenceConfidence.tier}</strong>
               </div>
-              <p>{brief.evidenceConfidence.rationale}</p>
+              <details className="evidence-details">
+                <summary>Why this is {brief.evidenceConfidence.tier} confidence</summary>
+                <p className="confidence-explanation">{brief.evidenceConfidence.rationale}</p>
+                <ConfidenceRationale
+                  confidence={brief.evidenceConfidence}
+                  sourceCount={brief.sourceCount}
+                />
+              </details>
             </div>
 
             <h2>Bottom line</h2>
             <p className="bottom-line">{brief.bottomLine.text}</p>
+            <Support statements={[brief.bottomLine]} brief={brief} />
 
             <div className={`direction-block ${brief.isCoverageGap ? "coverage-gap" : ""}`}>
               <span>{brief.hasRecommendedDirection ? "Recommended Direction" : "Decision boundary"}</span>
@@ -840,9 +909,10 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
                 {brief.hasRecommendedDirection
                   ? brief.recommendedDirection.text
                   : brief.isCoverageGap
-                    ? "No direction is offered because the Evidence Library does not contain enough relevant source-grounded evidence."
-                    : "No preferred direction is offered at Limited confidence. Use the options and guardrails below to support staff judgment."}
+                    ? "No direction is offered: the library sources checked do not hold enough relevant source-grounded evidence."
+                    : "Limited confidence: no preferred direction. Treat the actions as options."}
               </p>
+              <Support statements={[brief.recommendedDirection]} brief={brief} />
             </div>
           </section>
 
@@ -851,29 +921,44 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
               <div className="brief-section-label">Act</div>
               <h2>Put it into the week</h2>
               {brief.actions.length > 0 && (
-                <div className="action-ledger">
-                  {brief.actions.map((action, index) => (
-                    <div key={`${index}-${action.text}`}>
-                      <span>{String(index + 1).padStart(2, "0")}</span>
-                      <h3>{action.title || `Action ${index + 1}`}</h3>
-                      <p>{action.text}</p>
-                    </div>
-                  ))}
-                </div>
+                <>
+                  <p>Open an action for its conditions before using it.</p>
+                  <ol className="action-list">
+                    {brief.actions.map((action, index) => (
+                      <li key={`${index}-${action.text}`}>
+                        {action.title ? (
+                          <details className="evidence-details">
+                            <summary>{action.title}</summary>
+                            <p>{action.text}</p>
+                            <ClaimList claimIds={action.claimIds} brief={brief} />
+                          </details>
+                        ) : (
+                          <>
+                            <p>{action.text}</p>
+                            <Support statements={[action]} brief={brief} />
+                          </>
+                        )}
+                      </li>
+                    ))}
+                  </ol>
+                </>
               )}
 
               {brief.monitoring.length > 0 && (
-                <>
-                  <h3 className="subsection-title">Monitoring considerations</h3>
+                <details className="evidence-details">
+                  <summary>Monitoring considerations</summary>
                   <div className="monitoring-table" role="table" aria-label="Monitoring considerations">
                     {brief.monitoring.map((item, index) => (
                       <div role="row" key={`${index}-${item.text}`}>
                         <strong role="cell">{item.label || `Signal ${index + 1}`}</strong>
-                        <span role="cell">{item.text}</span>
+                        <span role="cell">
+                          {item.text}
+                          <Support statements={[item]} brief={brief} />
+                        </span>
                       </div>
                     ))}
                   </div>
-                </>
+                </details>
               )}
             </section>
           )}
@@ -882,36 +967,45 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
             <div className="brief-section-label">Boundaries</div>
             <div className="boundary-grid">
               <div>
-                <h2>{brief.evidenceTension ? "Where the evidence disagrees" : "Critical limitation"}</h2>
-                <p>
-                  {brief.evidenceTension?.text
-                    || brief.limitations[0]?.text
-                    || "No material Evidence Tension was recorded for this brief."}
-                </p>
+                {brief.evidenceTension && (
+                  <>
+                    <h2>Where the evidence disagrees</h2>
+                    <p>{brief.evidenceTension.text}</p>
+                    <Support statements={[brief.evidenceTension]} brief={brief} />
+                  </>
+                )}
+                {(brief.coverageGaps ?? []).length > 0 && (
+                  <>
+                    <h2>Gaps in this brief</h2>
+                    <ul className="detail-list">
+                      {brief.coverageGaps.map((gap) => <li key={gap}>{gap}</li>)}
+                    </ul>
+                  </>
+                )}
               </div>
               <div className="caution-box">
                 <span>Guardrails</span>
                 <ul>
-                  {(brief.guardrails.length > 0 ? brief.guardrails : brief.limitations)
-                    .map((item) => <li key={item.text}>{item.text}</li>)}
+                  {cautions.map((item) => (
+                    <li key={item.text}>
+                      {item.text}
+                      <Support statements={[item]} brief={brief} />
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
 
-            <details className="evidence-details" open>
-              <summary>Why this is {brief.evidenceConfidence.tier} confidence</summary>
-              <p className="confidence-explanation">{brief.evidenceConfidence.rationale}</p>
-              <ConfidenceRationale
-                confidence={brief.evidenceConfidence}
-                sourceCount={brief.sourceCount}
-              />
-            </details>
-
-            {brief.limitations.length > 0 && (
+            {brief.limitations.length > 0 && cautions !== brief.limitations && (
               <details className="evidence-details">
                 <summary>Critical limitations</summary>
                 <ul className="detail-list">
-                  {brief.limitations.map((item) => <li key={item.text}>{item.text}</li>)}
+                  {brief.limitations.map((item) => (
+                    <li key={item.text}>
+                      {item.text}
+                      <Support statements={[item]} brief={brief} />
+                    </li>
+                  ))}
                 </ul>
               </details>
             )}
@@ -920,7 +1014,12 @@ function BriefScreen({ sourceBrief, isImported, onRefine }) {
               <details className="evidence-details">
                 <summary>What could change this direction</summary>
                 <ul className="detail-list">
-                  {brief.whatCouldChange.map((item) => <li key={item.text}>{item.text}</li>)}
+                  {brief.whatCouldChange.map((item) => (
+                    <li key={item.text}>
+                      {item.text}
+                      <Support statements={[item]} brief={brief} />
+                    </li>
+                  ))}
                 </ul>
               </details>
             )}
@@ -968,6 +1067,7 @@ export default function AskLibraryPrototype() {
   const [screen, setScreen] = useState("intake");
   const [error, setError] = useState(false);
   const [privacyError, setPrivacyError] = useState(false);
+  const [requestErrors, setRequestErrors] = useState([]);
   const [requestPacket, setRequestPacket] = useState(null);
   const [activeBrief, setActiveBrief] = useState(null);
   const [briefOrigin, setBriefOrigin] = useState("");
@@ -982,6 +1082,7 @@ export default function AskLibraryPrototype() {
 
   const setField = (field, value) => {
     setForm((current) => ({ ...current, [field]: value }));
+    setRequestErrors([]);
     if (field === "question" && value.trim()) setError(false);
     if (field === "deidentifiedAttestation" && value) setPrivacyError(false);
   };
@@ -1047,6 +1148,9 @@ export default function AskLibraryPrototype() {
       document.getElementById("deidentified-attestation")?.focus();
       return;
     }
+    const refusals = validateBriefRequest(createBriefRequest(form)).errors;
+    setRequestErrors(refusals);
+    if (refusals.length > 0) return;
     if (!form.phase) {
       setScreen("clarify");
       return;
@@ -1059,6 +1163,7 @@ export default function AskLibraryPrototype() {
     setForm(EMPTY_FORM);
     setError(false);
     setPrivacyError(false);
+    setRequestErrors([]);
     setRequestPacket(null);
     setActiveBrief(null);
     setBriefOrigin("");
@@ -1089,6 +1194,7 @@ export default function AskLibraryPrototype() {
           isDemo={form.question.trim() === DEMO_FORM.question}
           onOpenBrief={openBriefFile}
           importErrors={importErrors}
+          requestErrors={requestErrors}
         />
       )}
       {screen === "clarify" && (

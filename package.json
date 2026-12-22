@@ -8,7 +8,7 @@
     "prototype": "vite --config vite.prototype.config.js --open",
     "prototype:build": "vite build --config vite.prototype.config.js",
     "pilot:start": "node scripts/start-ask-library-pilot.mjs",
-    "test:pilot": "node --test scripts/tests/ask-library-pilot-core.test.mjs scripts/tests/ask-library-drafter.test.mjs",
+    "test:pilot": "node --test scripts/tests/ask-library-pilot-core.test.mjs scripts/tests/ask-library-drafter.test.mjs scripts/tests/ask-library-composer.test.mjs",
     "test:publication": "node --test scripts/tests/publication-candidate.test.mjs",
     "pilot:check": "npm run test:pilot && node scripts/ask-library-pilot.mjs check-examples",
     "pilot:request": "node scripts/ask-library-pilot.mjs request",

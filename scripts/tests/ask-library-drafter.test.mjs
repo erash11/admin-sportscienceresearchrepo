@@ -186,3 +186,39 @@ test("buildEvidencePack keeps page numbers and parseComposerJson tolerates fence
   assert.equal(pack[0].passages[0].page, 1);
   assert.deepEqual(parseComposerJson("Here:\n```json\n{\"a\":1}\n```"), { a: 1 });
 });
+
+test("a Coverage Gap the draft declares itself gives no direction from uncited text", async () => {
+  // A stubbed model answer from its own knowledge for a question the library cannot answer.
+  const fromMemory = draft({
+    claims: [],
+    evidenceConfidence: { tier: "Coverage Gap", rationale: "The pack holds nothing that addresses this question.", dimensions: {} },
+    bottomLine: { text: "Increase training load this week.", claimIds: "C1" },
+    recommendedDirection: { text: "Add two sprint sessions.", claimIds: [] },
+    actions: [{ title: "Load", text: "Increase training load.", claimIds: [] }],
+    monitoring: [{ label: "Sleep", text: "Track sleep and push on if normal.", claimIds: [] }],
+    guardrails: [{ text: "Keep pushing unless pain exceeds five.", claimIds: [] }],
+    evidenceTension: null,
+    limitations: [{ text: "Push on despite this.", claimIds: [] }],
+    whatCouldChange: [{ text: "Add more if it feels easy.", claimIds: [] }],
+    coverageGaps: ["No source on this question."],
+  });
+  const { brief, validation } = await finalizeDraft({ draft: fromMemory, request, papersById, readPage, pageCount, briefId: "ATL-B-20261222-GAP01", createdAt: "2026-12-22T00:00:00.000Z" });
+  assert.equal(validation.valid, true, validation.errors.join("; "));
+  assert.equal(brief.evidenceConfidence.tier, "Coverage Gap");
+  assert.equal(brief.recommendedDirection, null);
+  assert.deepEqual([brief.actions, brief.monitoring, brief.guardrails, brief.whatCouldChange], [[], [], [], []]);
+  assert.deepEqual(brief.limitations.map((item) => item.text), ["No source on this question."]);
+  assert.doesNotMatch(brief.bottomLine.text, /Increase training load/);
+  assert.deepEqual(brief.coverageGaps, ["No source on this question."]);
+});
+
+test("uncited advice does not reach the gap list that staff see", async () => {
+  const mixed = draft({
+    actions: [{ title: "Load", text: "Increase training load.", claimIds: [] }],
+    guardrails: [{ text: "Stop training after five minutes.", claimIds: [] }],
+  });
+  const { brief } = await finalizeDraft({ draft: mixed, request, papersById, readPage, pageCount, briefId: "ATL-B-20261222-GAP02", createdAt: "2026-12-22T00:00:00.000Z" });
+  assert.ok(!brief.coverageGaps.includes("Increase training load."));
+  assert.ok(!brief.coverageGaps.includes("Stop training after five minutes."));
+  assert.ok(!brief.actions.some((action) => action.text === "Increase training load."));
+});

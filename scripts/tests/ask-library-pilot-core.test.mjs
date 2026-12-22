@@ -5,6 +5,7 @@ import {
   createBriefFeedback,
   createBriefRequest,
   evaluatePilot,
+  libraryWarnings,
   prepareBriefForDelivery,
   validateBriefFeedback,
   validateBriefRequest,
@@ -342,4 +343,43 @@ test("resolveZoteroBridge accepts a command on PATH and warns on a path that can
   const folder = resolveZoteroBridge({ ZOTERO_BRIDGE_COMMAND: process.cwd() });
   assert.equal(folder.command, process.cwd());
   assert.match(folder.warning, /not a runnable file/);
+});
+
+// Every name below is made up.
+test("refuses a request with a name or an individual medical detail", () => {
+  for (const [field, text] of [
+    ["practicalQuestion", "How should Marlon Testerfield return after an ACL reconstruction?"],
+    ["practicalQuestion", "Should we rest Testerfield's knee during this competition week?"],
+    ["practicalQuestion", "Our quarterback strained a hamstring. When should sprinting restart?"],
+    ["constraints", "MRN 448812, surgery on 3/14/2026"],
+    ["practicalQuestion", "How should John Smith return to running after surgery?"],
+    ["practicalQuestion", "How should Jordan McDonald return to running after surgery?"],
+    ["practicalQuestion", "Our linebacker tore an ACL yesterday. What comes first?"],
+  ]) {
+    const bad = field === "practicalQuestion"
+      ? { ...request, practicalQuestion: text }
+      : { ...request, decisionContext: { ...request.decisionContext, [field]: text } };
+    const result = validateBriefRequest(bad);
+    assert.equal(result.valid, false, text);
+    assert.ok(!result.errors.join(" ").includes("Testerfield"), "the name is not repeated in errors");
+  }
+  const extra = { ...request, decisionContext: { ...request.decisionContext, note: "anything" } };
+  assert.equal(validateBriefRequest(extra).valid, false, "unknown context fields are refused");
+  for (const text of [
+    "What is the rehab progression after Tommy John surgery in collegiate baseball pitchers?",
+    "What are return-to-sport criteria after ACL reconstruction for collegiate soccer athletes?",
+    "Does the Nordic Hamstring Exercise reduce injury in Australian Rules Football?",
+  ]) {
+    assert.deepEqual(validateBriefRequest({ ...request, practicalQuestion: text }).errors, []);
+  }
+});
+
+test("warns when the library is unrecorded, old or partial", () => {
+  const current = { asOf: "2026-12-22", records: 10, publishedRecords: 10, matchesPublished: true, sourcesAvailable: 9, sourcesExpected: 9, uncommittedChanges: false };
+  assert.deepEqual(libraryWarnings(current), []);
+  assert.match(libraryWarnings(undefined)[0], /not recorded/);
+  assert.match(libraryWarnings({ ...current, matchesPublished: false, publishedRecords: 12 })[0], /differs from the published/);
+  assert.match(libraryWarnings({ ...current, publishedRecords: null })[0], /Could not compare/);
+  assert.match(libraryWarnings({ ...current, sourcesAvailable: 3 })[0], /Partial library/);
+  assert.match(libraryWarnings({ ...current, uncommittedChanges: true })[0], /uncommitted/);
 });

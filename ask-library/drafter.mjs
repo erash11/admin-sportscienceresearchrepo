@@ -8,7 +8,7 @@
 
 import { CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
 
-export const DRAFTER_VERSION = "1.4.0";
+export const DRAFTER_VERSION = "1.5.0";
 
 const STOPWORDS = new Set(
   ("a about above after again against all am an and any are as at be because been before being below between both but by "
@@ -356,7 +356,7 @@ function stripDashes(value) {
 // Turn a composer draft into a brief that satisfies the pilot contract. `readPage(sourceFile,
 // page)` returns original page text. Any claim whose excerpts cannot be found is removed, and
 // statements that lose all support are removed with it.
-export async function finalizeDraft({ draft, request, papersById, readPage, pageCount, briefId, createdAt, leads = [], composer = {}, libraryReview = () => "" }) {
+export async function finalizeDraft({ draft, request, papersById, readPage, pageCount, briefId, createdAt, leads = [], composer = {}, libraryReview = () => "", library = null }) {
   const notes = [];
   const draftClean = stripDashes(draft ?? {});
   const keptClaims = [];
@@ -444,6 +444,11 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
       notes.push(`Removed ${label}: it cites no claim.`);
       return null;
     }
+    if (!ids.length && !/^(limitations|whatCouldChange)/.test(label)) {
+      // The gap list is shown to staff, so uncited advice must not travel into it.
+      notes.push(`Removed ${label}: it cites no claim.`);
+      return null;
+    }
     if (!ids.length) {
       unsupportedGapNotes.push(text);
       notes.push(`Moved ${label} to coverageGaps: it cites no claim.`);
@@ -487,13 +492,19 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   }
 
   if (directionLost) downgraded = true;
-  let bottomLine = downgraded || gapByVerification ? null : fixStatement(draftClean.bottomLine, "bottomLine");
+  // A Coverage Gap bottom line that cites nothing is free text, which could give a direction from model
+  // knowledge (MUST-PASS row 4), so it is replaced with the fixed sentence below.
+  const cites = (statement) => Array.isArray(statement?.claimIds) && statement.claimIds.length > 0;
+  const uncitedGap = isGap && !cites(draftClean.bottomLine);
+  // A Coverage Gap keeps only statements that cite a claim; coverageGaps names what is missing.
+  const citedOnly = (list) => (isGap ? statementList(list).filter(cites) : list);
+  let bottomLine = downgraded || gapByVerification || uncitedGap ? null : fixStatement(draftClean.bottomLine, "bottomLine");
   if (!bottomLine) {
     bottomLine = keptClaims.length
       ? { text: "The library holds only partial evidence for this question; see the claims and limitations before acting.", claimIds: keptClaims.map((claim) => claim.id) }
       : gapByVerification
         ? { text: "No claim in this draft was source-verified, so this brief cannot answer the question. The library may still hold evidence that the draft did not quote correctly.", claimIds: [] }
-        : { text: "The Evidence Library does not contain source-verified evidence that addresses this question.", claimIds: [] };
+        : { text: "The library sources checked for this question hold no source-verified evidence that addresses it.", claimIds: [] };
     notes.push("bottomLine was rebuilt after verification.");
   }
 
@@ -504,17 +515,17 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   }
   const limitations = gapByVerification
     ? [{ text: "No claim in this draft was source-verified; this says nothing about evidence the draft did not quote correctly or did not find.", claimIds: [] }]
-    : fixList(draftClean.limitations, "limitations");
-  const whatCouldChange = gapByVerification ? [] : fixList(draftClean.whatCouldChange, "whatCouldChange");
+    : fixList(citedOnly(draftClean.limitations), "limitations");
+  const whatCouldChange = gapByVerification ? [] : fixList(citedOnly(draftClean.whatCouldChange), "whatCouldChange");
   // After a downgrade or a verification-made Coverage Gap, the draft's actions, monitoring and
   // guardrails were written as a course for evidence that is gone: they are dropped, not reworded.
   const dropCourse = downgraded || gapByVerification;
   if (dropCourse && statementList(draftClean.actions).length + statementList(draftClean.monitoring).length + statementList(draftClean.guardrails).length) {
     notes.push("Removed the draft's actions, monitoring and guardrails: they were written for evidence or a direction that failed verification.");
   }
-  const actions = dropCourse ? [] : fixList(draftClean.actions, "actions");
-  const monitoring = dropCourse ? [] : fixList(draftClean.monitoring, "monitoring");
-  const guardrails = dropCourse ? [] : fixList(draftClean.guardrails, "guardrails");
+  const actions = dropCourse || isGap ? [] : fixList(draftClean.actions, "actions");
+  const monitoring = dropCourse ? [] : fixList(citedOnly(draftClean.monitoring), "monitoring");
+  const guardrails = dropCourse ? [] : fixList(citedOnly(draftClean.guardrails), "guardrails");
   const coverageGaps = [...new Set([
     ...(gapByVerification ? ["This draft produced no source-verified evidence for this question; a new draft or a manual library search may still find some."] : []),
     ...(gapByVerification ? [] : Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps : []).map(String).filter(Boolean),
@@ -573,6 +584,7 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
     whatCouldChange,
     evidenceTension,
     sources,
+    ...(library ? { library } : {}),
     claims: keptClaims,
     assumptions: (Array.isArray(draftClean.assumptions) ? draftClean.assumptions : []).map(String).filter(Boolean),
     coverageGaps,

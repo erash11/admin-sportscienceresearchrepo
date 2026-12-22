@@ -9,9 +9,10 @@
 // written by another operator agent from the --pack-only prompt.
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
-import { auditDecisionBrief, validateBriefRequest } from "../ask-library/pilot-core.mjs";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import { auditDecisionBrief, libraryWarnings, validateBriefRequest } from "../ask-library/pilot-core.mjs";
 import {
   DRAFTER_VERSION,
   buildComposerPrompt,
@@ -82,16 +83,75 @@ function allPages(sourceFile) {
   return Array.from({ length: total }, (_, i) => extractPage(sourceFile, i + 1, "default"));
 }
 
-function compose(prompt, model) {
-  const result = spawnSync(
-    "claude",
-    // On Windows the CLI is a .cmd shim that must run through the shell, so the empty tool list is quoted.
-    ["-p", "--model", model, "--tools", process.platform === "win32" ? '""' : "", "--no-session-persistence", "--output-format", "text"],
-    { input: prompt, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024, timeout: 15 * 60 * 1000, shell: process.platform === "win32" },
-  );
+const PUBLISHED_LIBRARY = "https://raw.githubusercontent.com/erash11/SportScienceResearchRepo/master/papers.json";
+
+// What the brief was drafted from, so it can show the library date and warn when old or partial.
+async function librarySnapshot(papers) {
+  const git = (...args) => spawnSync("git", ["-C", repoRoot, ...args], { encoding: "utf8", windowsHide: true });
+  const status = git("status", "--porcelain", "--", "papers.json", "paper-taxonomy.json");
+  const withSource = papers.filter((paper) => localSourceFile(paper));
+  let published = null;
+  try {
+    const response = await fetch(PUBLISHED_LIBRARY, { signal: AbortSignal.timeout(60000) });
+    if (response.ok) published = await response.json();
+  } catch {
+    // Offline: the brief says it could not compare.
+  }
+  return {
+    asOf: String(git("log", "-1", "--format=%cs", "--", "papers.json").stdout ?? "").trim(),
+    records: papers.length,
+    publishedRecords: Array.isArray(published) ? published.length : null,
+    matchesPublished: JSON.stringify(published) === JSON.stringify(papers),
+    sourcesAvailable: withSource.filter((paper) => fs.existsSync(sourcePath(localSourceFile(paper)))).length,
+    sourcesExpected: withSource.length,
+    uncommittedChanges: status.status !== 0 || status.stdout.trim() !== "",
+  };
+}
+
+const COMPOSER_SYSTEM = "You draft and check evidence briefs from the source text you are given. Reply with one JSON object only.";
+// What the login needs; every other ANTHROPIC_* and CLAUDE* variable is dropped so no API key,
+// other endpoint or parent-session setting reaches the child.
+const LOGIN_ENV = new Set(["CLAUDE_CODE_OAUTH_TOKEN", "CLAUDE_CONFIG_DIR"]);
+
+export function composerEnv(env = process.env) {
+  const kept = Object.entries(env).filter(([key]) => LOGIN_ENV.has(key) || !/^(ANTHROPIC|CLAUDE)/i.test(key));
+  return { ...Object.fromEntries(kept), DISABLE_PROMPT_CACHING: "1" };
+}
+
+// Tool-less, no MCP servers, no settings and an empty folder: without these each call carried
+// hundreds of thousands of input tokens of tool schemas and instructions.
+export function compose(prompt, model) {
+  const windows = process.platform === "win32";
+  // On Windows the CLI is a .cmd shim that must run through the shell, so arguments are quoted.
+  const quote = (value) => (windows ? `"${value}"` : value);
+  const empty = fs.mkdtempSync(path.join(os.tmpdir(), "atl-compose-"));
+  let result;
+  try {
+    result = spawnSync(
+      "claude",
+      ["-p", "--model", model, "--system-prompt", quote(COMPOSER_SYSTEM), "--tools", quote(""),
+        "--strict-mcp-config", "--setting-sources", quote(""), "--no-session-persistence", "--output-format", "json"],
+      { input: prompt, encoding: "utf8", windowsHide: true, maxBuffer: 64 * 1024 * 1024, timeout: 15 * 60 * 1000, shell: windows, cwd: empty, env: composerEnv() },
+    );
+  } finally {
+    fs.rmSync(empty, { recursive: true, force: true });
+  }
   if (result.error) throw new Error(`Composer failed to start: ${result.error.message}`);
-  if (result.status !== 0) throw new Error(`Composer exited ${result.status}: ${String(result.stderr).slice(0, 500)}`);
-  return result.stdout;
+  let reply;
+  try {
+    reply = JSON.parse(result.stdout);
+  } catch {
+    throw new Error(`Composer exited ${result.status}: ${String(result.stderr).slice(0, 500)}`);
+  }
+  if (result.status !== 0 || reply.is_error || typeof reply.result !== "string") {
+    throw new Error(`Composer exited ${result.status}: ${String(reply.result ?? result.stderr).slice(0, 500)}`);
+  }
+  const usage = reply.usage ?? {};
+  return {
+    text: reply.result,
+    inputTokens: (usage.input_tokens ?? 0) + (usage.cache_creation_input_tokens ?? 0) + (usage.cache_read_input_tokens ?? 0),
+    outputTokens: usage.output_tokens ?? 0,
+  };
 }
 
 function briefIdFor(requestId) {
@@ -147,13 +207,19 @@ async function run() {
 
   const fromDraft = option("--from-draft");
   const model = option("--model") || DEFAULT_MODEL;
-  const raw = fromDraft ? fs.readFileSync(fromDraft, "utf8") : compose(prompt, model);
   const saveDrafts = option("--save-drafts");
   const save = (name, text) => {
     if (!saveDrafts) return;
     fs.mkdirSync(saveDrafts, { recursive: true });
     fs.writeFileSync(path.join(saveDrafts, `${request.requestId}.${name}.txt`), text);
   };
+  const call = (name, text) => {
+    const reply = compose(text, model);
+    console.log(`Tokens ${name}: ${reply.inputTokens} input, ${reply.outputTokens} output`);
+    save(`${name}.tokens`, JSON.stringify({ model, inputTokens: reply.inputTokens, outputTokens: reply.outputTokens }));
+    return reply.text;
+  };
+  const raw = fromDraft ? fs.readFileSync(fromDraft, "utf8") : call("composer", prompt);
   save("composer", raw);
   let draft = parseComposerJson(raw);
   if (!process.argv.includes("--no-critic")) {
@@ -162,11 +228,12 @@ async function run() {
       .map((id) => papersById.get(id))
       .filter((paper) => paper && localSourceFile(paper) && fs.existsSync(sourcePath(localSourceFile(paper))))
       .map((paper) => ({ libraryId: String(paper.id), citation: paper.citation, pages: allPages(localSourceFile(paper)).map((page) => page.slice(0, 9000)) }));
-    const critic = compose(buildCriticPrompt(request, draft, fullSources), model);
+    const critic = call("critic", buildCriticPrompt(request, draft, fullSources));
     save("critic", critic);
     draft = parseComposerJson(critic);
   }
   const createdAt = new Date().toISOString();
+  const library = await librarySnapshot(papers);
   const { brief, validation } = await finalizeDraft({
     draft,
     request,
@@ -176,6 +243,7 @@ async function run() {
     briefId: briefIdFor(request.requestId),
     createdAt,
     leads: relevantLeads,
+    library,
     libraryReview: (paper) => taxonomyById.get(String(paper.id))?.reviewStatus || "Legacy published record; library summary not full-text reviewed",
     composer: { composer: fromDraft ? "operator-supplied draft" : `claude -p (${model})`, criticPass: !process.argv.includes("--no-critic"), sourcesInPack: pack.map((paper) => paper.libraryId) },
   });
@@ -190,9 +258,11 @@ async function run() {
   console.log(`${audit.valid ? "PASS" : "FAIL"} source-excerpt audit (${audit.excerptsChecked} excerpts checked)`);
   audit.errors.forEach((error) => console.log(`  ERROR: ${error}`));
   console.log(`Tier: ${brief.evidenceConfidence.tier}; claims kept ${brief.claims.length}/${brief.drafter.claimsProposed}; sources ${brief.sources.length}`);
+  libraryWarnings(library).forEach((warning) => console.log(`  LIBRARY WARNING: ${warning}`));
   brief.drafter.notes.forEach((note) => console.log(`  NOTE: ${note}`));
   console.log("A named human claim auditor must confirm interpretation fidelity before delivery.");
   if (!validation.valid || !audit.valid) process.exitCode = 1;
 }
 
-await run();
+// Imported by tests for compose(); runs only as a command.
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) await run();
