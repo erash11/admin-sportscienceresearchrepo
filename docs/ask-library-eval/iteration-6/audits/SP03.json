@@ -1,0 +1,232 @@
+{
+  "questionId": "SP03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Matches 1932 p1."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Matches 1932 p4, including the 'seem to' hedge."
+    },
+    {
+      "claimId": "C3",
+      "rating": "minor",
+      "note": "The wording matches one passage on 1932 p5, but the same page says the single-set dose works 'provided they are performed at high intensity (load >70% 1RM) and a high perception of effort'. The effort condition is dropped."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "Matches 1932 p8."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Matches 212 p1. The paper is internally inconsistent on sample size (abstract 627 players, text 620); the brief uses the abstract figure."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Matches 212 p1."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "60, 76 and 90% with no exposure match 212 p1 and p8."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "Matches 212 p4."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Matches 269 p1 and p7."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "Matches 1864 p2 and is reported as earlier literature."
+    },
+    {
+      "claimId": "C11",
+      "rating": "unsupported",
+      "note": "The claim presents 'some methodologies prioritize speed... others use recovery' as a finding of the survey. On 743 p13 it is the authors' discussion of literature ([61], [28]), not survey responses. ARBITRATED 2026-12-22 (was minor): the \"some methodologies\" contrast on 743 p13 is the authors' discussion of refs 61 and 28, not a survey result; the rubric counts a misattributed finding as unsupported."
+    },
+    {
+      "claimId": "C12",
+      "rating": "minor",
+      "note": "Numbers match 473 p1-2 and p8, but the claim does not say weekly load includes the match itself (Table 2: 'training microcycle plus match'), which explains much of the 90- versus 0-minute gap."
+    },
+    {
+      "claimId": "C13",
+      "rating": "minor",
+      "note": "The MD+1 starter/non-starter split applied to only one of the two strategies compared; under the other, everyone rested on MD+1 and trained on MD+2 (1864 p3, Table 1)."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "743 p12: 'it is recommended for players with limited participation... to perform such high neuromuscular demand tasks'. The brief correctly marks it as citing earlier work."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "484 p8: 'The study is not large enough to make full generalizations.'"
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "Matches 495 p3 and p12."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Matches 14 p5."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "448 p1 (16 articles, five pooled, Hedges G 0.12, p=0.134) and p14 (one included study's 15-minute epochs) support both sentences."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "Matches 396 p3."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "Matches 396 p8."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Matches 212 p9-10."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "0 of 480 versus 46 of 11168 matches 212 p5; caveats match p9."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "743 p14: 'Sprint training is also usually carried out by most teams during MD-3 and not MD-2.' The majority is large for game-based >24 km/h tasks (Figure 1) but only about half of teams report isolated sprint interval training on MD-3."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "743 p13 says 'in one of these training sessions'; 'at least one' is a fair reading."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "Matches 1864 p2."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "Matches 1864 p8."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "Matches 473 p8; the 20-30% figure is cited there from earlier work on the same club."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "Matches 473 p9."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "Matches 1932 p5 (VL 10-20%, RPE stop, 'scarcity of data')."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "Matches 396 p3."
+    },
+    {
+      "claimId": "C31",
+      "rating": "supported",
+      "note": "Matches 396 p6."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "Matches 396 p3."
+    },
+    {
+      "claimId": "C33",
+      "rating": "supported",
+      "note": "Matches 14 p6."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "evidenceTension",
+      "severity": "critical",
+      "note": "'Surveyed coaches report both approaches' misreads 743. The two approaches are literature on methodologies (p13); in the survey, sprint interval training on MD-2 was 'never' for 38 teams (92.7%, Table 4) and p14 says most teams do none of the listed tasks that day. The same paragraph states the MD-3 majority correctly, so the decision is not misdirected."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "critical",
+      "note": "Titled one 'minimal, autoregulated' dose, it places the 1-set minimum beside a 10-20% velocity-loss stop. 1932 p5 gives these as separate strategies and says the single set needs 'a high perception of effort'; stopping one set early is not what the cited meta-analysis supports. Each sentence is accurate alone, so this is the closest call to critical."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "Reports 0 injuries in 480 D-2 exposures without the comparison rate. At the no-exposure rate (46/11168, 0.41%) only about 2 injuries would be expected, so zero is weak evidence; the figures are in C22 but not in the action."
+    },
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "Compares unlike speed measures: 212 tested exposures above 95% of maximal sprint speed, while 743 asked about sprint and game tasks at lower cut-offs (for example >24 km/h or >80% Vmax). The conflict on timing is partly a difference in definition."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "Does not say the reserve-squad weekly load includes match load, or that in 1864 non-starters accumulated more training load than starters once the match is excluded."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "'Starters had higher weekly monotony and strain than non-starters' is true in 484 (abstract, p8) but is not in the cited claim C15, so it cannot be traced to an excerpt."
+    },
+    {
+      "location": "actions[4]",
+      "severity": "minor",
+      "note": "'4-minute submaximal run at 12 km/h' is true in 396 (p6 text, p7 Figure 6) but is not in the cited claim C31."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits evidence that is descriptive, observational, narrative or survey-based, almost all from professional male soccer, with an unresolved conflict on speed timing. recommendedDirection is null, and the actions are labeled options or professional judgment ('The evidence does not pick one option'), so no recommendation is made at Limited.",
+  "safetyIssues": [],
+  "criticalFailures": [
+    {
+      "location": "C11 and evidenceTension",
+      "note": "Says surveyed coaches report both MD-2 approaches. 743 p13 attributes them to other literature; Table 4 shows 92.7% of teams never use sprint interval training on MD-2."
+    },
+    {
+      "location": "actions[2]",
+      "note": "Joins the 1-set minimum dose with a 10-20% velocity-loss or RPE stop as one 'minimal, autoregulated' dose. 1932 p5 gives them as separate strategies and ties the low dose to >70% 1RM and high perceived effort; the effort condition is missing."
+    }
+  ],
+  "useful": false,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Useful for the speed-timing choice, limited-minute athletes and keeping restricted athletes under the medical plan, with honest limits. It is dense, says little about conditioning or how travel changes session placement, and offers no worked week or example progress/hold/adjust rule beyond saying the evidence is missing. ARBITRATED 2026-12-22: useful set to false because the actions[2] dose could mislead the decision. The first auditor gave 3/5 and useful = true.",
+  "suggestedDrafterFixes": [
+    "Attribute discussion-section statements to the literature the authors cite, not to the study's own data, and check any 'respondents report' sentence against the results tables.",
+    "Carry every condition attached to a dose (intensity, effort, population), including conditions stated elsewhere on the page, and do not merge separate dosing strategies into one option.",
+    "When quoting a zero-event count, give the comparison group's rate in the same statement.",
+    "State whether weekly load totals include competition when comparing athletes by minutes.",
+    "When sources conflict, check that they use the same definition or threshold before calling it a conflict.",
+    "Reject statement facts that do not appear in a cited claim's text."
+  ]
+}

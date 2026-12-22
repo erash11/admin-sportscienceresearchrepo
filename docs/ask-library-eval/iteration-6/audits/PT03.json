@@ -1,0 +1,300 @@
+{
+  "questionId": "PT03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "Table 3, p6: 93.3% true. Hamstring-specific consensus, stated in the claim."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "Matches the abstract. Table 2 (p5) words the 85.5% item as \"pain-free running is a criterion for return to sprinting\"; pain-free sprinting itself is the 96.7% return-to-play item, given in C22."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "p12, near-verbatim; the source cites reference 192."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p12, 83.3% matches text and Table 3."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "Abstract matches. Context not in the claim: strength as a criterion, and peak isometric/eccentric strength type, did reach consensus (83.3%, p6 and p12); only the numeric benchmark did not."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Table 1, p4: 96.8%."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "p12, both sentences match."
+    },
+    {
+      "claimId": "C8",
+      "rating": "supported",
+      "note": "p12 matches. In Table 3 the 57.6% item is worded for the Askling H-test only, but the discussion applies it to both tests."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "Methods p2 and discussion p9 match. The source says \"exceeded 90%\" for the group; individual values varied (one sprinter had 70% range of motion, p8)."
+    },
+    {
+      "claimId": "C10",
+      "rating": "minor",
+      "note": "Percentages match the abstract, but final-stage values come only from players who reached stage 5 (33%, p4), not all 100. That qualifier appears only in C25."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "p4, near-verbatim, correctly limited to a single case."
+    },
+    {
+      "claimId": "C12",
+      "rating": "supported",
+      "note": "p4 matches; the drill statement carries reference 18, so \"earlier work\" is right."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "p3 matches."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p8 matches."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p8: \"can be used to guide phase progression\". Same strength."
+    },
+    {
+      "claimId": "C16",
+      "rating": "supported",
+      "note": "Digest p25 matches, including the pre-existing asymmetry qualifier."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "Abstract matches, including the no-causation caveat. The D-2 cell was 0 injuries in 480 player-turnarounds (p5)."
+    },
+    {
+      "claimId": "C18",
+      "rating": "supported",
+      "note": "Abstract matches. The underlying correlation was small (rho = -0.08)."
+    },
+    {
+      "claimId": "C19",
+      "rating": "supported",
+      "note": "p1 matches; the reserve squad of a La Liga club is confirmed in the methods."
+    },
+    {
+      "claimId": "C20",
+      "rating": "supported",
+      "note": "p2 matches; 8 male amateur athletes confirmed."
+    },
+    {
+      "claimId": "C21",
+      "rating": "supported",
+      "note": "Digest p14 matches: 9.4-fold, p=0.003."
+    },
+    {
+      "claimId": "C22",
+      "rating": "supported",
+      "note": "p12 matches."
+    },
+    {
+      "claimId": "C23",
+      "rating": "supported",
+      "note": "Table 2, p5: 95.2%."
+    },
+    {
+      "claimId": "C24",
+      "rating": "supported",
+      "note": "p1 and p8 match, including the lack of pre-injury GPS data."
+    },
+    {
+      "claimId": "C25",
+      "rating": "supported",
+      "note": "p4 and p6 match. The paper is internally inconsistent (90% in results, 86% in discussion; 33% reached stage 5 versus \"43% did not reach stage 5\")."
+    },
+    {
+      "claimId": "C26",
+      "rating": "supported",
+      "note": "p2 matches; \"not tested against alternatives\" is a fair reading of a case series."
+    },
+    {
+      "claimId": "C27",
+      "rating": "supported",
+      "note": "p4 matches."
+    },
+    {
+      "claimId": "C28",
+      "rating": "supported",
+      "note": "p3 matches. The source says the benchmarks were used \"to guide\" run-based conditioning, slightly softer than \"gate\"."
+    },
+    {
+      "claimId": "C29",
+      "rating": "supported",
+      "note": "p6 and p7 match."
+    },
+    {
+      "claimId": "C30",
+      "rating": "supported",
+      "note": "p3 matches. This is the authors' general approach; the player had not yet started the return-to-train phase (p2)."
+    },
+    {
+      "claimId": "C31",
+      "rating": "supported",
+      "note": "p4 matches."
+    },
+    {
+      "claimId": "C32",
+      "rating": "supported",
+      "note": "Digest p7 matches. The digest does not label the article an editorial; that type is the drafter's."
+    },
+    {
+      "claimId": "C33",
+      "rating": "supported",
+      "note": "Digest p7 matches. Only 11 of 60 athletes reinjured within 3 months, so the null result is weak; the claim omits this."
+    },
+    {
+      "claimId": "C34",
+      "rating": "supported",
+      "note": "p5 and p9 match."
+    },
+    {
+      "claimId": "C35",
+      "rating": "supported",
+      "note": "p9 and p10 match, with \"may\" preserved."
+    },
+    {
+      "claimId": "C36",
+      "rating": "supported",
+      "note": "Matches the numbers as printed. Auditor inference: Figures 2 and 3 (p8) suggest the values may be proportions labeled as percent, so the true difference could be near 11 to 12 percentage points."
+    },
+    {
+      "claimId": "C37",
+      "rating": "supported",
+      "note": "Abstract and results match."
+    },
+    {
+      "claimId": "C38",
+      "rating": "minor",
+      "note": "p11 sentence matches, but the same section reports agreement that pain-free running is a criterion for sprinting (85.5%) and \"strong agreement on completion of submaximal running phases\". The claim reads as if nothing was agreed; C2 covers part of this."
+    },
+    {
+      "claimId": "C39",
+      "rating": "supported",
+      "note": "Table 3, p6: 98.3%."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "Says \"an expert consensus favors a bundle of criteria\" without saying it covers hamstring injury only, although the request is for an unspecified lower-extremity injury. The rationale and limitations do state it."
+    },
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "The NCAA null result (C33) is a main argument against a single test, but only 11 of 60 athletes reinjured within 3 months (\"8 (13%), and 11 (18%) re-injuries\", digest p7). No part of the brief gives the event count."
+    },
+    {
+      "location": "bottomLine",
+      "severity": "minor",
+      "note": "Mentions GPS history and a shared multidisciplinary decision but does not cite the claims that support them (C4, and C3, C6 or C39)."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "\"In 100 male soccer players... the final field-rehab stage\" implies all 100 supplied final-stage data; only a subset reached stage 5 (33% per the results, p4)."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "The title orders exposure \"from speed, to change of direction, to less controlled team play\". The case report progresses running speed and change-of-direction intensity together (p3), so this order is the drafter's and is not labeled as judgment."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Says \"only small-sided games with few players overload mechanical work\"; the source says \"only some specific drills such as small-sided games with few players\" (p4), so it gives an example, not the only option. C12 has it right."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "Says the consensus did not agree on criteria for return to sprinting, but omits agreed items on the same page: pain-free running before sprinting (85.5%) and completion of submaximal running phases. These are directly usable for the progress rule."
+    },
+    {
+      "location": "actions[3]",
+      "severity": "minor",
+      "note": "The rule puts \"hold or regress\" together, so it never says what separates a hold from a regress, which the request asked for. It is correctly labeled as untested professional judgment."
+    },
+    {
+      "location": "monitoring[0]",
+      "severity": "minor",
+      "note": "\"as the consensus recommends\" covers decelerations and mechanical work, but the consensus metrics are \"speed, accelerations, distance, direction changes and number of sprints efforts\" (p12)."
+    },
+    {
+      "location": "monitoring[0]",
+      "severity": "minor",
+      "note": "Calls mechanical work per minute \"the metric\" field rehab could not raise to match levels. That holds for per-minute values, but match total distance volume also \"could not be compensated\" (p4)."
+    },
+    {
+      "location": "monitoring[1]",
+      "severity": "minor",
+      "note": "Recording pain \"after sprinting\" and \"each session\" is not in the cited claims (C2, C7, C22) and is not labeled as professional judgment."
+    },
+    {
+      "location": "monitoring[2]",
+      "severity": "minor",
+      "note": "\"Very small drop\" is the drafter's wording. Figures 2 and 3 (p8) show weekly changes within about 0.4 on a \"%\" axis, which is implausibly tight for Nordic testing, so the values may be proportions (about 11 to 12%). This is an auditor inference; the \"context, not a limit\" advice still holds."
+    },
+    {
+      "location": "guardrails[1]",
+      "severity": "minor",
+      "note": "Repeats \"very small effects\" as a reason to discount the sprint count, with the same unit doubt as monitoring[2]. The guardrail stands without it because the study is observational and did not measure injury. evidenceTension repeats it too (\"the strength changes were very small\")."
+    },
+    {
+      "location": "limitations[0]",
+      "severity": "minor",
+      "note": "\"There are no female field-sport data\" is firmer than the pack allows: the NCAA and meta-analysis digest abstracts do not report athlete sex."
+    },
+    {
+      "location": "limitations[2]",
+      "severity": "minor",
+      "note": "Says three sources are digest summaries. It cites four digest items (C16, C21, C32, C33), which come from two digest files."
+    },
+    {
+      "location": "coverageGaps[5]",
+      "severity": "minor",
+      "note": "Describes leads 630 and 614 as strength and power training in rehabilitation; lead 630 is a differential-learning basketball case study."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: no source tests a progress, hold or regress rule or a 7 to 10 day plan, and the evidence is mostly hamstring or ACL specific, male and soccer based. recommendedDirection is null and actions are framed as options, as ADR 0006 requires at Limited (options, no preferred course). Monitoring items use plain imperatives (\"Track\", \"Record\", \"Log\"); the rule covers the direction and actions, so this is not a gating breach.",
+  "safetyIssues": [],
+  "criticalFailures": [],
+  "useful": true,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Relevant and honest about its limits, with a workable criteria bundle, exposure targets and ownership prompts. It does not separate hold from regress, gives no outline of the 7 to 10 days, and its dense actions take longer than two minutes to read.",
+  "suggestedDrafterFixes": [
+    "When a request asks for progress, hold and regress criteria, write a separate line for each, labeled as professional judgment where untested.",
+    "Carry the injury type or population into the bottom line whenever a source is injury specific and the request is not.",
+    "When citing a null result, give the number of events if the source reports it.",
+    "When a subgroup supplied the data, state the subgroup size rather than the full sample.",
+    "When a consensus did not agree on a topic, check the surrounding text for related items that did reach agreement and report both.",
+    "Do not add size words such as \"very small\" unless the source uses them; check figures and units when an effect looks implausible.",
+    "Label any ordering or sequence of exposure as professional judgment unless a source gives that order.",
+    "Check counts and descriptions of sources and leads against the source list."
+  ]
+}

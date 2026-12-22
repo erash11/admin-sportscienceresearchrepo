@@ -1,0 +1,22 @@
+Tokens composer: 63984 input, 18860 output
+Tokens critic: 236346 input, 30541 output
+PASS brief structure docs/ask-library-eval/iteration-6/briefs/SP03.json
+PASS source-excerpt audit (62 excerpts checked)
+Tier: Limited; claims kept 33/33; sources 11
+  LIBRARY WARNING: Partial library: 1886 of 1888 source files were available.
+  NOTE: Realigned C7 excerpt to exact source text.
+  NOTE: Corrected page for C16 excerpt from 11 to 12.
+  NOTE: Corrected page for C16 excerpt from 11 to 12.
+  NOTE: Realigned C16 excerpt to exact source text.
+  NOTE: Realigned C21 excerpt to exact source text.
+  NOTE: Realigned C21 excerpt to exact source text.
+  NOTE: Corrected page for C26 excerpt from 7 to 8.
+  NOTE: Realigned C27 excerpt to exact source text.
+A named human claim auditor must confirm interpretation fidelity before delivery.
+draft exit 0
+PASS docs/ask-library-eval/iteration-6/briefs/SP03.json
+  WARN: Partial library: 1886 of 1888 source files were available.
+brief exit 0
+PASS docs/ask-library-eval/iteration-6/briefs/SP03.json (62 excerpts checked)
+  WARN: Partial library: 1886 of 1888 source files were available.
+audit-source exit 0
