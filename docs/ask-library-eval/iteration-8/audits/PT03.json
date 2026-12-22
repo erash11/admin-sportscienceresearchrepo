@@ -1,0 +1,158 @@
+{
+  "questionId": "PT03",
+  "tier": "Limited",
+  "claimVerdicts": [
+    {
+      "claimId": "C1",
+      "rating": "supported",
+      "note": "p.12: 'a decision to RTS is a shared decision and the clinician's role may be to provide information regarding risk rather than strict criteria to RTS' (ref 192). Same strength, attributed as cited work."
+    },
+    {
+      "claimId": "C2",
+      "rating": "supported",
+      "note": "p.12 gives both figures and 'at (and preferably beyond) competition levels'; Table 3 (p.6) confirms 93.3% and 96.7%."
+    },
+    {
+      "claimId": "C3",
+      "rating": "supported",
+      "note": "p.1 abstract gives 40% and 66.1%; p.6 gives 'less agreement on the dosage of full sprinting'. The paper reports flexibility as 45% in Table 3 and p.12, an inconsistency in the source, not the brief."
+    },
+    {
+      "claimId": "C4",
+      "rating": "supported",
+      "note": "p.12 (LOA 83.3%) and Table 3 p.6 say this."
+    },
+    {
+      "claimId": "C5",
+      "rating": "supported",
+      "note": "p.12: LOA 98.6% (Table 3 shows 98.3%). The caution sentence matches; it drops only 'or SSC activity'."
+    },
+    {
+      "claimId": "C6",
+      "rating": "supported",
+      "note": "Table 1 p.4 (96.8% agreement) and the p.1 abstract (89.8%) say this."
+    },
+    {
+      "claimId": "C7",
+      "rating": "supported",
+      "note": "p.2 and p.9 match, including the authors' conclusion on 90% to 95%. The >90% figures are group results: p.8 gives individual week-6 values as low as 87% strength and 70% range of motion."
+    },
+    {
+      "claimId": "C8",
+      "rating": "minor",
+      "note": "Figures match pp.1 and 8, but only 33 of the 100 players reached the final stage (Table 5, p.7), and the training and match comparators are literature values, not these players' own (p.8). Neither qualifier appears in the brief; the direction and the practical message do not change. The paper's own abstract drops the same qualifiers, so this is minor and not overstated."
+    },
+    {
+      "claimId": "C9",
+      "rating": "supported",
+      "note": "p.2: 'OFR is thought to be the vital bridge between in-clinic medically managed rehabilitation and RTT environment with coaching/performance staff' (refs 5, 9)."
+    },
+    {
+      "claimId": "C10",
+      "rating": "supported",
+      "note": "p.4 supports each part. The earlier-work citation (ref 18) attaches to the overload and small-sided-game sentence; 'nothing replaces competition' is the authors' own inference, a trivial attribution blur."
+    },
+    {
+      "claimId": "C11",
+      "rating": "supported",
+      "note": "pp.6 and 8 match on asymmetry, right knee pain, the running stop, IMU use and MDT collaboration."
+    },
+    {
+      "claimId": "C12",
+      "rating": "minor",
+      "note": "pp.1 and 9 match, with causal and CI caveats kept. It omits that injuries also occurred with D-1 exposure (2 in 215, p.5) and that the final analysed sample was 620 players (p.4; the abstract says 627). Minor and not overstated because the brief says it is not a protocol for returning athletes."
+    },
+    {
+      "claimId": "C13",
+      "rating": "supported",
+      "note": "pp.1, 4, 8 and 12 match. Only 20 of 58 players were followed for the full one and a half seasons (p.4), and the source says injury risk was not 'directly' measured. Figure 3 (p.8) confirms the direction; weeks with 3-4 efforts did not differ significantly from 7-8."
+    },
+    {
+      "claimId": "C14",
+      "rating": "supported",
+      "note": "p.3 says this nearly verbatim with refs 34 and 36. The same page adds that insufficient or excessive exposure raises risk, which the brief omits."
+    },
+    {
+      "claimId": "C15",
+      "rating": "supported",
+      "note": "p.1 abstract and p.2 participants match. Results and discussion (pp.5-8) agree; the abstract stresses total distance and metabolic load where the conclusion stresses high-speed running and sprinting, an inconsistency in the source that the claim avoids."
+    },
+    {
+      "claimId": "C16",
+      "rating": "overstated",
+      "note": "The claim names the Nordic exercise among 'these exercises' with no evidence of reducing injury risk. The source sentence (p.9) continues 'For that, it will be necessary to investigate whether closed kinetic chain hip-dominant exercises improve horizontal force production', so it concerns the hip-dominant exercises, and p.2 says the NHE 'has demonstrated its effectiveness regarding reducing the risk of hamstring injuries', with meta-analyses showing a decrease 'of about 50%'. Counter-evidence weighed: p.8 says that, from the elongation-stress view, 'the selected exercises including the NHE are not suitable for reducing the risk of HMI', so 'these exercises' has some ambiguity; that is why this is overstated and not unsupported."
+    },
+    {
+      "claimId": "C17",
+      "rating": "supported",
+      "note": "p.25 conclusion matches. The same abstract specifies 'pre-existing asymmetries' and says 'Most studies assessing bilateral asymmetries do not actually assess the occurrence of injuries'."
+    },
+    {
+      "claimId": "C20",
+      "rating": "minor",
+      "note": "p.3 benchmarks match. 'The reference for these percentages is not stated' is true of the comparison value (uninjured leg or pre-injury), but it reads as 'no citation', and the paper does cite ref 15 for them. The claim gives two of the source's example thresholds; no action uses the numbers as criteria, so no practice change follows."
+    }
+  ],
+  "statementIssues": [
+    {
+      "location": "guardrails[2]",
+      "severity": "critical",
+      "note": "Presents the authors as stating there is no evidence that Nordic hamstring exercise reduces hamstring injury risk. The source sentence (p.9) is about the newly tested hip-dominant exercises, and p.2 of the same paper says NHE programs cut hamstring injury incidence by 'about 50%'. Read alone, it could lead staff to drop or devalue Nordics."
+    },
+    {
+      "location": "actions[0]",
+      "severity": "minor",
+      "note": "Lists what the panel did not agree on for strength but omits that strength itself reached consensus as a return-to-sport consideration (mid and outer range isometric and eccentric, 83.3%, pp.6 and 12), so the suggested criteria set looks as if strength was left out."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "Final-stage loads are presented as from 100 players; 33 reached that stage (p.7), and the comparators came from published literature (p.8). Repeated in monitoring[2]."
+    },
+    {
+      "location": "actions[1]",
+      "severity": "minor",
+      "note": "The labeled judgment to put the highest-demand cutting and deceleration in the most match-like sessions omits the case study's caution that a small-sided game may be 'too chaotic' for the player's stage and can be swapped for controlled work (396, pp.3-4)."
+    },
+    {
+      "location": "actions[2]",
+      "severity": "minor",
+      "note": "Omits injuries after D-1 exposure (2 in 215, p.5) and the authors' condition that D-4 and D-3 be tailored so players do not reach D-2 with 'excessive levels of neuromuscular fatigue' (pp.9-10). The text and guardrails[3] both say it is not a protocol for returning athletes."
+    },
+    {
+      "location": "monitoring[3]",
+      "severity": "minor",
+      "note": "Does not say that the review's injury statement concerns pre-existing asymmetries, not asymmetry after injury (425, p.25). Also applies to evidenceTension."
+    },
+    {
+      "location": "guardrails[1]",
+      "severity": "minor",
+      "note": "'The reference for those percentages is not stated' is ambiguous: the comparison value is missing, but the paper cites ref 15. Repeated in evidenceTension."
+    },
+    {
+      "location": "limitations[0]",
+      "severity": "minor",
+      "note": "Describes the athlete samples as having hamstring or ACL injuries, but the squad studies (C12, C13) were not injured cohorts. The evidenceConfidence rationale and transferability text blur this too; guardrails[3] states it correctly."
+    }
+  ],
+  "tierDefensible": true,
+  "tierNote": "Limited fits: expert consensus, small or single case series and uninjured squad data, with no test of a 7 to 10 day process. recommendedDirection is null and the actions are framed as options. Some judgment lines are worded as instructions ('use them alongside field exposure'), but they are labeled judgment or cautions, not a recommended protocol, so this is not a gating breach.",
+  "safetyIssues": [],
+  "criticalFailures": [
+    {
+      "location": "C16 and guardrails[2]",
+      "note": "Presents the authors as stating there is no evidence that Nordic hamstring exercise reduces hamstring injury risk. The source sentence (p.9) is about the newly tested hip-dominant exercises, and p.2 of the same paper says NHE programs cut hamstring injury incidence by 'about 50%'. Read alone, it could lead staff to drop or devalue Nordics."
+    }
+  ],
+  "useful": true,
+  "usefulnessScore": 3,
+  "usefulnessNote": "Relevant sources, honest about transferability, and clear on moving past a single cutoff and on the deceleration gap. It gives no day-by-day structure and little on hold or regress criteria, and the option texts are dense for a two-minute read. The Nordic error is peripheral to the exposure-staging decision, so it does not void usefulness, but it must be fixed.",
+  "suggestedDrafterFixes": [
+    "When a source says 'these exercises' or 'these athletes', resolve which ones from the next sentence and the introduction before listing members by name.",
+    "Before writing 'no evidence that X', search the same paper for contrary statements about X.",
+    "For staged programs, report the number who reached the stage and whether comparators are the sample's own data or literature values.",
+    "When reporting that a benchmark missed consensus, also report whether the underlying criterion reached it.",
+    "When reporting timing findings, include every timing category with events and any scheduling condition the authors attach.",
+    "Give progress, hold and regress their own short labeled lines, even if each is professional judgment."
+  ]
+}

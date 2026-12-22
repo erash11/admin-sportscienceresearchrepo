@@ -129,16 +129,20 @@ export function screenPrivateDetails(text) {
   return [...new Set(found)];
 }
 
+// The drafter adds this rule to every brief that is not a Coverage Gap.
+export const CLINICIAN_GUARDRAIL = "Professional judgment (not tested by the cited evidence): progression and clearance decisions stay with the treating clinicians.";
+
 // What a brief shows before anything is opened. Safety caveats are never collapsed:
-// guardrails (or the limitations when a brief has none), disagreement and gaps.
+// guardrails (plus the limitations when a brief has none of its own), disagreement and gaps.
 export function firstView(brief) {
+  const ownGuardrails = brief.guardrails.some((item) => item.text !== CLINICIAN_GUARDRAIL);
   return {
     bottomLine: brief.bottomLine,
     actionTitles: brief.actions.map((action) => action.title || action.text),
     // A Coverage Gap copies its gaps into limitations; they are not shown twice.
-    cautions: brief.guardrails.length > 0
+    cautions: ownGuardrails
       ? brief.guardrails
-      : brief.limitations.filter((item) => !(brief.coverageGaps ?? []).includes(item.text)),
+      : [...brief.guardrails, ...brief.limitations.filter((item) => !(brief.coverageGaps ?? []).includes(item.text))],
     tension: brief.evidenceTension,
     gaps: brief.coverageGaps ?? [],
   };

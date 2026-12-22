@@ -1,15 +1,18 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import {
+  applyStatementCheck,
   buildComposerPrompt,
   buildCriticPrompt,
   buildEvidencePack,
+  buildStatementPrompt,
   finalizeDraft,
   locateExcerpt,
   parseComposerJson,
   rankRecords,
   tokenize,
 } from "../../ask-library/drafter.mjs";
+import { CLINICIAN_GUARDRAIL, firstView } from "../../ask-library/pilot-core.mjs";
 
 test("locateExcerpt never matches across the join of two extractions", () => {
   const excerpt = "fixture congestion had no impact on total distance covered in players";
@@ -76,6 +79,10 @@ test("finalizeDraft removes unverifiable claims, corrects pages, and validates",
   assert.deepEqual(brief.sources.map((source) => source.libraryId), ["10"]);
   assert.equal(brief.status, "On-Demand");
   assert.equal(brief.reviewStatus, "Not Expert-Reviewed");
+  const failing = await finalizeDraft({ draft: { ...limited, guardrails: [{ text: "Physicians decide clearance.", claimIds: ["C2"] }] }, request, papersById, readPage, pageCount, briefId: "ATL-B-20261009-TEST1", createdAt: "2026-10-09T00:00:00.000Z" });
+  assert.deepEqual(failing.brief.guardrails.map((g) => g.text), [CLINICIAN_GUARDRAIL], "code adds the clinician rule even when the draft's own guardrail fails");
+  assert.deepEqual(firstView(failing.brief).cautions, [...failing.brief.guardrails, ...failing.brief.limitations], "the fixed rule never hides the limitations");
+  assert.ok(failing.brief.limitations.length > 0);
 });
 
 test("finalizeDraft turns a brief with no verified claims into a Coverage Gap", async () => {
@@ -233,4 +240,43 @@ test("both prompts keep cited literature apart from survey results and separate 
     assert.match(prompt, /separate strategies/);
     assert.match(prompt, /load, effort, frequency, population/);
   }
+});
+
+test("the statement check can change statements but never claims, tier or a claim dependency", () => {
+  const item = (text, extra = {}) => ({ text, claimIds: ["C1"], ...extra });
+  const draft = {
+    claims: [{ id: "C1", text: "In starters, X." }, { id: "C2", text: "Y." }], evidenceConfidence: { tier: "Limited" }, bottomLine: item("X."), recommendedDirection: null,
+    actions: Array.from({ length: 7 }, (_, i) => ({ title: `T${i}`, text: `A${i}`, claimIds: ["C1", "C2"] })),
+    monitoring: [item("M", { label: "L" })], guardrails: [item("Guard"), item("Clinicians decide clearance.")], limitations: [item("L0"), item("L1")], whatCouldChange: [], evidenceTension: null,
+  };
+  const action = (index) => ({ index, title: `T${index}`, text: `Action ${index}`, claimIds: ["C1"] });
+  const good = {
+    ...draft, claims: [], evidenceConfidence: { tier: "Higher" }, bottomLine: item("In starters, X."), actions: [0, 1, 2, 4, 6].map(action),
+    monitoring: [item("Measure", { label: "L", index: 0 })], guardrails: [item("Guard one", { index: 0 }), { ...item("In starters, wait 48 h."), index: 1, claimIds: ["C2"] }], limitations: [item("Limit 1", { index: 1 })],
+  };
+  const { draft: next, removed } = applyStatementCheck(draft, good);
+  assert.equal(next.bottomLine.text, "In starters, X.");
+  assert.deepEqual(next.actions.map((a) => a.title), ["T0", "T1", "T2", "T4", "T6"]);
+  assert.deepEqual(next.actions[0].claimIds, ["C1", "C2"], "a dropped citation stays, so a failed claim still removes the action");
+  assert.deepEqual(removed, ["actions: T3", "actions: T5", "limitations: L0"]);
+  assert.deepEqual(next.guardrails.map((g) => g.text), ["Guard one", "In starters, wait 48 h."]);
+  assert.deepEqual(next.guardrails[1].claimIds, ["C1", "C2"]);
+  assert.deepEqual(next.claims, draft.claims);
+  assert.equal(next.evidenceConfidence.tier, "Limited");
+  const bad = [
+    { ...good, actions: [0, 1, 2, 3, 4, 5].map(action) }, { ...good, guardrails: [item("G", { index: 0 })] }, { ...good, guardrails: [item("x", { index: 0 }), item("Clinicians decide.", { index: 1 })] }, { ...good, actions: [action(1), action(1)] },
+    { ...good, actions: [{ ...action(0), title: { a: 1 } }] }, { ...good, actions: [action(7)] }, { ...good, recommendedDirection: item("Do X.") },
+    { ...good, bottomLine: null }, { ...good, bottomLine: { text: "X.", claimIds: ["C9"] } }, { ...good, monitoring: undefined }, null,
+  ];
+  assert.equal(applyStatementCheck(draft, { ...good, actions: [] }).removed.filter((line) => line.startsWith("actions:")).length, 7, "unsupported actions may all go, and each one is logged");
+  const directed = { ...draft, recommendedDirection: item("Do X."), evidenceTension: item("Studies differ.") };
+  const undirected = applyStatementCheck(directed, good);
+  assert.deepEqual([undirected.draft.recommendedDirection, undirected.draft.evidenceTension], [null, null]);
+  assert.ok(undirected.removed.includes("recommendedDirection: Do X."));
+  assert.throws(() => applyStatementCheck({ ...directed, evidenceConfidence: { tier: "Higher" } }, good), /evidenceTension/);
+  bad.push({ ...good, bottomLine: { text: "In starters, X.", claimIds: [] } });
+  bad.push({ ...good, guardrails: [good.guardrails[0], { index: 1 }] });
+  for (const reply of bad) assert.throws(() => applyStatementCheck(draft, reply));
+  const prompt = buildStatementPrompt({ practicalQuestion: "How to plan the week?", decisionContext: {} }, draft);
+  for (const part of [/At most 5 actions/, /How to plan the week/, /TIER: Limited/, /actions stay options/, /Never omit a guardrail/]) assert.match(prompt, part);
 });

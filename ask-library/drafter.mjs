@@ -6,9 +6,9 @@
 // original page text, unsupported claims and statements are removed, and confidence gating is
 // re-applied after removal.
 
-import { CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
+import { CLINICIAN_GUARDRAIL, CONFIDENCE_TIERS, validateDecisionBrief } from "./pilot-core.mjs";
 
-export const DRAFTER_VERSION = "1.6.0";
+export const DRAFTER_VERSION = "1.7.0";
 
 const STOPWORDS = new Set(
   ("a about above after again against all am an and any are as at be because been before being below between both but by "
@@ -217,7 +217,7 @@ HOW TO WRITE THE BRIEF
    - Coverage Gap: the pack does not contain evidence that addresses the question. Then claims may be empty, recommendedDirection is null, and statements may use claimIds [] to describe what evidence is missing. Do NOT pad a Coverage Gap with weakly related claims, and do NOT answer from general knowledge.
    Material Evidence Tension (sources disagree in a way that matters) prevents Higher. If tension is unresolved by context, use Limited.
 6. Be honest about transferability: name the populations actually studied (sex, level, sport) when they differ from the Decision Context.
-7. Return-to-sport and clinical questions: the brief may inform criteria and monitoring, but must include a guardrail that progression and clearance decisions stay with the treating clinicians.
+7. Return-to-sport and clinical questions: the brief may inform criteria and monitoring, but progression and clearance decisions stay with the treating clinicians (the program adds that guardrail itself; do not write it).
 8. Keep each source's own conditions and caveats. If the authors say a finding applies only to some athletes, settings or turnarounds, or warn against a use, carry that into the claim and do not apply the finding to the group the authors steer away from. Carry important confounds (for example, one group also received a supplement) into the claim text.
 8b. Keep a source's own results apart from the earlier literature it discusses. For a survey, only the tabulated or reported responses are what respondents said; a contrast the authors draw from other papers is not. Write "the authors cite earlier work..." for the latter, in claims and in every statement, including evidenceTension.
 8c. A dose, threshold or stopping rule keeps every condition its source attaches (load, effort, frequency, population), even when the condition is in another sentence or page. Never present doses or methods the source gives as separate strategies as one combined option or protocol, even with a disclaimer; give each its own action. A sentence that compares them is fine when it keeps them clearly apart.
@@ -271,7 +271,7 @@ FULL SOURCES
 ${sourceText}
 
 CHECK EVERY CLAIM AND STATEMENT, IN THIS ORDER
-1. Attribution: is the finding the source's OWN result, or something the authors cite from earlier studies (introduction or discussion)? If cited, either reword the claim to say "the authors cite earlier work reporting..." or remove it. Never present cited background as the study's own data. For a survey, check each "coaches report" or "respondents" wording against the response tables or results text. Apply this check to bottomLine, actions and evidenceTension too, not only to claims.
+1. Attribution: is the finding the source's OWN result, or something the authors cite from earlier studies (introduction or discussion)? If cited, either reword the claim to say "the authors cite earlier work reporting..." or remove it. Never present cited background as the study's own data. For a survey, check each "coaches report" or "respondents" wording against the response tables or results text. For a case report, keep what was actually done with that person by the time of writing apart from practice the authors describe in general. Apply this check to bottomLine, actions and evidenceTension too, not only to claims.
 2. Comparator and conditions: name what the result was compared with, the population, sample, session type, dose and timing. If the authors limit a finding to a subgroup or condition (for example "may only concern substitutes", "when rapid restoration is the priority", "if replicable"), the claim and every statement that uses it must carry that condition, and must not apply it to the group the authors steer away from.
 2b. Doses and methods: for every dose, threshold or stopping rule, search the full source for all conditions attached to it (load, effort, frequency, population) and put them in the claim and in every statement that uses it. If a statement or title presents doses or methods that the source gives as separate strategies as one combined option or protocol, split them into separate actions. A disclaimer does not make a combined option acceptable. Keep faithful comparisons and Evidence Tension that hold the strategies clearly apart.
 3. Scale direction: check how each scale is scored (for example the Hooper index: higher means worse). Fix any statement that reverses improvement and decline.
@@ -288,6 +288,90 @@ Excerpts must be copied VERBATIM from one page of the full source text above, 8 
 
 OUTPUT
 Return ONLY the corrected draft as one JSON object with exactly the same keys as the input draft. Keep claim IDs stable where a claim survives; you may add new claims (C20, C21, ...). Plain language, no em dashes.`;
+}
+
+export const MAX_ACTIONS = 5;
+const STATEMENT_LISTS = ["actions", "monitoring", "guardrails", "limitations", "whatCouldChange"];
+const STATEMENT_KEYS = ["bottomLine", "recommendedDirection", ...STATEMENT_LISTS, "evidenceTension"];
+
+// Third pass: compares each statement with the claims it cites and nothing else. It targets the failure
+// found in iteration-7: the claim keeps the source's condition and the summary sentence drops it.
+export function buildStatementPrompt(request, draft) {
+  const statements = Object.fromEntries(STATEMENT_KEYS.map((key) => [key, STATEMENT_LISTS.includes(key)
+    ? (draft[key] ?? []).map((item, index) => ({ index, ...item }))
+    : draft[key] ?? null]));
+  return `You check the summary statements of an evidence brief against the claims they cite. The claims were already checked against their sources and are correct. You cannot change them.
+
+PRACTICAL QUESTION
+${request.practicalQuestion}
+
+DECISION CONTEXT
+${Object.entries(request.decisionContext ?? {}).map(([key, value]) => `- ${key}: ${value || "(not given)"}`).join("\n")}
+
+EVIDENCE CONFIDENCE TIER: ${draft.evidenceConfidence?.tier ?? "unknown"} (you cannot change it)
+
+CLAIMS (JSON)
+${JSON.stringify(draft.claims ?? [], null, 1)}
+
+STATEMENTS (JSON)
+${JSON.stringify(statements, null, 1)}
+
+FOR EVERY STATEMENT, SENTENCE BY SENTENCE (titles and labels too)
+1. Find the cited claim behind the sentence. List to yourself every limit that claim or its excerpt carries: who was studied or asked, which subgroup, effort, load, frequency, timing, comparator, "cited earlier work", and hedges such as "may" or "seem".
+2. If the sentence is broader or firmer than the claim, put the missing limit back in the sentence. Read each sentence as if it stood alone: a limit given elsewhere in the brief does not count. This matters most for bottomLine.
+3. If no cited claim supports the sentence, cite the claim that does, delete the sentence, or, only for a sensible caution, start it with "Professional judgment (not tested by the cited evidence):". A finding, dose, threshold or timing can never become professional judgment. If nothing in a list item survives, omit the item. Never omit a guardrail: narrow it or label it as professional judgment. bottomLine must stay: narrow it to what its claims support.
+4. Add only limits, numbers and wording that the cited claims already contain; add no other fact or advice. Do not make any statement firmer. At Limited or Coverage Gap, actions stay options: no statement, title or bottomLine may pick or prefer a course.
+5. At most ${MAX_ACTIONS} actions. If there are more, keep the ones that best answer the question and drop the rest whole. Never merge separate doses or methods into one action to reach the limit.
+6. Shorten by cutting side detail, never by cutting a limit. bottomLine: at most about 80 words, first the plain answer to the question; if the limits do not fit, keep fewer findings, each with its limits, and leave the rest to actions. Plain language, no em dashes.
+
+OUTPUT
+Return ONLY one JSON object with exactly the keys of STATEMENTS and the same item shapes. Every list item keeps the "index" of the original item it came from, in the original order. Omit an item only under rule 3 or 5. If no action survives rule 3, return an empty actions list. Keep null values null. Set recommendedDirection or evidenceTension to null when nothing in it survives rule 3, except that evidenceTension must stay at tier Higher. Every statement cites at least one claim.`;
+}
+
+// Take only the statements from the check's reply; claims, tier and gaps stay as the critic left them.
+// Each item names the original it came from and keeps that item's claim IDs, so finalizeDraft still
+// removes it when any claim it was built on fails verification. Throws when the reply breaks the rules,
+// so a bad reply never becomes a brief.
+export function applyStatementCheck(draft, reply) {
+  const claimIds = new Set((draft.claims ?? []).map((claim) => claim.id));
+  const isText = (value) => typeof value === "string" && value.trim() !== "";
+  const merge = (before, after, key) => {
+    const named = { actions: "title", monitoring: "label" }[key];
+    // finalizeDraft drops statements under 5 characters, so refuse them here instead of losing them.
+    if (!after || !isText(after.text) || after.text.trim().length < 5 || !Array.isArray(after.claimIds) || (named && !isText(after[named]))) throw new Error(`Statement check returned a malformed ${key}.`);
+    const beforeIds = Array.isArray(before.claimIds) ? before.claimIds : [];
+    if (beforeIds.length && !after.claimIds.length) throw new Error(`Statement check returned uncited wording in ${key}.`);
+    const unknown = after.claimIds.find((id) => !claimIds.has(id));
+    if (unknown !== undefined) throw new Error(`Statement check cited unknown claim ${unknown} in ${key}.`);
+    return { ...(named ? { [named]: after[named] } : {}), text: after.text, claimIds: [...new Set([...beforeIds, ...after.claimIds])] };
+  };
+  const next = { ...draft };
+  const removed = [];
+  for (const key of STATEMENT_KEYS) {
+    if (!(key in (reply ?? {}))) throw new Error(`Statement check dropped ${key}.`);
+    const before = draft[key] ?? null;
+    const after = reply[key];
+    if (STATEMENT_LISTS.includes(key)) {
+      const items = before ?? [];
+      if (!Array.isArray(after) || (key === "actions" && after.length > MAX_ACTIONS)) throw new Error(`Statement check returned too many or no list of ${key}.`);
+      if (key === "guardrails" && after.length !== items.length) throw new Error("Statement check removed a guardrail.");
+      let last = -1;
+      next[key] = after.map((item) => {
+        if (!Number.isInteger(item?.index) || item.index <= last || item.index >= items.length) throw new Error(`Statement check returned a wrong index in ${key}.`);
+        last = item.index;
+        return merge(items[item.index], item, key);
+      });
+      const kept = new Set(after.map((item) => item.index));
+      items.forEach((item, i) => { if (!kept.has(i)) removed.push(`${key}: ${item.title ?? item.label ?? item.text}`); });
+    } else if (before !== null && after === null && (key === "recommendedDirection" || (key === "evidenceTension" && draft.evidenceConfidence?.tier !== "Higher"))) {
+      // finalizeDraft lowers the tier when the direction is gone. A tension at Higher must stay, because it lowers the tier.
+      next[key] = null;
+      removed.push(`${key}: ${before.text}`);
+    } else if ((before === null) !== (after === null)) {
+      throw new Error(`Statement check added or removed ${key}.`);
+    } else if (after !== null) next[key] = merge(before, after, key);
+  }
+  return { draft: next, removed };
 }
 
 export function parseComposerJson(text) {
@@ -529,6 +613,9 @@ export async function finalizeDraft({ draft, request, papersById, readPage, page
   const actions = dropCourse || isGap ? [] : fixList(draftClean.actions, "actions");
   const monitoring = dropCourse ? [] : fixList(citedOnly(draftClean.monitoring), "monitoring");
   const guardrails = dropCourse ? [] : fixList(citedOnly(draftClean.guardrails), "guardrails");
+  // Code owns the clinician rule, so no model wording or failed claim can remove it. The brief format
+  // needs a claim ID on every statement; the label tells the reader that the claim does not test the rule.
+  if (!isGap && bottomLine.claimIds.length && !guardrails.some((item) => item.text === CLINICIAN_GUARDRAIL)) guardrails.unshift({ text: CLINICIAN_GUARDRAIL, claimIds: bottomLine.claimIds.slice(0, 1) });
   const coverageGaps = [...new Set([
     ...(gapByVerification ? ["This draft produced no source-verified evidence for this question; a new draft or a manual library search may still find some."] : []),
     ...(gapByVerification ? [] : Array.isArray(draftClean.coverageGaps) ? draftClean.coverageGaps : []).map(String).filter(Boolean),

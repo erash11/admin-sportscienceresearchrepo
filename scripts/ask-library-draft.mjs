@@ -16,7 +16,9 @@ import { auditDecisionBrief, libraryWarnings, validateBriefRequest } from "../as
 import {
   DRAFTER_VERSION,
   buildComposerPrompt,
+  applyStatementCheck,
   buildCriticPrompt,
+  buildStatementPrompt,
   buildEvidencePack,
   finalizeDraft,
   parseComposerJson,
@@ -232,6 +234,23 @@ async function run() {
     save("critic", critic);
     draft = parseComposerJson(critic);
   }
+  const statementPass = (draft.claims ?? []).length > 0;
+  if (statementPass) {
+    // One retry: the call is small, and a malformed reply would waste the two large calls before it.
+    for (let attempt = 1; ; attempt += 1) {
+      const reply = call("statements", buildStatementPrompt(request, draft));
+      save("statements", reply);
+      try {
+        const checked = applyStatementCheck(draft, parseComposerJson(reply));
+        draft = checked.draft;
+        checked.removed.forEach((item) => console.log(`  NOTE: Statement check removed ${item}`));
+        break;
+      } catch (error) {
+        if (attempt === 2) throw error;
+        console.log(`  NOTE: ${error.message} Trying once more.`);
+      }
+    }
+  }
   const createdAt = new Date().toISOString();
   const library = await librarySnapshot(papers);
   const { brief, validation } = await finalizeDraft({
@@ -245,7 +264,7 @@ async function run() {
     leads: relevantLeads,
     library,
     libraryReview: (paper) => taxonomyById.get(String(paper.id))?.reviewStatus || "Legacy published record; library summary not full-text reviewed",
-    composer: { composer: fromDraft ? "operator-supplied draft" : `claude -p (${model})`, criticPass: !process.argv.includes("--no-critic"), sourcesInPack: pack.map((paper) => paper.libraryId) },
+    composer: { composer: fromDraft ? "operator-supplied draft" : `claude -p (${model})`, criticPass: !process.argv.includes("--no-critic"), statementPass, sourcesInPack: pack.map((paper) => paper.libraryId) },
   });
 
   const out = option("--out") || path.join(repoRoot, "pilot-data", "ask-library", "private", "briefs", `${brief.briefId}.json`);
