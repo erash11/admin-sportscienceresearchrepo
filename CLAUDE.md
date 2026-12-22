@@ -44,7 +44,7 @@ Private pilot requests, briefs, audits, and scorecards belong under `pilot-data/
 
 Published Zotero-backed sources are admitted only through the reviewed candidate workflow in
 `docs/contracts/zotero-publication-candidate-v1.md`. Their private PDFs remain in Zotero. For original-source
-auditing, set `ZOTERO_BRIDGE_COMMAND` to the installed `zotero-bridge.exe`; the pilot CLI resolves the published
+auditing, set `ZOTERO_BRIDGE_COMMAND` to the installed bridge (`$HOME/DEV/Research/ZoteroInjestion/.venv/bin/zotero-bridge`); the pilot CLI resolves the published
 paper ID to its versioned Zotero item and reads cached page text.
 
 ### Data Architecture
@@ -147,12 +147,10 @@ Two style objects reused across cells — `th` (header), `td` (data cell).
 
 ## Batch Import Progress
 
-Current state (2026-10-10): **1,452 canonical published rows** in `papers.json` (with verified duplicate IDs removed and never reused). `session.md` preserves the April batch-import checkpoint, but its processed/remaining counts are superseded by `docs/library-coverage-manifest.json`.
+Current counts live in `docs/library-coverage-manifest.json` (rows, PDFs, `nextUnusedId`) and `docs/STATUS.md` (screening batches). `papers.json` holds the canonical published rows; verified duplicate IDs were removed and are never reused. `session.md` preserves the April batch-import checkpoint, but its processed/remaining counts are superseded by `docs/library-coverage-manifest.json`.
 
-- 1,340 local source-backed entries and 112 internal or external entries (including 103 reviewed Zotero publications)
-- 2,155 local PDFs contain 2,125 unique file contents because 30 filename pairs are byte-identical
-- 1,336 unique source contents represented; 562 unscreened backlog PDFs remain (`python3 scripts/haiku-batch/backlog.py`)
-- Full-text screening covers Batches 01-95: 1,170 decisions (942 INCLUDE, 176 EXCLUDE, 52 DEGRADED). Batches 19-95 used the Haiku 5.5 draft + Opus 5.5 claim-audit pipeline in `scripts/haiku-batch/`. Screening and synthesis provenance are preserved under `docs/pilot-screening/` and `docs/pilot-synthesis/`; operator actions are in `docs/needs-eric.md`.
+- Unscreened backlog: `python3 scripts/haiku-batch/backlog.py`
+- Full-text screening from Batch 19 on uses the Haiku 5.5 draft + Opus 5.5 claim-audit pipeline in `scripts/haiku-batch/`. Screening and synthesis provenance are preserved under `docs/pilot-screening/` and `docs/pilot-synthesis/`; operator actions are in `docs/needs-eric.md`.
 - All audit gates pass: unique IDs, source identity, link resolution, required fields, and schema consistency
 - Batch pattern: `scripts/haiku-batch/README.md` (96 PDFs per batch, 12 Haiku drafters + 12 Opus auditors)
 - Next unused ID: the highest numeric `id` ever assigned plus 1 (`id` is stored as text in `papers.json`, so compare as numbers; never reuse a removed ID); preserve existing IDs during cleanup
