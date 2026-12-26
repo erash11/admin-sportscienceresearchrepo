@@ -48920,6 +48920,151 @@
       "sourceVerification": "Verified Zotero full text",
       "reviewStatus": "Full-text reviewed and published",
       "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2070",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Performance",
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2071",
+      "domains": [
+        "Monitoring & Technology",
+        "Recovery & Readiness"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Female Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2072",
+      "domains": [
+        "Training & Performance",
+        "Nutrition & Hydration"
+      ],
+      "audiences": [
+        "Performance",
+        "Nutrition",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2073",
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Injured Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2074",
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
+    },
+    {
+      "id": "2075",
+      "domains": [
+        "Sports Medicine & Injury",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "American Football",
+        "Soccer",
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Youth / Adolescent",
+        "Adult / Recreational",
+        "Male Athletes",
+        "Female Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis",
+      "sourceVerification": "Verified Zotero full text",
+      "reviewStatus": "Full-text reviewed and published",
+      "taxonomySource": "zotero-paper-brief"
     }
   ]
 }

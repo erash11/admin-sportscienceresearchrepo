@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-MXWYHZRF-v4141",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2070",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-MXWYHZRF-v4141",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:05.696711Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1016/j.jsams.2020.05.014",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "MXWYHZRF",
+      "itemVersion": 4141,
+      "attachmentKey": "FHFF33QT",
+      "pageCount": 26,
+      "title": "Menstrual cycle and thermoregulation during exercise in the heat: A systematic review and meta-analysis",
+      "doi": "10.1016/j.jsams.2020.05.014",
+      "year": 2020
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/giersch-2020-menstrual-cycle-and-thermoregulation-during-exercise-in-the-heat-a-systematic-review-and-m.md",
+      "paperBriefSha256": "212c7d349f162c7fdddfcf5553b0ce28c1e40e6238b433bd1eed9ff4032217c7",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        5,
+        12,
+        13,
+        15,
+        16
+      ]
+    },
+    "paper": {
+      "year": 2020,
+      "citation": "Giersch GEW, Morrissey MC, Katch RK, Colburn AT, Sims ST, Stachenfeld NS, et al. Menstrual cycle and thermoregulation during exercise in the heat: A systematic review and meta-analysis. Journal of Science and Medicine in Sport. 2020;23(12):1134-1140.",
+      "doi": "10.1016/j.jsams.2020.05.014",
+      "abstract": "Nine studies (83 women) comparing luteal and follicular phases during aerobic exercise in the heat were pooled with random-effects meta-analysis. Luteal-phase initial and post-exercise internal temperature were higher, while sweat rate, skin temperature and exercise heart rate did not differ. The authors note the evidence base is small and of limited quality.",
+      "tldr": "Pooled data from nine small studies suggest core temperature is higher in the luteal phase before and after heat exercise. Sweat rate, skin temperature and heart rate showed no phase difference.",
+      "methods": "Systematic search of six databases, PEDro quality scoring, random-effects meta-analysis of Hedges g, and meta-regression of moderators.",
+      "findings": "Luteal-phase initial Tint and post-exercise Tint were significantly higher (Hedges g 1.231 and 0.455). No differences were found in sweat rate, mean skin temperature or exercise heart rate. Ambient temperature moderated the post-exercise difference (p=0.02).",
+      "limitations": "Only nine studies with small samples and often low PEDro scores. Baseline Tint was not standardized, women could not be blinded to menstrual status, and results are restricted to non-sedentary women. The paper states a 0.18 °C baseline difference, but its own means give 0.19 °C, and one study tested at 25 °C despite the stated criterion of above 25.0 °C.",
+      "practicalImplications": "Staff monitoring core temperature in women in the heat should be aware that luteal-phase baseline values may be higher. Phase-specific thresholds cannot be derived from this evidence.",
+      "athleteDev": "Performance Application: Coaches and performance staff can recognize that female athletes may start heat sessions with higher core temperature in the luteal phase. Training load decisions should not rely on this alone because the evidence is limited and sweat and heart rate responses did not differ.",
+      "rtp": "This study cannot inform return to sport decisions. It involved healthy non-sedentary women in laboratory heat exercise and did not assess injured athletes, return-to-play criteria or clinical clearance."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Athlete Wellbeing"
+      ],
+      "audiences": [
+        "Performance",
+        "Sports Medicine",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

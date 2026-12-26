@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-N87BNIIU-v3840",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2074",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-N87BNIIU-v3840",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:05.703755Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1007/s40279-022-01754-4",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "N87BNIIU",
+      "itemVersion": 3840,
+      "attachmentKey": "ZNRWCWER",
+      "pageCount": 38,
+      "title": "The Acute and Chronic Effects of Implementing Velocity Loss Thresholds During Resistance Training: A Systematic Review, Meta-Analysis, and Critical Evaluation of the Literature",
+      "doi": "10.1007/s40279-022-01754-4",
+      "year": 2023
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/jukic-2023-the-acute-and-chronic-effects-of-implementing-velocity-loss-thresholds-during-resistance-t.md",
+      "paperBriefSha256": "1e99f62c216ae52ede7c4c28fe8448c8728a43c261349d35ca5688bd54e9c4e3",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        15,
+        22,
+        31,
+        33
+      ]
+    },
+    "paper": {
+      "year": 2023,
+      "citation": "Jukic I, Castilla AP, Ramos AG, Van Hooren B, McGuigan MR, Helms ER. The Acute and Chronic Effects of Implementing Velocity Loss Thresholds During Resistance Training: A Systematic Review, Meta-Analysis, and Critical Evaluation of the Literature. Sports Medicine. 2023;53(1):177-214.",
+      "doi": "10.1007/s40279-022-01754-4",
+      "abstract": "Systematic review and meta-analysis of 37 studies (18 acute, 19 longitudinal) examining velocity loss thresholds during resistance training. Higher VL was associated with greater hypertrophy but poorer countermovement jump, sprint and submaximal velocity outcomes, with no clear effect on strength or endurance.",
+      "tldr": "Higher velocity loss thresholds were linked to more hypertrophy but smaller jump, sprint and velocity gains, so low to moderate thresholds suit those performance goals. The hypertrophy link was not robust to removing influential groups and may reflect training volume.",
+      "methods": "PRISMA-guided review of five databases; multilevel and multivariate meta-regression with VL as a continuous moderator. Acute data were visualised only because meta-analysis was not feasible.",
+      "findings": "Across training studies, higher VL was associated with greater hypertrophy, although this was not significant after removing influential groups. Higher VL was associated with smaller gains in countermovement jump, sprint and velocity against submaximal loads. VL did not significantly influence strength or endurance gains.",
+      "limitations": "Few female participants, mostly Smith machine exercise, no acute meta-analysis, imputed correlations, and only two longitudinal studies equated volume between VL thresholds. The paper's participant counts do not add up, and Table 4 prints a hypertrophy estimate (0.057) outside its own interval (0.001 to 0.011), unlike the abstract (0.006; 0.001 to 0.012).",
+      "practicalImplications": "Use low to moderate VL when the goal is power, jumping, sprinting or velocity. Higher VL may be considered for hypertrophy, but volume should be considered alongside VL.",
+      "athleteDev": "Performance Application: Low to moderate VL thresholds were associated with better jump, sprint and velocity outcomes in the pooled longitudinal data, so they fit power-focused blocks. Hypertrophy-focused blocks may use higher thresholds, but volume differences should be considered.",
+      "rtp": "This study cannot inform return to sport. It included only healthy participants without known injury and does not address rehabilitation loading."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Performance",
+        "Coaching",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Adult / Recreational",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

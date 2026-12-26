@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-SGWNT5PL-v4393",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2071",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-SGWNT5PL-v4393",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:04.607051Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1136/bmjsem-2018-000475",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "SGWNT5PL",
+      "itemVersion": 4393,
+      "attachmentKey": "9MKUXSA4",
+      "pageCount": 13,
+      "title": "Which parameters to use for sleep quality monitoring in team sport athletes? A systematic review and meta-analysis",
+      "doi": "10.1136/bmjsem-2018-000475",
+      "year": 2019
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/claudino-2019-which-parameters-to-use-for-sleep-quality-monitoring-in-team-sport-athletes-a-systematic-r.md",
+      "paperBriefSha256": "3c4183711f7a88824784d57b6a321f438fdc9667533ec3b189067a2b3cebb3cb",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        3,
+        4,
+        5,
+        6,
+        10,
+        11
+      ]
+    },
+    "paper": {
+      "year": 2019,
+      "citation": "Claudino JG, J Gabbett T, De Sá Souza H, Simim M, Fowler P, De Alcantara Borba D, et al. Which parameters to use for sleep quality monitoring in team sport athletes? A systematic review and meta-analysis. BMJ Open Sport & Exercise Medicine. 2019;5(1):bmjsem-2018-000475.",
+      "doi": "10.1136/bmjsem-2018-000475",
+      "abstract": "A systematic review and meta-analysis of 77 studies (35 in the meta-analysis) in team sport athletes compared sleep quality monitoring parameters. Thirty instruments were used, and 15 parameters were meta-analysed. Actigraphy sleep efficiency had a small CV and a moderate effect size. Several subjective questionnaire and scale parameters also showed significant effects.",
+      "tldr": "Actigraphy sleep efficiency had the smallest coefficient of variation (7%) among the meta-analysed actigraphy metrics, so it is the recommended actigraphy measure for monitoring sleep quality in team sport athletes. Six of 10 meta-analysed questionnaire and scale parameters, including the Hooper Likert scale and the Liverpool Jet-Lag Questionnaire, also showed significant effects.",
+      "methods": "Systematic searches of PubMed, Scopus, SPORTDiscus and Web of Science followed PRISMA and were registered in PROSPERO. Studies were scored for risk of bias. Random-effects meta-analysis calculated Hedges g effect sizes and coefficients of variation for each sleep parameter.",
+      "findings": "Sleep efficiency from actigraphy had a moderate effect size (ES=0.46, 95% CI 0.32 to 0.61) and a small CV (7%). Sleep latency, wake episodes and total wake episode duration had significant moderate effects but large CVs. Of 10 subjective parameters meta-analysed, 6 had significant moderate to large effects. These 6 come from 5 of the 24 questionnaires and scales (about 21%; the paper reports 25%), and many instruments were not meta-analysed.",
+      "limitations": "The sample was 91% men and mixed across sports and competitive levels. Causes of wake episodes were not reported. Sleep efficiency is defined inconsistently across studies. Actigraphy can misclassify sitting as sleep. Where original data were not provided, values could be extracted from graphs or estimated from medians.",
+      "practicalImplications": "Staff who track sleep with actigraphy can use sleep efficiency as the primary objective metric, ideally alongside a sleep diary because actigraphy can score prolonged sitting as sleep. Latency and wake metrics need large changes before they can be interpreted. Questionnaires can supplement the picture, but their sensitivity evidence is limited.",
+      "athleteDev": "The review supports actigraphy sleep efficiency and these questionnaire or scale measures for monitoring sleep quality: PSQI sleep efficiency, Likert scales (Hooper-based and unreferenced), the Liverpool Jet-Lag Questionnaire and its sleep rating, and RESTQ sleep quality. CVs were reported only for actigraphy, so the stability of the subjective measures is unknown.",
+      "rtp": "This review does not assess return to sport after injury. It cannot be used to judge whether an injured athlete is ready to return."
+    },
+    "taxonomy": {
+      "domains": [
+        "Monitoring & Technology",
+        "Recovery & Readiness"
+      ],
+      "audiences": [
+        "Performance",
+        "Athletic Training",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Male Athletes",
+        "Female Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

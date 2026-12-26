@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-V3A3H3AI-v5340",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2072",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-V3A3H3AI-v5340",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:04.596137Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1123/ijsnem.2023-0118",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "V3A3H3AI",
+      "itemVersion": 5340,
+      "attachmentKey": "RJNEB454",
+      "pageCount": 11,
+      "title": "Effects of Timing and Types of Protein Supplementation on Improving Muscle Mass, Strength, and Physical Performance in Adults Undergoing Resistance Training: A Network Meta-Analysis",
+      "doi": "10.1123/ijsnem.2023-0118",
+      "year": 2024
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/zhou-2024-effects-of-timing-and-types-of-protein-supplementation-on-improving-muscle-mass-strength-a.md",
+      "paperBriefSha256": "78d4f38d574806b66330748ba6cba20bf5c049d0cb1c3374f23330a75567e1c9",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        9
+      ]
+    },
+    "paper": {
+      "year": 2024,
+      "citation": "Zhou HH, Liao Y, Zhou X, Peng Z, Xu S, Shi S, et al. Effects of Timing and Types of Protein Supplementation on Improving Muscle Mass, Strength, and Physical Performance in Adults Undergoing Resistance Training: A Network Meta-Analysis. International Journal of Sport Nutrition and Exercise Metabolism. 2024;34(1):54-64.",
+      "doi": "10.1123/ijsnem.2023-0118",
+      "abstract": "This network meta-analysis of 116 RCTs (4,711 adults in resistance training) compared protein timing and types with placebo and each other. After-exercise protein improved fat-free and skeletal muscle mass (before plus after exercise ranked highest for fat-free mass), night protein improved handgrip and leg press strength, and several protein types improved some mass or strength outcomes. No timing or type significantly improved physical performance.",
+      "tldr": "In adults doing resistance training, protein after exercise (or before and after) is a reasonable option for muscle mass, and night protein improved handgrip and leg press strength but not bench press or leg extension. Effects of protein type varied by outcome, and evidence certainty ranged from very low to high.",
+      "methods": "The authors searched four databases to May 2023 and included RCTs of protein supplementation with resistance training in adults. They used random-effects frequentist network meta-analysis, GRADE certainty ratings, and surface under the cumulative ranking curve.",
+      "findings": "Versus placebo, after-exercise protein improved fat-free mass (MD 0.54 kg, 95% CI 0.10 to 0.99) and skeletal muscle mass (MD 0.34 kg, 95% CI 0.10 to 0.58), while before plus after exercise ranked highest for fat-free mass (MD 1.87 kg, 95% CI 0.84 to 2.90). Night protein improved leg press (MD 12.12 kg, 95% CI 3.26 to 20.99) and handgrip strength (MD 2.85 kg, 95% CI 0.49 to 5.22), and some combined timings also improved certain strength tests. No timing or type significantly affected physical performance tests.",
+      "limitations": "Many estimates lack direct comparative evidence, only one trial directly compared pre- and post-exercise feeding, and timing trials often did not equate total daily protein. Participants were adults in resistance training only. The authors' statement that all milk proteins improved both mass and strength is not supported for yogurt, casein or bovine colostrum, which showed no significant muscle mass effect in Figure 5.",
+      "practicalImplications": "Protein after exercise, or before and after, is a reasonable timing choice for adults in resistance training who want muscle mass gains, and night protein may be considered for strength. Total daily protein intake remains important, and protein type effects varied by outcome.",
+      "athleteDev": "Performance staff can use these results cautiously to guide protein timing in resistance training blocks, since the participants were adults not described as athletes (mean age 46 years). Strength effects of timing differed by test. The review tested only timed up-and-go, 6-minute walk, and gait speed, with no significant effects, so it cannot show whether protein changes sprint, agility, or sport-specific performance.",
+      "rtp": "This study does not inform return to sport decisions. It did not study injured athletes or rehabilitation outcomes, and it should not be used to set protein plans during rehabilitation."
+    },
+    "taxonomy": {
+      "domains": [
+        "Training & Performance",
+        "Nutrition & Hydration"
+      ],
+      "audiences": [
+        "Performance",
+        "Nutrition",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

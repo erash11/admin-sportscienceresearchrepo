@@ -1,0 +1,81 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-I3JU94YN-v4403",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2073",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-I3JU94YN-v4403",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:04.616292Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1007/s40279-013-0019-z",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "I3JU94YN",
+      "itemVersion": 4403,
+      "attachmentKey": "N2ZIB5FP",
+      "pageCount": 20,
+      "title": "Achilles and Patellar Tendinopathy Loading Programmes: A Systematic Review Comparing Clinical Outcomes and Identifying Potential Mechanisms for Effectiveness",
+      "doi": "10.1007/s40279-013-0019-z",
+      "year": 2013
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/malliaras-2013-achilles-and-patellar-tendinopathy-loading-programmes-a-systematic-review-comparing-clinic.md",
+      "paperBriefSha256": "8f524273378172dc864c0dc4cf5441dea87fa9616c64e1494de0c404dd59af42",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        1,
+        2,
+        3,
+        5,
+        12,
+        13,
+        17,
+        18
+      ]
+    },
+    "paper": {
+      "year": 2013,
+      "citation": "Malliaras P, Barton CJ, Reeves ND, Langberg H. Achilles and Patellar Tendinopathy Loading Programmes: A Systematic Review Comparing Clinical Outcomes and Identifying Potential Mechanisms for Effectiveness. Sports Medicine. 2013;43(4):267-286.",
+      "doi": "10.1007/s40279-013-0019-z",
+      "abstract": "Systematic review of 33 studies on loading programmes for Achilles and patellar tendinopathy (the paper's abstract says 32). Ten compared loading programmes and 29 investigated potential mechanisms, with six doing both. Evidence that eccentric loading is superior to other programmes was limited (Achilles) or conflicting (patellar), while evidence was equivalent for Silbernagel-combined (Achilles) and greater for HSR loading (patellar).",
+      "tldr": "Eccentric-concentric loading is at least as well supported as isolated eccentric loading. The evidence is mostly low quality, so programme choice should follow patient deficits and irritability.",
+      "methods": "Systematic review following PRISMA, searching MEDLINE, EMBASE, CINAHL, Current Contents and SPORTDiscus to June 2012. Studies were graded for quality and evidence level and synthesized qualitatively.",
+      "findings": "Evidence favouring eccentric loading over other programmes was limited (Achilles) and conflicting (patellar). Silbernagel-combined and HSR had equivalent or greater evidence. Improved neuromuscular performance was consistently associated with clinical improvement, and HSR was linked to tendon adaptation in the patellar tendon.",
+      "limitations": "Most studies were low quality and blinding was rarely reported. HSR rests on two patellar studies. Heterogeneous interventions and outcomes precluded meta-analysis. The abstract and Figure 1 report 32 studies (28 on mechanisms), while the Results report 33 (29 on mechanisms).",
+      "practicalImplications": "Eccentric-concentric loading can be used alongside or instead of isolated eccentric loading. Programme choice may reflect concentric weakness, tendon irritability and sport load.",
+      "athleteDev": "Heavy loading such as HSR may suit athletes with high load demands, and neuromuscular performance gains were consistently linked to clinical improvement. Improved jump performance was associated with clinical improvement in Achilles but not patellar tendinopathy.",
+      "rtp": "This review cannot establish a return-to-sport timeline or criteria. Its findings on continued sport come from few studies, mainly Silbernagel-combined loading, and should not be used to set clearance thresholds."
+    },
+    "taxonomy": {
+      "domains": [
+        "Rehabilitation & Return to Sport",
+        "Sports Medicine & Injury",
+        "Training & Performance"
+      ],
+      "audiences": [
+        "Rehabilitation",
+        "Sports Medicine",
+        "Athletic Training"
+      ],
+      "sports": [
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Injured Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "ask-library-zotero-publication.v1",
+  "publicationId": "zotero-publication-8H4TW9TB-v4125",
+  "status": "PUBLISHED",
+  "libraryReview": {
+    "paperId": "2075",
+    "reviewedBy": "Eric Rash",
+    "reviewedOn": "2026-12-26"
+  },
+  "publication": {
+    "status": "PUBLISHED",
+    "publishedOn": "2026-12-26"
+  },
+  "candidate": {
+    "schemaVersion": "ask-library-publication-candidate.v1",
+    "candidateId": "zotero-8H4TW9TB-v4125",
+    "status": "READY_FOR_LIBRARY_REVIEW",
+    "preparedAt": "2026-12-26T15:16:04.635218Z",
+    "preparedBy": "evidence_candidate.py (haiku draft, haiku check, claude-sonnet-5-6 final check)",
+    "publicSourceUrl": "https://doi.org/10.1177/0363546521998081",
+    "source": {
+      "kind": "zotero",
+      "itemKey": "8H4TW9TB",
+      "itemVersion": 4125,
+      "attachmentKey": "VYLJ2NR2",
+      "pageCount": 9,
+      "title": "Influence of Cognitive Performance on Musculoskeletal Injury Risk: A Systematic Review",
+      "doi": "10.1177/0363546521998081",
+      "year": 2022
+    },
+    "evidenceReview": {
+      "artifactType": "paper-brief",
+      "paperBriefPath": "Knowledge/library/research-papers/avedesian-2022-influence-of-cognitive-performance-on-musculoskeletal-injury-risk-a-systematic-review.md",
+      "paperBriefSha256": "83782f22d841c71ce3e1215b9949b4c332a0f889742592d1e94bedaf3429bad2",
+      "fullTextReviewed": true,
+      "evidenceLocatorPages": [
+        4,
+        6,
+        7,
+        8
+      ]
+    },
+    "paper": {
+      "year": 2022,
+      "citation": "Avedesian JM, Forbes W, Covassin T, Dufek JS. Influence of Cognitive Performance on Musculoskeletal Injury Risk: A Systematic Review. The American Journal of Sports Medicine. 2022;50(2):554-562.",
+      "doi": "10.1177/0363546521998081",
+      "abstract": "A systematic review of 10 studies (4 cognition-biomechanics, 6 cognition-injury) found that all 4 biomechanics studies linked worse cognitive performance, to some degree, with higher-risk lower extremity patterns. In the injury studies, 4 of 6 linked worse baseline cognition with later MSK injury, while 2 found no overall group differences. Meta-analysis was not performed because the designs were heterogeneous.",
+      "tldr": "Slower reaction time and weaker memory on baseline testing were linked to riskier landing mechanics and more later MSK injuries, mostly in small samples, many from collegiate football. Treat cognitive screening as a supplementary risk signal, not a validated injury predictor.",
+      "methods": "PubMed and SPORTDiscus searched 2000 to 2020; PRISMA 2009; NIH quality tool; qualitative synthesis only.",
+      "findings": "Biomechanics studies (n about 15 to 37) linked worse cognition to higher peak vertical ground-reaction force (Almonroeder, Herman) and greater knee abduction angle or moment (Herman, Monfort). Giesche linked worse cognition to lower landing stability and more landing errors, but better performance to more standing errors, with no significant link to landing force. Injury studies were mixed: three collegiate football studies and one collegiate noncontact ACL study linked worse baseline cognition to injury, while a concussed-athlete study found no significant cognitive predictors and an adolescent study found no main effect.",
+      "limitations": "Heterogeneous designs prevented pooling; biomechanics work is cross-sectional and small; injury samples are mostly collegiate, three of six are football, and only one (Faltus) is adolescent; the review notes that the reliability of the cognitive assessments may be limited. The paper is internally inconsistent: its Discussion says 5 of 6 injury studies (9 of 10 overall) found an association, but its Results say 2 of 6 injury studies found no group differences.",
+      "practicalImplications": "Baseline reaction time and working memory screening could be added to existing concussion testing to flag athletes for closer monitoring, but cutoffs are not validated for injury prediction.",
+      "athleteDev": "Slow reaction time and processing speed, and weaker visual or working memory, may signal landing or cutting mechanics that need attention. Training tools for visuomotor RT exist, but the review notes that their ability to reduce MSK injury has not been studied.",
+      "rtp": "This review cannot be used to decide return to sport after injury or concussion, because it does not test whether cognitive recovery reduces MSK injury risk."
+    },
+    "taxonomy": {
+      "domains": [
+        "Sports Medicine & Injury",
+        "Monitoring & Technology"
+      ],
+      "audiences": [
+        "Athletic Training",
+        "Sports Medicine",
+        "Research & Analytics"
+      ],
+      "sports": [
+        "American Football",
+        "Soccer",
+        "Mixed / General Sport"
+      ],
+      "populations": [
+        "Collegiate",
+        "Youth / Adolescent",
+        "Adult / Recreational",
+        "Male Athletes",
+        "Female Athletes",
+        "Healthy Athletes",
+        "Mixed / Unspecified"
+      ],
+      "studyDesign": "Systematic Review / Meta-analysis"
+    }
+  }
+}
